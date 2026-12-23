@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: ac760a62b8fb45b44a32724f0efd352a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8422070082639661122
+    second: blood_bleed_aoe_0
+  - first:
+      213: -6753040887929774518
+    second: blood_bleed_aoe_1
+  - first:
+      213: 3026082358533754960
+    second: blood_bleed_aoe_2
+  - first:
+      213: -3268342162567739920
+    second: blood_bleed_aoe_3
+  - first:
+      213: 4253313372065954545
+    second: blood_bleed_aoe_4
+  - first:
+      213: -8614689572433710467
+    second: blood_bleed_aoe_5
+  - first:
+      213: -7195905984521398798
+    second: blood_bleed_aoe_6
+  - first:
+      213: -2825656066823714148
+    second: blood_bleed_aoe_7
+  - first:
+      213: 4165911840438949645
+    second: blood_bleed_aoe_8
+  - first:
+      213: 4735139255243112609
+    second: blood_bleed_aoe_9
+  - first:
+      213: 625571976663944122
+    second: blood_bleed_aoe_10
+  - first:
+      213: 8154270133314237977
+    second: blood_bleed_aoe_11
+  - first:
+      213: -2156448301509009979
+    second: blood_bleed_aoe_12
+  - first:
+      213: -4120692826012675923
+    second: blood_bleed_aoe_13
+  - first:
+      213: -1669874071493345635
+    second: blood_bleed_aoe_14
+  - first:
+      213: 5930561310737913167
+    second: blood_bleed_aoe_15
+  - first:
+      213: 8251346686749258931
+    second: blood_bleed_aoe_16
+  - first:
+      213: 8594928062100794305
+    second: blood_bleed_aoe_17
+  - first:
+      213: 6229607130127401132
+    second: blood_bleed_aoe_18
+  - first:
+      213: -4756549057353124238
+    second: blood_bleed_aoe_19
+  - first:
+      213: 4582228686271543472
+    second: blood_bleed_aoe_20
+  - first:
+      213: -4084768256590753733
+    second: blood_bleed_aoe_21
+  - first:
+      213: 6939218833828435654
+    second: blood_bleed_aoe_22
+  - first:
+      213: 2076344508284844682
+    second: blood_bleed_aoe_23
+  - first:
+      213: 3720605964202677805
+    second: blood_bleed_aoe_24
+  - first:
+      213: 7129157899659319389
+    second: blood_bleed_aoe_25
+  - first:
+      213: 5576034703294376978
+    second: blood_bleed_aoe_26
+  - first:
+      213: -7922454162116286505
+    second: blood_bleed_aoe_27
+  - first:
+      213: -2705551141212258927
+    second: blood_bleed_aoe_28
+  - first:
+      213: 9145039829257782858
+    second: blood_bleed_aoe_29
+  - first:
+      213: -5060004631949040366
+    second: blood_bleed_aoe_30
+  - first:
+      213: -9120888907973045957
+    second: blood_bleed_aoe_31
+  - first:
+      213: -2868088544066626871
+    second: blood_bleed_aoe_32
+  - first:
+      213: -7367380083740448507
+    second: blood_bleed_aoe_33
+  - first:
+      213: -8915918138544452379
+    second: blood_bleed_aoe_34
+  - first:
+      213: 3771960308417996376
+    second: blood_bleed_aoe_35
+  - first:
+      213: 8102633624631557091
+    second: blood_bleed_aoe_36
+  - first:
+      213: -433994680482558173
+    second: blood_bleed_aoe_37
+  - first:
+      213: 2915247525685099465
+    second: blood_bleed_aoe_38
+  - first:
+      213: -511901533990084487
+    second: blood_bleed_aoe_39
+  - first:
+      213: 3352115253117409434
+    second: blood_bleed_aoe_40
+  - first:
+      213: 2623709466253668878
+    second: blood_bleed_aoe_41
+  - first:
+      213: 6187549948306491022
+    second: blood_bleed_aoe_42
+  - first:
+      213: 2593253083918300742
+    second: blood_bleed_aoe_43
+  - first:
+      213: 2442744098935793497
+    second: blood_bleed_aoe_44
+  - first:
+      213: 1237482187224242246
+    second: blood_bleed_aoe_45
+  - first:
+      213: -4675725859834382413
+    second: blood_bleed_aoe_46
+  - first:
+      213: 3769782139081659654
+    second: blood_bleed_aoe_47
+  - first:
+      213: 4174103758907498737
+    second: blood_bleed_aoe_48
+  - first:
+      213: -3781052595164164456
+    second: blood_bleed_aoe_49
+  - first:
+      213: 1056376438781198544
+    second: blood_bleed_aoe_50
+  - first:
+      213: 6014629709280777803
+    second: blood_bleed_aoe_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blood_bleed_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 13
+        width: 44
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb771d2c1ebce1b80800000000000000
+      internalID: -8422070082639661122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 76
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ed14177116842a0800000000000000
+      internalID: -6753040887929774518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 74
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0501b794fddcef920800000000000000
+      internalID: 3026082358533754960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 76
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5c7bb9e1484a2d0800000000000000
+      internalID: -3268342162567739920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 80
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faf8641afdc60b30800000000000000
+      internalID: 4253313372065954545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 85
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72b3d8f979727880800000000000000
+      internalID: -8614689572433710467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 100
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f59e73f1a1032c90800000000000000
+      internalID: -7195905984521398798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 94
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a8b8737c049c8d0800000000000000
+      internalID: -2825656066823714148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 112
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0715f63fba40d930800000000000000
+      internalID: 4165911840438949645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 143
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a006c6901896b140800000000000000
+      internalID: 4735139255243112609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 23
+        width: 102
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb4e7af56a7ea800800000000000000
+      internalID: 625571976663944122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 36
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b5caab79c92170800000000000000
+      internalID: 8154270133314237977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 35
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd9f04f1b1c212e0800000000000000
+      internalID: -2156448301509009979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 59
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0930505bb50d6c0800000000000000
+      internalID: -4120692826012675923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 34
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ef00d116a63d8e0800000000000000
+      internalID: -1669874071493345635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 88
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45553537169d4250800000000000000
+      internalID: 5930561310737913167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 83
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b43946181ca28270800000000000000
+      internalID: 8251346686749258931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 34
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbed8bd881574770800000000000000
+      internalID: 8594928062100794305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 76
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca00c71dda2047650800000000000000
+      internalID: 6229607130127401132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 94
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2767fb765d75dfdb0800000000000000
+      internalID: -4756549057353124238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 37
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8f1d466b8579f30800000000000000
+      internalID: 4582228686271543472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 36
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30dd14a9ecff47c0800000000000000
+      internalID: -4084768256590753733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 34
+        width: 55
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c65b0983ce0d4060800000000000000
+      internalID: 6939218833828435654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 72
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ab6af4458a0dc10800000000000000
+      internalID: 2076344508284844682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 33
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26108d696f32a330800000000000000
+      internalID: 3720605964202677805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 84
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d581ddc765bdfe260800000000000000
+      internalID: 7129157899659319389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cac11050e026d40800000000000000
+      internalID: 5576034703294376978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 54
+        width: 82
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d76ebd1ae9cd0290800000000000000
+      internalID: -7922454162116286505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 66
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19df36a5293f37ad0800000000000000
+      internalID: -2705551141212258927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 68
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4685bfa545b9ee70800000000000000
+      internalID: 9145039829257782858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 34
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215a8d6a89047c9b0800000000000000
+      internalID: -5060004631949040366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 33
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31577cdcd71c6180800000000000000
+      internalID: -9120888907973045957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 62
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca9a8a3aa08238d0800000000000000
+      internalID: -2868088544066626871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 47
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509ec5f09dec1c990800000000000000
+      internalID: -7367380083740448507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 54
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec889901bb444480800000000000000
+      internalID: -8915918138544452379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856a0227ae1b85430800000000000000
+      internalID: 3771960308417996376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 42
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebbc4d1a56527070800000000000000
+      internalID: 8102633624631557091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 45
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f8d6333242af9f0800000000000000
+      internalID: -433994680482558173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 37
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbfbc0dd2a057820800000000000000
+      internalID: 2915247525685099465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 6
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9702b8a544c55e8f0800000000000000
+      internalID: -511901533990084487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 0
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a985b3cff0b158e20800000000000000
+      internalID: 3352115253117409434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 36
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0231e9cbd9496420800000000000000
+      internalID: 2623709466253668878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e868bca15e79ed550800000000000000
+      internalID: 6187549948306491022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 0
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646f2afa0f51df320800000000000000
+      internalID: 2593253083918300742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 34
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957ef36d0de56e120800000000000000
+      internalID: 2442744098935793497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 33
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648df592e7b6c2110800000000000000
+      internalID: 1237482187224242246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 27
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7b6718a1c7c1fb0800000000000000
+      internalID: -4675725859834382413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 28
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6051390e1e4f05430800000000000000
+      internalID: 3769782139081659654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 15
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0ed4dd0456de930800000000000000
+      internalID: 4174103758907498737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ecb2492b0078bc0800000000000000
+      internalID: -3781052595164164456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 11
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d045ae26c009ae00800000000000000
+      internalID: 1056376438781198544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood_bleed_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 0
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46113d8ad1487350800000000000000
+      internalID: 6014629709280777803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blood_bleed_aoe_0: -8422070082639661122
+      blood_bleed_aoe_1: -6753040887929774518
+      blood_bleed_aoe_10: 625571976663944122
+      blood_bleed_aoe_11: 8154270133314237977
+      blood_bleed_aoe_12: -2156448301509009979
+      blood_bleed_aoe_13: -4120692826012675923
+      blood_bleed_aoe_14: -1669874071493345635
+      blood_bleed_aoe_15: 5930561310737913167
+      blood_bleed_aoe_16: 8251346686749258931
+      blood_bleed_aoe_17: 8594928062100794305
+      blood_bleed_aoe_18: 6229607130127401132
+      blood_bleed_aoe_19: -4756549057353124238
+      blood_bleed_aoe_2: 3026082358533754960
+      blood_bleed_aoe_20: 4582228686271543472
+      blood_bleed_aoe_21: -4084768256590753733
+      blood_bleed_aoe_22: 6939218833828435654
+      blood_bleed_aoe_23: 2076344508284844682
+      blood_bleed_aoe_24: 3720605964202677805
+      blood_bleed_aoe_25: 7129157899659319389
+      blood_bleed_aoe_26: 5576034703294376978
+      blood_bleed_aoe_27: -7922454162116286505
+      blood_bleed_aoe_28: -2705551141212258927
+      blood_bleed_aoe_29: 9145039829257782858
+      blood_bleed_aoe_3: -3268342162567739920
+      blood_bleed_aoe_30: -5060004631949040366
+      blood_bleed_aoe_31: -9120888907973045957
+      blood_bleed_aoe_32: -2868088544066626871
+      blood_bleed_aoe_33: -7367380083740448507
+      blood_bleed_aoe_34: -8915918138544452379
+      blood_bleed_aoe_35: 3771960308417996376
+      blood_bleed_aoe_36: 8102633624631557091
+      blood_bleed_aoe_37: -433994680482558173
+      blood_bleed_aoe_38: 2915247525685099465
+      blood_bleed_aoe_39: -511901533990084487
+      blood_bleed_aoe_4: 4253313372065954545
+      blood_bleed_aoe_40: 3352115253117409434
+      blood_bleed_aoe_41: 2623709466253668878
+      blood_bleed_aoe_42: 6187549948306491022
+      blood_bleed_aoe_43: 2593253083918300742
+      blood_bleed_aoe_44: 2442744098935793497
+      blood_bleed_aoe_45: 1237482187224242246
+      blood_bleed_aoe_46: -4675725859834382413
+      blood_bleed_aoe_47: 3769782139081659654
+      blood_bleed_aoe_48: 4174103758907498737
+      blood_bleed_aoe_49: -3781052595164164456
+      blood_bleed_aoe_5: -8614689572433710467
+      blood_bleed_aoe_50: 1056376438781198544
+      blood_bleed_aoe_51: 6014629709280777803
+      blood_bleed_aoe_6: -7195905984521398798
+      blood_bleed_aoe_7: -2825656066823714148
+      blood_bleed_aoe_8: 4165911840438949645
+      blood_bleed_aoe_9: 4735139255243112609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

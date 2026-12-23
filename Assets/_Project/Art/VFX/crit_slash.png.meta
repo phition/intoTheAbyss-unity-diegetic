@@ -1,0 +1,1731 @@
+fileFormatVersion: 2
+guid: 6acd1e2f4697cf14b812c7dcc16086c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2966932815588327955
+    second: crit_slash_0
+  - first:
+      213: -7828809469127970198
+    second: crit_slash_1
+  - first:
+      213: 707668729894885931
+    second: crit_slash_2
+  - first:
+      213: -7107048823338857974
+    second: crit_slash_3
+  - first:
+      213: 2506045288018597178
+    second: crit_slash_4
+  - first:
+      213: -2070418260899198065
+    second: crit_slash_5
+  - first:
+      213: 240301615837796429
+    second: crit_slash_6
+  - first:
+      213: -909950243484614762
+    second: crit_slash_7
+  - first:
+      213: -3986134268135289764
+    second: crit_slash_8
+  - first:
+      213: 6280630311794071479
+    second: crit_slash_9
+  - first:
+      213: 8040278395512949866
+    second: crit_slash_10
+  - first:
+      213: -2471996423967988527
+    second: crit_slash_11
+  - first:
+      213: -1958082508940294248
+    second: crit_slash_12
+  - first:
+      213: 4061728313615561772
+    second: crit_slash_13
+  - first:
+      213: 9096002921191167009
+    second: crit_slash_14
+  - first:
+      213: -1543022202860485710
+    second: crit_slash_15
+  - first:
+      213: -6308827082774156092
+    second: crit_slash_16
+  - first:
+      213: -8497057719252309401
+    second: crit_slash_17
+  - first:
+      213: 790268860616554626
+    second: crit_slash_18
+  - first:
+      213: -863877853476975857
+    second: crit_slash_19
+  - first:
+      213: -3796935104669894258
+    second: crit_slash_20
+  - first:
+      213: -4691716739016813001
+    second: crit_slash_21
+  - first:
+      213: 5228646070715080538
+    second: crit_slash_22
+  - first:
+      213: 4293267359474075474
+    second: crit_slash_23
+  - first:
+      213: -8096842266354212713
+    second: crit_slash_24
+  - first:
+      213: 107257721777221412
+    second: crit_slash_25
+  - first:
+      213: -3374331045747505265
+    second: crit_slash_26
+  - first:
+      213: 1626086929646663072
+    second: crit_slash_27
+  - first:
+      213: -6123496924159931374
+    second: crit_slash_28
+  - first:
+      213: 5583842313443267202
+    second: crit_slash_29
+  - first:
+      213: 3677676293925743262
+    second: crit_slash_30
+  - first:
+      213: -1011729853056869280
+    second: crit_slash_31
+  - first:
+      213: -6473687517267919358
+    second: crit_slash_32
+  - first:
+      213: -6866837934247313457
+    second: crit_slash_33
+  - first:
+      213: 8114484706600575636
+    second: crit_slash_34
+  - first:
+      213: 2465878365272044458
+    second: crit_slash_35
+  - first:
+      213: 3762560926683185100
+    second: crit_slash_36
+  - first:
+      213: 7256441251604215135
+    second: crit_slash_37
+  - first:
+      213: 8993160185565191948
+    second: crit_slash_38
+  - first:
+      213: 3514067256292705187
+    second: crit_slash_39
+  - first:
+      213: -3016718742705076869
+    second: crit_slash_40
+  - first:
+      213: 3412144756235206600
+    second: crit_slash_41
+  - first:
+      213: 6546035022635317199
+    second: crit_slash_42
+  - first:
+      213: 8426611168390929699
+    second: crit_slash_43
+  - first:
+      213: -3256344751411938102
+    second: crit_slash_44
+  - first:
+      213: 8845266559270394887
+    second: crit_slash_45
+  - first:
+      213: -7154717668808531367
+    second: crit_slash_46
+  - first:
+      213: 532579104290957117
+    second: crit_slash_47
+  - first:
+      213: -4141741195583145282
+    second: crit_slash_48
+  - first:
+      213: 7412817395720647793
+    second: crit_slash_49
+  - first:
+      213: -8558614091665746196
+    second: crit_slash_50
+  - first:
+      213: 5358872844789219493
+    second: crit_slash_51
+  - first:
+      213: -8876641689246443905
+    second: crit_slash_52
+  - first:
+      213: -175610870140134490
+    second: crit_slash_53
+  - first:
+      213: 8879737974900445888
+    second: crit_slash_54
+  - first:
+      213: 4900013800005188224
+    second: crit_slash_55
+  - first:
+      213: -7126055996735681794
+    second: crit_slash_56
+  - first:
+      213: 6492775138892125768
+    second: crit_slash_57
+  - first:
+      213: 3331750242105181680
+    second: crit_slash_58
+  - first:
+      213: 1676792136330205774
+    second: crit_slash_59
+  - first:
+      213: 4546788867408403033
+    second: crit_slash_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crit_slash_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 61
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded786ed25653d6d0800000000000000
+      internalID: -2966932815588327955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 30
+        width: 93
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62b962444b7a5390800000000000000
+      internalID: -7828809469127970198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 17
+        width: 109
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a5900e5f422d900800000000000000
+      internalID: 707668729894885931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_3
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 51
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a878bffb0be5d90800000000000000
+      internalID: -7107048823338857974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_4
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 67
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35d36f69e247c220800000000000000
+      internalID: 2506045288018597178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_5
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 8
+        width: 106
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b0f9eaf856443e0800000000000000
+      internalID: -2070418260899198065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 50
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48d6f2eb09b55300800000000000000
+      internalID: 240301615837796429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_7
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 70
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fb1dd13153f53f0800000000000000
+      internalID: -909950243484614762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_8
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 30
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cc8c8a0086ea8c0800000000000000
+      internalID: -3986134268135289764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_9
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 85
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7590c0ef7492750800000000000000
+      internalID: 6280630311794071479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_10
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 100
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c0ccbf99ec49f60800000000000000
+      internalID: 8040278395512949866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_11
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 93
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d42a5f7954b1bdd0800000000000000
+      internalID: -2471996423967988527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_12
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 94
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89745bd155e73d4e0800000000000000
+      internalID: -1958082508940294248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_13
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 71
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b33b91682e5830800000000000000
+      internalID: 4061728313615561772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_14
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 36
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124d381d67e7b3e70800000000000000
+      internalID: 9096002921191167009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_15
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 67
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3c5f55b75169ae0800000000000000
+      internalID: -1543022202860485710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_16
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 85
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cce1ed913b8278a0800000000000000
+      internalID: -6308827082774156092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_17
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 54
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76aa9ff0603641a80800000000000000
+      internalID: -8497057719252309401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_18
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 50
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2883a1a775997fa00800000000000000
+      internalID: 790268860616554626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_19
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 72
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b8d265ba3e204f0800000000000000
+      internalID: -863877853476975857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_20
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 77
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89b0faa3a39e4bc0800000000000000
+      internalID: -3796935104669894258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_21
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 81
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7361620db7ca3eeb0800000000000000
+      internalID: -4691716739016813001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_22
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 29
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fd63516e1ef8840800000000000000
+      internalID: 5228646070715080538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_23
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 108
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2574b3faaefb49b30800000000000000
+      internalID: 4293267359474075474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_24
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 102
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790a69f8bdc32af80800000000000000
+      internalID: -8096842266354212713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_25
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fe2f5645e0d7100800000000000000
+      internalID: 107257721777221412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_26
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 80
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87c5a7bac7fb21d0800000000000000
+      internalID: -3374331045747505265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_27
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 99
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5be777275019610800000000000000
+      internalID: 1626086929646663072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_28
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 88
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c004cbdf7f40ba0800000000000000
+      internalID: -6123496924159931374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_29
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 62
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282d496effacd7d40800000000000000
+      internalID: 5583842313443267202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_30
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 55
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aa15aaa1bb90330800000000000000
+      internalID: 3677676293925743262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_31
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 62
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c13eb1f0d95f1f0800000000000000
+      internalID: -1011729853056869280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_32
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 54
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e7d5a8087d826a0800000000000000
+      internalID: -6473687517267919358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_33
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 50
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcff207e74714b0a0800000000000000
+      internalID: -6866837934247313457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_34
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 81
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492644829d07c9070800000000000000
+      internalID: 8114484706600575636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_35
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 29
+        width: 29
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa37c55fe4f883220800000000000000
+      internalID: 2465878365272044458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_36
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 87
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf37b85a3d473430800000000000000
+      internalID: 3762560926683185100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_37
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 34
+        width: 43
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f553c5f3fde04b460800000000000000
+      internalID: 7256441251604215135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_38
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 50
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f9ccc7a8f1ecc70800000000000000
+      internalID: 8993160185565191948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_39
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 90
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a388202d8974c030800000000000000
+      internalID: 3514067256292705187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_40
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 30
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b750dc969467226d0800000000000000
+      internalID: -3016718742705076869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_41
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 57
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf7c95d39f5a5f20800000000000000
+      internalID: 3412144756235206600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_42
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 93
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7b173bb2038da50800000000000000
+      internalID: 6546035022635317199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_43
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 0
+        width: 198
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dd748263651f470800000000000000
+      internalID: 8426611168390929699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_44
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 31
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc32e193b32fc2d0800000000000000
+      internalID: -3256344751411938102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_45
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 38
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c14f84213b0ca70800000000000000
+      internalID: 8845266559270394887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_46
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 45
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952e472003655bc90800000000000000
+      internalID: -7154717668808531367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_47
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 29
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ee06afd9146700800000000000000
+      internalID: 532579104290957117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_48
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 28
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba3aa593549586c0800000000000000
+      internalID: -4141741195583145282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_49
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 27
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174f3c8852e9fd660800000000000000
+      internalID: 7412817395720647793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_50
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 36
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce65c9044d1b93980800000000000000
+      internalID: -8558614091665746196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_51
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 27
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a00626b57a8e5a40800000000000000
+      internalID: 5358872844789219493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_52
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 5
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76da020a65dfc480800000000000000
+      internalID: -8876641689246443905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_53
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 13
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab999218da109df0800000000000000
+      internalID: -175610870140134490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_54
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 2
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2dc7c24aa2b3b70800000000000000
+      internalID: 8879737974900445888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_55
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 12
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a32d7f698500440800000000000000
+      internalID: 4900013800005188224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_56
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa070193d92b1d90800000000000000
+      internalID: -7126055996735681794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_57
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 12
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8461720b698fa1a50800000000000000
+      internalID: 6492775138892125768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_58
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5400d5131cc3e20800000000000000
+      internalID: 3331750242105181680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_59
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a51206099254710800000000000000
+      internalID: 1676792136330205774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_slash_60
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a149e8260791f30800000000000000
+      internalID: 4546788867408403033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crit_slash_0: -2966932815588327955
+      crit_slash_1: -7828809469127970198
+      crit_slash_10: 8040278395512949866
+      crit_slash_11: -2471996423967988527
+      crit_slash_12: -1958082508940294248
+      crit_slash_13: 4061728313615561772
+      crit_slash_14: 9096002921191167009
+      crit_slash_15: -1543022202860485710
+      crit_slash_16: -6308827082774156092
+      crit_slash_17: -8497057719252309401
+      crit_slash_18: 790268860616554626
+      crit_slash_19: -863877853476975857
+      crit_slash_2: 707668729894885931
+      crit_slash_20: -3796935104669894258
+      crit_slash_21: -4691716739016813001
+      crit_slash_22: 5228646070715080538
+      crit_slash_23: 4293267359474075474
+      crit_slash_24: -8096842266354212713
+      crit_slash_25: 107257721777221412
+      crit_slash_26: -3374331045747505265
+      crit_slash_27: 1626086929646663072
+      crit_slash_28: -6123496924159931374
+      crit_slash_29: 5583842313443267202
+      crit_slash_3: -7107048823338857974
+      crit_slash_30: 3677676293925743262
+      crit_slash_31: -1011729853056869280
+      crit_slash_32: -6473687517267919358
+      crit_slash_33: -6866837934247313457
+      crit_slash_34: 8114484706600575636
+      crit_slash_35: 2465878365272044458
+      crit_slash_36: 3762560926683185100
+      crit_slash_37: 7256441251604215135
+      crit_slash_38: 8993160185565191948
+      crit_slash_39: 3514067256292705187
+      crit_slash_4: 2506045288018597178
+      crit_slash_40: -3016718742705076869
+      crit_slash_41: 3412144756235206600
+      crit_slash_42: 6546035022635317199
+      crit_slash_43: 8426611168390929699
+      crit_slash_44: -3256344751411938102
+      crit_slash_45: 8845266559270394887
+      crit_slash_46: -7154717668808531367
+      crit_slash_47: 532579104290957117
+      crit_slash_48: -4141741195583145282
+      crit_slash_49: 7412817395720647793
+      crit_slash_5: -2070418260899198065
+      crit_slash_50: -8558614091665746196
+      crit_slash_51: 5358872844789219493
+      crit_slash_52: -8876641689246443905
+      crit_slash_53: -175610870140134490
+      crit_slash_54: 8879737974900445888
+      crit_slash_55: 4900013800005188224
+      crit_slash_56: -7126055996735681794
+      crit_slash_57: 6492775138892125768
+      crit_slash_58: 3331750242105181680
+      crit_slash_59: 1676792136330205774
+      crit_slash_6: 240301615837796429
+      crit_slash_60: 4546788867408403033
+      crit_slash_7: -909950243484614762
+      crit_slash_8: -3986134268135289764
+      crit_slash_9: 6280630311794071479
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1081 @@
+fileFormatVersion: 2
+guid: e08a9192d3d3a4d43a9e33707e5bcb9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1120306143922518221
+    second: storm_wind_0
+  - first:
+      213: -6965035388558527364
+    second: storm_wind_1
+  - first:
+      213: -1402596504351574257
+    second: storm_wind_2
+  - first:
+      213: 7814612063166185912
+    second: storm_wind_3
+  - first:
+      213: 8532684043639075866
+    second: storm_wind_4
+  - first:
+      213: 8798195663345248505
+    second: storm_wind_5
+  - first:
+      213: -4112580490518158648
+    second: storm_wind_6
+  - first:
+      213: -716953199029946733
+    second: storm_wind_7
+  - first:
+      213: 919328034175797652
+    second: storm_wind_8
+  - first:
+      213: 4981592021807997734
+    second: storm_wind_9
+  - first:
+      213: -1092696128698445793
+    second: storm_wind_10
+  - first:
+      213: 2719698840718121913
+    second: storm_wind_11
+  - first:
+      213: 8302274727324807240
+    second: storm_wind_12
+  - first:
+      213: 8908617738065363667
+    second: storm_wind_13
+  - first:
+      213: 7452873245130271163
+    second: storm_wind_14
+  - first:
+      213: 855098771674374400
+    second: storm_wind_15
+  - first:
+      213: -3430694061337919488
+    second: storm_wind_16
+  - first:
+      213: -9210118364466476891
+    second: storm_wind_17
+  - first:
+      213: 5983911710189654961
+    second: storm_wind_18
+  - first:
+      213: -1493828683778482860
+    second: storm_wind_19
+  - first:
+      213: -4875935139876585230
+    second: storm_wind_20
+  - first:
+      213: 7523601620701177517
+    second: storm_wind_21
+  - first:
+      213: 7823193128223231550
+    second: storm_wind_22
+  - first:
+      213: -6114104477231563078
+    second: storm_wind_23
+  - first:
+      213: -9047103437479429754
+    second: storm_wind_24
+  - first:
+      213: -1894140773962978430
+    second: storm_wind_25
+  - first:
+      213: 7915582572236083755
+    second: storm_wind_26
+  - first:
+      213: 5386597614696124102
+    second: storm_wind_27
+  - first:
+      213: -2982808131514444979
+    second: storm_wind_28
+  - first:
+      213: -938233442014371158
+    second: storm_wind_29
+  - first:
+      213: -3229048882328906759
+    second: storm_wind_30
+  - first:
+      213: -4411209278501235201
+    second: storm_wind_31
+  - first:
+      213: 390097976697713599
+    second: storm_wind_32
+  - first:
+      213: -480131318102555125
+    second: storm_wind_33
+  - first:
+      213: -2793172830640003347
+    second: storm_wind_34
+  - first:
+      213: -2149303785145624357
+    second: storm_wind_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: storm_wind_0
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 4
+        width: 109
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8703490802c8f00800000000000000
+      internalID: 1120306143922518221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_1
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 8
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74b1f86739375f90800000000000000
+      internalID: -6965035388558527364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_2
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 77
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f077bea19e9f88ce0800000000000000
+      internalID: -1402596504351574257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_3
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 75
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1c0829444137c60800000000000000
+      internalID: 7814612063166185912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 0
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1430c9fdee2a6670800000000000000
+      internalID: 8532684043639075866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_5
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8631a4758791a70800000000000000
+      internalID: 8798195663345248505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_6
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 70
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2a67055dd2de6c0800000000000000
+      internalID: -4112580490518158648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_7
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 51
+        width: 51
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3967d333ddedc06f0800000000000000
+      internalID: -716953199029946733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_8
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 16
+        width: 66
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4994b1de9fb12cc00800000000000000
+      internalID: 919328034175797652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_9
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 16
+        width: 78
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62329cbdc8b222540800000000000000
+      internalID: 4981592021807997734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_10
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f101c7909a6f5d0f0800000000000000
+      internalID: -1092696128698445793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_11
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 72
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb9b01afaf4eb520800000000000000
+      internalID: 2719698840718121913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_12
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840f5ed80ea973370800000000000000
+      internalID: 8302274727324807240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_13
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 59
+        width: 43
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2412502a4c1ab70800000000000000
+      internalID: 8908617738065363667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_14
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 17
+        width: 212
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9a00cbabced6760800000000000000
+      internalID: 7452873245130271163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 52
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00126856dcbeddb00800000000000000
+      internalID: 855098771674374400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_16
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 33
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00049e48de9b360d0800000000000000
+      internalID: -3430694061337919488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_17
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 58
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a88ca215261f2080800000000000000
+      internalID: -9210118364466476891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_18
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 48
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3972d0fff1b0350800000000000000
+      internalID: 5983911710189654961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_19
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 20
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d181c0abad44be0800000000000000
+      internalID: -1493828683778482860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_20
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0cfc7f2d2355cb0800000000000000
+      internalID: -4875935139876585230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_21
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 41
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da66271ffc3396860800000000000000
+      internalID: 7523601620701177517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_22
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 38
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ec50973b0919c60800000000000000
+      internalID: 7823193128223231550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_23
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 26
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abebcf23f56562ba0800000000000000
+      internalID: -6114104477231563078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_24
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 27
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689b2d27b5b327280800000000000000
+      internalID: -9047103437479429754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_25
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 29
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b6a5d6009a6b5e0800000000000000
+      internalID: -1894140773962978430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_26
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b229760396cc9dd60800000000000000
+      internalID: 7915582572236083755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_27
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 0
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cecdebbdf901ca40800000000000000
+      internalID: 5386597614696124102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_28
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d435fe7decfea96d0800000000000000
+      internalID: -2982808131514444979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_29
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 17
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2675cc7a9baf2f0800000000000000
+      internalID: -938233442014371158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_30
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 5
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3d966562d1033d0800000000000000
+      internalID: -3229048882328906759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_31
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5d605688c38c2c0800000000000000
+      internalID: -4411209278501235201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_32
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 17
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb37aa00b08e96500800000000000000
+      internalID: 390097976697713599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_33
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 4
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0605fa2c1b3659f0800000000000000
+      internalID: -480131318102555125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_34
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de62e610c18ac39d0800000000000000
+      internalID: -2793172830640003347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storm_wind_35
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd81efb48932c22e0800000000000000
+      internalID: -2149303785145624357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      storm_wind_0: 1120306143922518221
+      storm_wind_1: -6965035388558527364
+      storm_wind_10: -1092696128698445793
+      storm_wind_11: 2719698840718121913
+      storm_wind_12: 8302274727324807240
+      storm_wind_13: 8908617738065363667
+      storm_wind_14: 7452873245130271163
+      storm_wind_15: 855098771674374400
+      storm_wind_16: -3430694061337919488
+      storm_wind_17: -9210118364466476891
+      storm_wind_18: 5983911710189654961
+      storm_wind_19: -1493828683778482860
+      storm_wind_2: -1402596504351574257
+      storm_wind_20: -4875935139876585230
+      storm_wind_21: 7523601620701177517
+      storm_wind_22: 7823193128223231550
+      storm_wind_23: -6114104477231563078
+      storm_wind_24: -9047103437479429754
+      storm_wind_25: -1894140773962978430
+      storm_wind_26: 7915582572236083755
+      storm_wind_27: 5386597614696124102
+      storm_wind_28: -2982808131514444979
+      storm_wind_29: -938233442014371158
+      storm_wind_3: 7814612063166185912
+      storm_wind_30: -3229048882328906759
+      storm_wind_31: -4411209278501235201
+      storm_wind_32: 390097976697713599
+      storm_wind_33: -480131318102555125
+      storm_wind_34: -2793172830640003347
+      storm_wind_35: -2149303785145624357
+      storm_wind_4: 8532684043639075866
+      storm_wind_5: 8798195663345248505
+      storm_wind_6: -4112580490518158648
+      storm_wind_7: -716953199029946733
+      storm_wind_8: 919328034175797652
+      storm_wind_9: 4981592021807997734
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

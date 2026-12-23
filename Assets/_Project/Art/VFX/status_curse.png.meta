@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: 5c9e1957afd92bf4ebe95b2259db6a1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4675258874463871244
+    second: status_curse_0
+  - first:
+      213: 2822906071882540855
+    second: status_curse_1
+  - first:
+      213: -209403193020189808
+    second: status_curse_2
+  - first:
+      213: 3708858127547671186
+    second: status_curse_3
+  - first:
+      213: -2840998925426739474
+    second: status_curse_4
+  - first:
+      213: -3174157140804706327
+    second: status_curse_5
+  - first:
+      213: -2781683520939535984
+    second: status_curse_6
+  - first:
+      213: -5908479133399409280
+    second: status_curse_7
+  - first:
+      213: -9193813101902924986
+    second: status_curse_8
+  - first:
+      213: 2553212262874597072
+    second: status_curse_9
+  - first:
+      213: -9199403728959068004
+    second: status_curse_10
+  - first:
+      213: -3479263425105611341
+    second: status_curse_11
+  - first:
+      213: -6654874094928469424
+    second: status_curse_12
+  - first:
+      213: -5357647821154172971
+    second: status_curse_13
+  - first:
+      213: 6842059436689758766
+    second: status_curse_14
+  - first:
+      213: -80538622428862600
+    second: status_curse_15
+  - first:
+      213: -2232507799626590871
+    second: status_curse_16
+  - first:
+      213: -1112232584921358282
+    second: status_curse_17
+  - first:
+      213: -8448260119756940187
+    second: status_curse_18
+  - first:
+      213: -3450260525568015596
+    second: status_curse_19
+  - first:
+      213: -4899749611201531762
+    second: status_curse_20
+  - first:
+      213: -7692239097335459351
+    second: status_curse_21
+  - first:
+      213: -5264840974662382250
+    second: status_curse_22
+  - first:
+      213: 1050687278101777206
+    second: status_curse_23
+  - first:
+      213: -6938809693556549654
+    second: status_curse_24
+  - first:
+      213: 4297787578334595604
+    second: status_curse_25
+  - first:
+      213: -5683438948114273368
+    second: status_curse_26
+  - first:
+      213: -5521326387671463315
+    second: status_curse_27
+  - first:
+      213: 405612674377068862
+    second: status_curse_28
+  - first:
+      213: -7854196027512244315
+    second: status_curse_29
+  - first:
+      213: 3681627259086834915
+    second: status_curse_30
+  - first:
+      213: -2058657997750928758
+    second: status_curse_31
+  - first:
+      213: 8541530412259381719
+    second: status_curse_32
+  - first:
+      213: 8422146810145357574
+    second: status_curse_33
+  - first:
+      213: -3945342357384154082
+    second: status_curse_34
+  - first:
+      213: 2772135276294981746
+    second: status_curse_35
+  - first:
+      213: -845516289218563387
+    second: status_curse_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_curse_0
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 4
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01696dfc2bd1e040800000000000000
+      internalID: 4675258874463871244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 6
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7372ad0bd1afc2720800000000000000
+      internalID: 2822906071882540855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 10
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093f239c7ec081df0800000000000000
+      internalID: -209403193020189808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_3
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 13
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292acce01d2887330800000000000000
+      internalID: 3708858127547671186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 24
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee63ca2978eb298d0800000000000000
+      internalID: -2840998925426739474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_5
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 15
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efd019d5e023f3d0800000000000000
+      internalID: -3174157140804706327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_6
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09157d063997569d0800000000000000
+      internalID: -2781683520939535984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_7
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 16
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d9bea588dd00ea0800000000000000
+      internalID: -5908479133399409280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_8
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 24
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6437eb9d1b3096080800000000000000
+      internalID: -9193813101902924986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_9
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 16
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6cfcc8605de6320800000000000000
+      internalID: 2553212262874597072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_10
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 19
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98adfd8c07255080800000000000000
+      internalID: -9199403728959068004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_11
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 45
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5329a495c27bfc0800000000000000
+      internalID: -3479263425105611341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_12
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 41
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052e6da054325a3a0800000000000000
+      internalID: -6654874094928469424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_13
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 19
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfb57451bfc5a5b0800000000000000
+      internalID: -5357647821154172971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_14
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 39
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a90009ec0e3fe50800000000000000
+      internalID: 6842059436689758766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_15
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 19
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877ad63bc8ed1eef0800000000000000
+      internalID: -80538622428862600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_16
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 49
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965d7fc0cf98401e0800000000000000
+      internalID: -2232507799626590871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_17
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 45
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630e52c5b5e8090f0800000000000000
+      internalID: -1112232584921358282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_18
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 43
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cd9cf8e20c1ca80800000000000000
+      internalID: -8448260119756940187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_19
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 39
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41347fe05563e10d0800000000000000
+      internalID: -3450260525568015596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_20
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 27
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8079f740b7900cb0800000000000000
+      internalID: -4899749611201531762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_21
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 20
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1d2f3db4daf3590800000000000000
+      internalID: -7692239097335459351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_22
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 56
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dc35227078fe6b0800000000000000
+      internalID: -5264840974662382250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_23
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 46
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b474d338ac49e00800000000000000
+      internalID: 1050687278101777206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_24
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 60
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7568bd85564bf90800000000000000
+      internalID: -6938809693556549654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 40
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a48b6280fc4ab30800000000000000
+      internalID: 4297787578334595604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_26
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 28
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab670b836e5021b0800000000000000
+      internalID: -5683438948114273368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_27
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 58
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a0ad557ee4063b0800000000000000
+      internalID: -5521326387671463315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_28
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 47
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3134ac049601a500800000000000000
+      internalID: 405612674377068862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_29
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 21
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a739d7835a400390800000000000000
+      internalID: -7854196027512244315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_30
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 65
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec044d6c74c71330800000000000000
+      internalID: 3681627259086834915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_31
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 60
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8af902557d2e63e0800000000000000
+      internalID: -2058657997750928758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_32
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 22
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d19aeca7ac998670800000000000000
+      internalID: 8541530412259381719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_33
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 54
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f37e0c6e971e470800000000000000
+      internalID: 8422146810145357574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_34
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 28
+        width: 167
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14b0de77045f39c0800000000000000
+      internalID: -3945342357384154082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_35
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27844eca85a987620800000000000000
+      internalID: 2772135276294981746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_curse_36
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 4
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c232592a6f1444f0800000000000000
+      internalID: -845516289218563387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_curse_0: 4675258874463871244
+      status_curse_1: 2822906071882540855
+      status_curse_10: -9199403728959068004
+      status_curse_11: -3479263425105611341
+      status_curse_12: -6654874094928469424
+      status_curse_13: -5357647821154172971
+      status_curse_14: 6842059436689758766
+      status_curse_15: -80538622428862600
+      status_curse_16: -2232507799626590871
+      status_curse_17: -1112232584921358282
+      status_curse_18: -8448260119756940187
+      status_curse_19: -3450260525568015596
+      status_curse_2: -209403193020189808
+      status_curse_20: -4899749611201531762
+      status_curse_21: -7692239097335459351
+      status_curse_22: -5264840974662382250
+      status_curse_23: 1050687278101777206
+      status_curse_24: -6938809693556549654
+      status_curse_25: 4297787578334595604
+      status_curse_26: -5683438948114273368
+      status_curse_27: -5521326387671463315
+      status_curse_28: 405612674377068862
+      status_curse_29: -7854196027512244315
+      status_curse_3: 3708858127547671186
+      status_curse_30: 3681627259086834915
+      status_curse_31: -2058657997750928758
+      status_curse_32: 8541530412259381719
+      status_curse_33: 8422146810145357574
+      status_curse_34: -3945342357384154082
+      status_curse_35: 2772135276294981746
+      status_curse_36: -845516289218563387
+      status_curse_4: -2840998925426739474
+      status_curse_5: -3174157140804706327
+      status_curse_6: -2781683520939535984
+      status_curse_7: -5908479133399409280
+      status_curse_8: -9193813101902924986
+      status_curse_9: 2553212262874597072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

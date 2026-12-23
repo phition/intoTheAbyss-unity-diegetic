@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: abae6cf53e6c8c0448b3ca6ca7d32ba2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4631519604610565172
+    second: boss_apocalypse_0
+  - first:
+      213: 5738910635968458642
+    second: boss_apocalypse_1
+  - first:
+      213: -6970437565684603931
+    second: boss_apocalypse_2
+  - first:
+      213: -5271219687714989091
+    second: boss_apocalypse_3
+  - first:
+      213: -7609882828595048191
+    second: boss_apocalypse_4
+  - first:
+      213: 6514194042656449190
+    second: boss_apocalypse_5
+  - first:
+      213: 3081381330652543460
+    second: boss_apocalypse_6
+  - first:
+      213: -1394384746996750562
+    second: boss_apocalypse_7
+  - first:
+      213: -2184912311523148249
+    second: boss_apocalypse_8
+  - first:
+      213: 6500069757093100535
+    second: boss_apocalypse_9
+  - first:
+      213: 2438747864199256882
+    second: boss_apocalypse_10
+  - first:
+      213: -8309695117710775895
+    second: boss_apocalypse_11
+  - first:
+      213: 7461585011202515542
+    second: boss_apocalypse_12
+  - first:
+      213: -7351645247125042990
+    second: boss_apocalypse_13
+  - first:
+      213: -3863413839829358825
+    second: boss_apocalypse_14
+  - first:
+      213: -5393659684728178065
+    second: boss_apocalypse_15
+  - first:
+      213: 8039915864381159587
+    second: boss_apocalypse_16
+  - first:
+      213: 4100174916090222932
+    second: boss_apocalypse_17
+  - first:
+      213: -2010843119263431465
+    second: boss_apocalypse_18
+  - first:
+      213: 6350367628108402858
+    second: boss_apocalypse_19
+  - first:
+      213: -8118039073705391524
+    second: boss_apocalypse_20
+  - first:
+      213: -6929164031729477095
+    second: boss_apocalypse_21
+  - first:
+      213: -4519843966208325245
+    second: boss_apocalypse_22
+  - first:
+      213: -6063509393950852483
+    second: boss_apocalypse_23
+  - first:
+      213: -113788615809814558
+    second: boss_apocalypse_24
+  - first:
+      213: -6077421729131607215
+    second: boss_apocalypse_25
+  - first:
+      213: 241602088736221375
+    second: boss_apocalypse_26
+  - first:
+      213: -7090054621448927323
+    second: boss_apocalypse_27
+  - first:
+      213: -7042131476439461218
+    second: boss_apocalypse_28
+  - first:
+      213: -495005430001050880
+    second: boss_apocalypse_29
+  - first:
+      213: 537599519145237555
+    second: boss_apocalypse_30
+  - first:
+      213: 3394944356220899262
+    second: boss_apocalypse_31
+  - first:
+      213: -4820293567384983529
+    second: boss_apocalypse_32
+  - first:
+      213: -3308254190753864043
+    second: boss_apocalypse_33
+  - first:
+      213: -754586841793945657
+    second: boss_apocalypse_34
+  - first:
+      213: 7620353654542126572
+    second: boss_apocalypse_35
+  - first:
+      213: -7236837869177848420
+    second: boss_apocalypse_36
+  - first:
+      213: -3678605602593674657
+    second: boss_apocalypse_37
+  - first:
+      213: 2499421086979354431
+    second: boss_apocalypse_38
+  - first:
+      213: 45050873185181852
+    second: boss_apocalypse_39
+  - first:
+      213: -1847111714649598154
+    second: boss_apocalypse_40
+  - first:
+      213: -8472186734278912082
+    second: boss_apocalypse_41
+  - first:
+      213: 8535592297928712699
+    second: boss_apocalypse_42
+  - first:
+      213: 6289866430711454698
+    second: boss_apocalypse_43
+  - first:
+      213: 8518459561027290813
+    second: boss_apocalypse_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_apocalypse_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 611
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbfdec557989bfb0800000000000000
+      internalID: -4631519604610565172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 612
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f6c9e31d4b4af40800000000000000
+      internalID: 5738910635968458642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 617
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3a45807f7044f90800000000000000
+      internalID: -6970437565684603931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_3
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 622
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbd3b44f9dd8d6b0800000000000000
+      internalID: -5271219687714989091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_4
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 622
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1015f33e2e3446690800000000000000
+      internalID: -7609882828595048191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_5
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 430
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2e086d7f0176a50800000000000000
+      internalID: 6514194042656449190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_6
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 430
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9b01f8ef343ca20800000000000000
+      internalID: 3081381330652543460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_7
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 430
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17290bd57626ace0800000000000000
+      internalID: -1394384746996750562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_8
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 398
+        width: 154
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ef84e24d1ada1e0800000000000000
+      internalID: -2184912311523148249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_9
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 420
+        width: 129
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb3bc65103e43a50800000000000000
+      internalID: 6500069757093100535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_10
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 204
+        width: 147
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bd65ee24c28d120800000000000000
+      internalID: 2438747864199256882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_11
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 240
+        width: 98
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a92d0d21580eac80800000000000000
+      internalID: -8309695117710775895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 212
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652ea16d800ec8760800000000000000
+      internalID: 7461585011202515542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_13
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 200
+        width: 125
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d84c623995b9f990800000000000000
+      internalID: -7351645247125042990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_14
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 221
+        width: 123
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717a4a8f495626ac0800000000000000
+      internalID: -3863413839829358825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_15
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 172
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a7e64f71fd525b0800000000000000
+      internalID: -5393659684728178065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_16
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 155
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a87770a1e4839f60800000000000000
+      internalID: 8039915864381159587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_17
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 155
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459568ecc5fb6e830800000000000000
+      internalID: 4100174916090222932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_18
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 176
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4c34146dc0814e0800000000000000
+      internalID: -2010843119263431465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_19
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 28
+        width: 124
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa09a8a46b9012850800000000000000
+      internalID: 6350367628108402858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_20
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 149
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a8c03497ee65f80800000000000000
+      internalID: -8118039073705391524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_21
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 128
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ad952860aa6df90800000000000000
+      internalID: -6929164031729477095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_22
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 94
+        width: 56
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389c5f12cd94641c0800000000000000
+      internalID: -4519843966208325245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_23
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 109
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ab05105561adba0800000000000000
+      internalID: -6063509393950852483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_24
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 142
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef2c275bddbb6ef0800000000000000
+      internalID: -113788615809814558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_25
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 97
+        width: 60
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bcedc0329a8aba0800000000000000
+      internalID: -6077421729131607215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_26
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 115
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb86d14d1d75a5300800000000000000
+      internalID: 241602088736221375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_27
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 144
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a78b62f2e01b9d90800000000000000
+      internalID: -7090054621448927323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 53
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e929a35abb2554e90800000000000000
+      internalID: -7042131476439461218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_29
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 116
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bd5ee1f236129f0800000000000000
+      internalID: -495005430001050880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_30
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 79
+        width: 67
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c92121aefe57700800000000000000
+      internalID: 537599519145237555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_31
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 91
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf83c0a7e34d1f20800000000000000
+      internalID: 3394944356220899262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_32
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 106
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718eaea1a80ea1db0800000000000000
+      internalID: -4820293567384983529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_33
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 17
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5962b656758b612d0800000000000000
+      internalID: -3308254190753864043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_34
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 77
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf10bee34b2785f0800000000000000
+      internalID: -754586841793945657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_35
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 69
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced45d1464fe0c960800000000000000
+      internalID: 7620353654542126572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_36
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 79
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d3f86ec46919b90800000000000000
+      internalID: -7236837869177848420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_37
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 12
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a64acc1b7f2fcc0800000000000000
+      internalID: -3678605602593674657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_38
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 37
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f66817c3abfa220800000000000000
+      internalID: 2499421086979354431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_39
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 26
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90260dc78d00a000800000000000000
+      internalID: 45050873185181852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_40
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 26
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63719d39eadbd56e0800000000000000
+      internalID: -1847111714649598154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_41
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 26
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea757808d0fbc6a80800000000000000
+      internalID: -8472186734278912082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_42
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 0
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1e991b8f3847670800000000000000
+      internalID: 8535592297928712699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_43
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 6
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebd53f81381a4750800000000000000
+      internalID: 6289866430711454698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_apocalypse_44
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6cf8886d5a73670800000000000000
+      internalID: 8518459561027290813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_apocalypse_0: -4631519604610565172
+      boss_apocalypse_1: 5738910635968458642
+      boss_apocalypse_10: 2438747864199256882
+      boss_apocalypse_11: -8309695117710775895
+      boss_apocalypse_12: 7461585011202515542
+      boss_apocalypse_13: -7351645247125042990
+      boss_apocalypse_14: -3863413839829358825
+      boss_apocalypse_15: -5393659684728178065
+      boss_apocalypse_16: 8039915864381159587
+      boss_apocalypse_17: 4100174916090222932
+      boss_apocalypse_18: -2010843119263431465
+      boss_apocalypse_19: 6350367628108402858
+      boss_apocalypse_2: -6970437565684603931
+      boss_apocalypse_20: -8118039073705391524
+      boss_apocalypse_21: -6929164031729477095
+      boss_apocalypse_22: -4519843966208325245
+      boss_apocalypse_23: -6063509393950852483
+      boss_apocalypse_24: -113788615809814558
+      boss_apocalypse_25: -6077421729131607215
+      boss_apocalypse_26: 241602088736221375
+      boss_apocalypse_27: -7090054621448927323
+      boss_apocalypse_28: -7042131476439461218
+      boss_apocalypse_29: -495005430001050880
+      boss_apocalypse_3: -5271219687714989091
+      boss_apocalypse_30: 537599519145237555
+      boss_apocalypse_31: 3394944356220899262
+      boss_apocalypse_32: -4820293567384983529
+      boss_apocalypse_33: -3308254190753864043
+      boss_apocalypse_34: -754586841793945657
+      boss_apocalypse_35: 7620353654542126572
+      boss_apocalypse_36: -7236837869177848420
+      boss_apocalypse_37: -3678605602593674657
+      boss_apocalypse_38: 2499421086979354431
+      boss_apocalypse_39: 45050873185181852
+      boss_apocalypse_4: -7609882828595048191
+      boss_apocalypse_40: -1847111714649598154
+      boss_apocalypse_41: -8472186734278912082
+      boss_apocalypse_42: 8535592297928712699
+      boss_apocalypse_43: 6289866430711454698
+      boss_apocalypse_44: 8518459561027290813
+      boss_apocalypse_5: 6514194042656449190
+      boss_apocalypse_6: 3081381330652543460
+      boss_apocalypse_7: -1394384746996750562
+      boss_apocalypse_8: -2184912311523148249
+      boss_apocalypse_9: 6500069757093100535
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

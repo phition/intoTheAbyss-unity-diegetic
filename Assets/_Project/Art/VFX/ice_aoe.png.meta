@@ -1,0 +1,2303 @@
+fileFormatVersion: 2
+guid: c8a0330105824844cb71c3a3572eb23e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1598912825555668804
+    second: ice_aoe_0
+  - first:
+      213: -8899023956516760793
+    second: ice_aoe_1
+  - first:
+      213: 293736695006728778
+    second: ice_aoe_2
+  - first:
+      213: -1401347974099858344
+    second: ice_aoe_3
+  - first:
+      213: 3020574861207817306
+    second: ice_aoe_4
+  - first:
+      213: 2323641630850080223
+    second: ice_aoe_5
+  - first:
+      213: -8081566852081339806
+    second: ice_aoe_6
+  - first:
+      213: -7896990724502566966
+    second: ice_aoe_7
+  - first:
+      213: -1797658263869136944
+    second: ice_aoe_8
+  - first:
+      213: 7802458255131071567
+    second: ice_aoe_9
+  - first:
+      213: -5071321852722162978
+    second: ice_aoe_10
+  - first:
+      213: 7378306709871998592
+    second: ice_aoe_11
+  - first:
+      213: 1427937499844430521
+    second: ice_aoe_12
+  - first:
+      213: -8084157111873749717
+    second: ice_aoe_13
+  - first:
+      213: 5441689313100053513
+    second: ice_aoe_14
+  - first:
+      213: 5155302419549919693
+    second: ice_aoe_15
+  - first:
+      213: -8189244796092622753
+    second: ice_aoe_16
+  - first:
+      213: 3597984013041473612
+    second: ice_aoe_17
+  - first:
+      213: -257232533494642260
+    second: ice_aoe_18
+  - first:
+      213: -5711107051915630616
+    second: ice_aoe_19
+  - first:
+      213: 4350797074926206833
+    second: ice_aoe_20
+  - first:
+      213: 5355520066488013182
+    second: ice_aoe_21
+  - first:
+      213: -4842570447902767761
+    second: ice_aoe_22
+  - first:
+      213: -46660819075803543
+    second: ice_aoe_23
+  - first:
+      213: -1866493003383337182
+    second: ice_aoe_24
+  - first:
+      213: 212238733158613618
+    second: ice_aoe_25
+  - first:
+      213: -7382824226238104391
+    second: ice_aoe_26
+  - first:
+      213: 3817163459831403037
+    second: ice_aoe_27
+  - first:
+      213: -1902215372033815679
+    second: ice_aoe_28
+  - first:
+      213: -647379882568862099
+    second: ice_aoe_29
+  - first:
+      213: 247065311603021544
+    second: ice_aoe_30
+  - first:
+      213: -5166103104853721117
+    second: ice_aoe_31
+  - first:
+      213: -6766899926564106808
+    second: ice_aoe_32
+  - first:
+      213: 2647571742052073967
+    second: ice_aoe_33
+  - first:
+      213: 1085751067446289746
+    second: ice_aoe_34
+  - first:
+      213: 6909686189621823327
+    second: ice_aoe_35
+  - first:
+      213: 4291326175593280937
+    second: ice_aoe_36
+  - first:
+      213: 2892414602783878656
+    second: ice_aoe_37
+  - first:
+      213: 1067917229413508571
+    second: ice_aoe_38
+  - first:
+      213: 8953861673050813716
+    second: ice_aoe_39
+  - first:
+      213: -5395186689787096857
+    second: ice_aoe_40
+  - first:
+      213: -4230184059245570919
+    second: ice_aoe_41
+  - first:
+      213: -9037939907344819279
+    second: ice_aoe_42
+  - first:
+      213: 803654731330960490
+    second: ice_aoe_43
+  - first:
+      213: 2492214403306006453
+    second: ice_aoe_44
+  - first:
+      213: -5298026127399489722
+    second: ice_aoe_45
+  - first:
+      213: 456845562118397375
+    second: ice_aoe_46
+  - first:
+      213: 7582625871690456535
+    second: ice_aoe_47
+  - first:
+      213: 7228994651280685019
+    second: ice_aoe_48
+  - first:
+      213: -8988338068715628064
+    second: ice_aoe_49
+  - first:
+      213: 979913303042160826
+    second: ice_aoe_50
+  - first:
+      213: -6284082577847583765
+    second: ice_aoe_51
+  - first:
+      213: -6663448259865263716
+    second: ice_aoe_52
+  - first:
+      213: -8939277824128508401
+    second: ice_aoe_53
+  - first:
+      213: -798159802054163673
+    second: ice_aoe_54
+  - first:
+      213: 2554262999207515479
+    second: ice_aoe_55
+  - first:
+      213: -8689774573099985114
+    second: ice_aoe_56
+  - first:
+      213: 2019055761328156666
+    second: ice_aoe_57
+  - first:
+      213: 1634801397009908651
+    second: ice_aoe_58
+  - first:
+      213: -1069864218030883621
+    second: ice_aoe_59
+  - first:
+      213: -3433293853568124972
+    second: ice_aoe_60
+  - first:
+      213: 941397150729184772
+    second: ice_aoe_61
+  - first:
+      213: 4209796140705499793
+    second: ice_aoe_62
+  - first:
+      213: -1400257107508621930
+    second: ice_aoe_63
+  - first:
+      213: -7399046916951432873
+    second: ice_aoe_64
+  - first:
+      213: -8606531121374191748
+    second: ice_aoe_65
+  - first:
+      213: -5855588253690177489
+    second: ice_aoe_66
+  - first:
+      213: -3245143457615142893
+    second: ice_aoe_67
+  - first:
+      213: 4896571146065749882
+    second: ice_aoe_68
+  - first:
+      213: 6706217599439995822
+    second: ice_aoe_69
+  - first:
+      213: -5872012828819502489
+    second: ice_aoe_70
+  - first:
+      213: 6474878495830083202
+    second: ice_aoe_71
+  - first:
+      213: -6453005596930972029
+    second: ice_aoe_72
+  - first:
+      213: 6644143352902081761
+    second: ice_aoe_73
+  - first:
+      213: -6206776538901055700
+    second: ice_aoe_74
+  - first:
+      213: 2667190971069449838
+    second: ice_aoe_75
+  - first:
+      213: 8515439169580361551
+    second: ice_aoe_76
+  - first:
+      213: -7975161486237864342
+    second: ice_aoe_77
+  - first:
+      213: 9203142575560007400
+    second: ice_aoe_78
+  - first:
+      213: -5448661412024214628
+    second: ice_aoe_79
+  - first:
+      213: 1777466370789073249
+    second: ice_aoe_80
+  - first:
+      213: -6718824867426274927
+    second: ice_aoe_81
+  - first:
+      213: -907964605347967996
+    second: ice_aoe_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 711
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb030fda1458fc9e0800000000000000
+      internalID: -1598912825555668804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 711
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72390205cd0508480800000000000000
+      internalID: -8899023956516760793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 710
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a429f53c7ff831400800000000000000
+      internalID: 293736695006728778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 731
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c801531796d8ce0800000000000000
+      internalID: -1401347974099858344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 709
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c44c325dc3be920800000000000000
+      internalID: 3020574861207817306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 709
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddd02880cb3f3020800000000000000
+      internalID: 2323641630850080223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 709
+        width: 73
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262be1914c188df80800000000000000
+      internalID: -8081566852081339806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 709
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7487fa6c0486290800000000000000
+      internalID: -7896990724502566966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 708
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfd88a555f6d07e0800000000000000
+      internalID: -1797658263869136944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 609
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44d6ef9176e74c60800000000000000
+      internalID: 7802458255131071567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 609
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2d1dad4ab0f99b0800000000000000
+      internalID: -5071321852722162978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 609
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0863dc55cd2056660800000000000000
+      internalID: 7378306709871998592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 609
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bacfaf279d01d310800000000000000
+      internalID: 1427937499844430521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 673
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d315e30fd4fcf80800000000000000
+      internalID: -8084157111873749717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 609
+        width: 75
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c3e555993c48b40800000000000000
+      internalID: 5441689313100053513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 674
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc91cf29c305b8740800000000000000
+      internalID: 5155302419549919693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 610
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58de261f35f95e80800000000000000
+      internalID: -8189244796092622753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 674
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c481fdc956b9ee130800000000000000
+      internalID: 3597984013041473612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 610
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9c068af502e6cf0800000000000000
+      internalID: -257232533494642260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 610
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7275025621eb0b0800000000000000
+      internalID: -5711107051915630616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 675
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ff8cc53e2216c30800000000000000
+      internalID: 4350797074926206833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 509
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e719e7e2021a25a40800000000000000
+      internalID: 5355520066488013182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 575
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6583fca5dbbbccb0800000000000000
+      internalID: -4842570447902767761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 509
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966de067b3a3a5ff0800000000000000
+      internalID: -46660819075803543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 510
+        width: 72
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f8595a082e816e0800000000000000
+      internalID: -1866493003383337182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 575
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2728f79d00602f200800000000000000
+      internalID: 212238733158613618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 509
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcfdeb6b70fa8990800000000000000
+      internalID: -7382824226238104391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 509
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d121ad841f949f430800000000000000
+      internalID: 3817163459831403037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 508
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b03af8239f995e0800000000000000
+      internalID: -1902215372033815679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 509
+        width: 68
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66bfb04d6b0407f0800000000000000
+      internalID: -647379882568862099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 509
+        width: 70
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e65b668790cd6300800000000000000
+      internalID: 247065311603021544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 410
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efb62ae8905e48b0800000000000000
+      internalID: -5166103104853721117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 411
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd878e8e542712a0800000000000000
+      internalID: -6766899926564106808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 410
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe14062d8701eb420800000000000000
+      internalID: 2647571742052073967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 410
+        width: 73
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25523a1e7dc511f00800000000000000
+      internalID: 1085751067446289746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 410
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57c4d9faf224ef50800000000000000
+      internalID: 6909686189621823327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 409
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5b2979b6add8b30800000000000000
+      internalID: 4291326175593280937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 409
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ee51ea1cbe32820800000000000000
+      internalID: 2892414602783878656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 408
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd526b4ef0102de00800000000000000
+      internalID: 1067917229413508571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 308
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415bd2680c1824c70800000000000000
+      internalID: 8953861673050813716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 307
+        width: 72
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e013526a427025b0800000000000000
+      internalID: -5395186689787096857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 307
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994d526b20e5b45c0800000000000000
+      internalID: -4230184059245570919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 308
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb92611a89c29280800000000000000
+      internalID: -9037939907344819279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 308
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c3b0f58b7272b00800000000000000
+      internalID: 803654731330960490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 308
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7aa25abcf169220800000000000000
+      internalID: 2492214403306006453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 308
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f6d99ae41a976b0800000000000000
+      internalID: -5298026127399489722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 308
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdd7474e9a075600800000000000000
+      internalID: 456845562118397375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 72
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dddbca4e06ea3960800000000000000
+      internalID: 7582625871690456535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 209
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7b8c0a55c825460800000000000000
+      internalID: 7228994651280685019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 209
+        width: 73
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e995151622034380800000000000000
+      internalID: -8988338068715628064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 210
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8f18215f9599d00800000000000000
+      internalID: 979913303042160826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 209
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb7c20a0347ac8a0800000000000000
+      internalID: -6284082577847583765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_52
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 274
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c914983bc1da683a0800000000000000
+      internalID: -6663448259865263716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_53
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 209
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e1b486e2e41f380800000000000000
+      internalID: -8939277824128508401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_54
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 275
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723c09c83ed5ce4f0800000000000000
+      internalID: -798159802054163673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_55
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 209
+        width: 72
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75510ba2aa0927320800000000000000
+      internalID: 2554262999207515479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_56
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 274
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6275720f018b76780800000000000000
+      internalID: -8689774573099985114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_57
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 208
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affabab7480250c10800000000000000
+      internalID: 2019055761328156666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_58
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 275
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba38613853bffa610800000000000000
+      internalID: 1634801397009908651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_59
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 250
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc3e5e79241721f0800000000000000
+      internalID: -1069864218030883621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_60
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 108
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d73a883e6d7a50d0800000000000000
+      internalID: -3433293853568124972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_61
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 175
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40627c988b3801d00800000000000000
+      internalID: 941397150729184772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_62
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 107
+        width: 69
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19acf8719433c6a30800000000000000
+      internalID: 4209796140705499793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_63
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 174
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d8bb06499419ce0800000000000000
+      internalID: -1400257107508621930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_64
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 170
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75129a6e70e415990800000000000000
+      internalID: -7399046916951432873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_65
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 107
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f95226b857f8880800000000000000
+      internalID: -8606531121374191748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_66
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 108
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28d8dbe185ccbea0800000000000000
+      internalID: -5855588253690177489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_67
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 108
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310aaa3083fe6f2d0800000000000000
+      internalID: -3245143457615142893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_68
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 109
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a772da2a38d14f340800000000000000
+      internalID: 4896571146065749882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_69
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 110
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea308192065411d50800000000000000
+      internalID: 6706217599439995822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_70
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 111
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a4da5817b628ea0800000000000000
+      internalID: -5872012828819502489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_71
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 172
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28684c3cfa36bd950800000000000000
+      internalID: 6474878495830083202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_72
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 148
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386625d59915276a0800000000000000
+      internalID: -6453005596930972029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_73
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 146
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec50826d2db43c50800000000000000
+      internalID: 6644143352902081761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_74
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 12
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27f29e6f991dd9a0800000000000000
+      internalID: -6206776538901055700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_75
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 72
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6649ba8e04c30520800000000000000
+      internalID: 2667190971069449838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_76
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 13
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47e849decaec2670800000000000000
+      internalID: 8515439169580361551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_77
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 72
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e6a6ae1e8825190800000000000000
+      internalID: -7975161486237864342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_78
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 13
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee1781896128bf70800000000000000
+      internalID: 9203142575560007400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_79
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 72
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b1be260577264b0800000000000000
+      internalID: -5448661412024214628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_80
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 12
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161e51f2f34daa810800000000000000
+      internalID: 1777466370789073249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_81
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 72
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191fef48160f1c2a0800000000000000
+      internalID: -6718824867426274927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_aoe_82
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 11
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c4b9580034663f0800000000000000
+      internalID: -907964605347967996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_aoe_0: -1598912825555668804
+      ice_aoe_1: -8899023956516760793
+      ice_aoe_10: -5071321852722162978
+      ice_aoe_11: 7378306709871998592
+      ice_aoe_12: 1427937499844430521
+      ice_aoe_13: -8084157111873749717
+      ice_aoe_14: 5441689313100053513
+      ice_aoe_15: 5155302419549919693
+      ice_aoe_16: -8189244796092622753
+      ice_aoe_17: 3597984013041473612
+      ice_aoe_18: -257232533494642260
+      ice_aoe_19: -5711107051915630616
+      ice_aoe_2: 293736695006728778
+      ice_aoe_20: 4350797074926206833
+      ice_aoe_21: 5355520066488013182
+      ice_aoe_22: -4842570447902767761
+      ice_aoe_23: -46660819075803543
+      ice_aoe_24: -1866493003383337182
+      ice_aoe_25: 212238733158613618
+      ice_aoe_26: -7382824226238104391
+      ice_aoe_27: 3817163459831403037
+      ice_aoe_28: -1902215372033815679
+      ice_aoe_29: -647379882568862099
+      ice_aoe_3: -1401347974099858344
+      ice_aoe_30: 247065311603021544
+      ice_aoe_31: -5166103104853721117
+      ice_aoe_32: -6766899926564106808
+      ice_aoe_33: 2647571742052073967
+      ice_aoe_34: 1085751067446289746
+      ice_aoe_35: 6909686189621823327
+      ice_aoe_36: 4291326175593280937
+      ice_aoe_37: 2892414602783878656
+      ice_aoe_38: 1067917229413508571
+      ice_aoe_39: 8953861673050813716
+      ice_aoe_4: 3020574861207817306
+      ice_aoe_40: -5395186689787096857
+      ice_aoe_41: -4230184059245570919
+      ice_aoe_42: -9037939907344819279
+      ice_aoe_43: 803654731330960490
+      ice_aoe_44: 2492214403306006453
+      ice_aoe_45: -5298026127399489722
+      ice_aoe_46: 456845562118397375
+      ice_aoe_47: 7582625871690456535
+      ice_aoe_48: 7228994651280685019
+      ice_aoe_49: -8988338068715628064
+      ice_aoe_5: 2323641630850080223
+      ice_aoe_50: 979913303042160826
+      ice_aoe_51: -6284082577847583765
+      ice_aoe_52: -6663448259865263716
+      ice_aoe_53: -8939277824128508401
+      ice_aoe_54: -798159802054163673
+      ice_aoe_55: 2554262999207515479
+      ice_aoe_56: -8689774573099985114
+      ice_aoe_57: 2019055761328156666
+      ice_aoe_58: 1634801397009908651
+      ice_aoe_59: -1069864218030883621
+      ice_aoe_6: -8081566852081339806
+      ice_aoe_60: -3433293853568124972
+      ice_aoe_61: 941397150729184772
+      ice_aoe_62: 4209796140705499793
+      ice_aoe_63: -1400257107508621930
+      ice_aoe_64: -7399046916951432873
+      ice_aoe_65: -8606531121374191748
+      ice_aoe_66: -5855588253690177489
+      ice_aoe_67: -3245143457615142893
+      ice_aoe_68: 4896571146065749882
+      ice_aoe_69: 6706217599439995822
+      ice_aoe_7: -7896990724502566966
+      ice_aoe_70: -5872012828819502489
+      ice_aoe_71: 6474878495830083202
+      ice_aoe_72: -6453005596930972029
+      ice_aoe_73: 6644143352902081761
+      ice_aoe_74: -6206776538901055700
+      ice_aoe_75: 2667190971069449838
+      ice_aoe_76: 8515439169580361551
+      ice_aoe_77: -7975161486237864342
+      ice_aoe_78: 9203142575560007400
+      ice_aoe_79: -5448661412024214628
+      ice_aoe_8: -1797658263869136944
+      ice_aoe_80: 1777466370789073249
+      ice_aoe_81: -6718824867426274927
+      ice_aoe_82: -907964605347967996
+      ice_aoe_9: 7802458255131071567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3205 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFile": "src/data/codex.ts",
+  "count": 81,
+  "entries": [
+    {
+      "id": "codex_foundation",
+      "name": "방주의 주춧돌",
+      "icon": "🏛️",
+      "category": "resource",
+      "desc": "방주 성채의 성벽과 기반을 보강하여 시설 유지 부담을 영구 경감합니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "wood",
+          "name": "목재",
+          "amount": 500
+        },
+        {
+          "type": "resource",
+          "key": "stone",
+          "name": "석재",
+          "amount": 500
+        }
+      ],
+      "bonus": {
+        "label": "영지 시설 유지비 -5% 감면",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 5,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_iron_line",
+      "name": "철혈의 보급선",
+      "icon": "⚙️",
+      "category": "resource",
+      "desc": "고순도 철광석과 가공된 석탄으로 방어구를 단련합니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "iron",
+          "name": "철광석",
+          "amount": 400
+        },
+        {
+          "type": "resource",
+          "key": "coal",
+          "name": "석탄",
+          "amount": 200
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +10 영구 증가",
+        "atk": 0,
+        "def": 10,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_rations",
+      "name": "심연의 비축식량",
+      "icon": "🍖",
+      "category": "resource",
+      "desc": "염장 식량과 가죽 배낭으로 원정대의 기초 생명력을 강화합니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "food",
+          "name": "식량",
+          "amount": 600
+        },
+        {
+          "type": "resource",
+          "key": "leather",
+          "name": "가죽",
+          "amount": 150
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 HP +60 영구 증가",
+        "atk": 0,
+        "def": 0,
+        "hp": 60,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ether_resonance",
+      "name": "에테르 마도 공명",
+      "icon": "✨",
+      "category": "resource",
+      "desc": "고밀도 에테르와 마력수정의 파동을 동기화하여 지혜의 마력을 각성합니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "ether",
+          "name": "에테르",
+          "amount": 500
+        },
+        {
+          "type": "resource",
+          "key": "crystal",
+          "name": "마력수정",
+          "amount": 100
+        }
+      ],
+      "bonus": {
+        "label": "파티 마법 공격력 +12 & 최대 MP +30",
+        "atk": 12,
+        "def": 0,
+        "hp": 0,
+        "mp": 30,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_explorer_gear",
+      "name": "개척자의 완비 장구",
+      "icon": "🎒",
+      "category": "supply",
+      "desc": "지하 탐색에 필수적인 장비들을 완비하여 흑무의 공포를 늦춥니다.",
+      "requirements": [
+        {
+          "type": "supply",
+          "key": "torch",
+          "name": "횃불",
+          "amount": 10
+        },
+        {
+          "type": "supply",
+          "key": "bandage",
+          "name": "치유 붕대",
+          "amount": 5
+        },
+        {
+          "type": "supply",
+          "key": "pickaxe",
+          "name": "채굴 곡괭이",
+          "amount": 5
+        }
+      ],
+      "bonus": {
+        "label": "파티 피해 감소 3% & 행동속도 +3",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 3,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 3,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_consecration",
+      "name": "성역의 퇴마 구비품",
+      "icon": "💧",
+      "category": "supply",
+      "desc": "축성된 성수와 굳건한 열쇠로 악령의 저주를 원천 차단합니다.",
+      "requirements": [
+        {
+          "type": "supply",
+          "key": "holy_water",
+          "name": "정화의 성수",
+          "amount": 5
+        },
+        {
+          "type": "supply",
+          "key": "key",
+          "name": "던전 열쇠",
+          "amount": 5
+        },
+        {
+          "type": "supply",
+          "key": "rift_anchor",
+          "name": "균열의 닻",
+          "amount": 2
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +8 & 행운 +5",
+        "atk": 0,
+        "def": 8,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 5,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_enhanced_breakthrough",
+      "name": "심연 돌파 정예 보급 세트",
+      "icon": "✨🔥",
+      "category": "supply",
+      "desc": "에테르 횃불의 밝은 빛과 던전 도시락의 원기, 심연 곡괭이의 파쇄력으로 미지의 심연을 전격 돌파하는 정예 원정 보급 세트입니다.",
+      "requirements": [
+        {
+          "type": "supply",
+          "key": "enhanced_torch",
+          "name": "에테르 횃불",
+          "amount": 4
+        },
+        {
+          "type": "supply",
+          "key": "enhanced_food",
+          "name": "던전 도시락",
+          "amount": 4
+        },
+        {
+          "type": "supply",
+          "key": "enhanced_pickaxe",
+          "name": "심연 곡괭이",
+          "amount": 3
+        }
+      ],
+      "bonus": {
+        "label": "파티 피해 감소 4% & 행동속도 +5",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 5,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 4,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_enhanced_sanctuary",
+      "name": "성역 축성 퇴마 보급 세트",
+      "icon": "💧✨",
+      "category": "supply",
+      "desc": "여신의 성수와 성유 붕대의 정화력, 황금 열쇠와 심연의 닻이 지닌 차원 결계로 마물의 저주와 위기를 극복하는 최고위 퇴마 구비품…",
+      "requirements": [
+        {
+          "type": "supply",
+          "key": "enhanced_bandage",
+          "name": "성유 붕대",
+          "amount": 4
+        },
+        {
+          "type": "supply",
+          "key": "enhanced_holy_water",
+          "name": "여신의 성수",
+          "amount": 4
+        },
+        {
+          "type": "supply",
+          "key": "enhanced_key",
+          "name": "황금 열쇠",
+          "amount": 3
+        },
+        {
+          "type": "supply",
+          "key": "enhanced_rift_anchor",
+          "name": "심연의 닻",
+          "amount": 2
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +18 & 최대 HP +100 & 행운 +6",
+        "atk": 0,
+        "def": 18,
+        "hp": 100,
+        "mp": 0,
+        "spd": 0,
+        "luck": 6,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_beast_hunter",
+      "name": "심연의 포식자 추적록",
+      "icon": "🦴",
+      "category": "material",
+      "desc": "심연 짐승들의 골격과 억센 모피를 분석하여 치명적인 급소를 노립니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "bone",
+          "name": "짐승 뼈",
+          "amount": 150
+        },
+        {
+          "type": "resource",
+          "key": "leather",
+          "name": "가죽",
+          "amount": 120
+        }
+      ],
+      "bonus": {
+        "label": "치명타 확률 +3% 영구 증가",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 3,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_dark_essence",
+      "name": "공허의 융합 정수",
+      "icon": "🌑",
+      "category": "material",
+      "desc": "공허의 파편과 암흑 정수를 제련하여 무기에 깃든 파멸의 위력을 끌어올립니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "void_shard",
+          "name": "공허 파편",
+          "amount": 60
+        },
+        {
+          "type": "resource",
+          "key": "dark_essence",
+          "name": "암흑 정수",
+          "amount": 20
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +4% & 공격력 +10",
+        "atk": 10,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 4,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_enchant_echo",
+      "name": "마도 각인의 잔향",
+      "icon": "⭐",
+      "category": "material",
+      "desc": "접두석과 접미석의 양극 마력을 조화시켜 궁극의 일격을 구현합니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "prefix_stone",
+          "name": "일반 접두석",
+          "amount": 15
+        },
+        {
+          "type": "resource",
+          "key": "suffix_stone",
+          "name": "일반 접미석",
+          "amount": 15
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +15 영구 증가",
+        "atk": 15,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_void_weave",
+      "name": "공허 방직과 비전 직조록",
+      "icon": "🧵",
+      "category": "material",
+      "desc": "심연의 약초 정기와 정령 실크를 공허 파편 및 마력 수정의 비전 파동과 교직하여 마도 방벽과 마나 순환을 극대화합니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "silk",
+          "name": "실크",
+          "amount": 80
+        },
+        {
+          "type": "resource",
+          "key": "herb",
+          "name": "약초",
+          "amount": 150
+        },
+        {
+          "type": "resource",
+          "key": "crystal",
+          "name": "마력수정",
+          "amount": 60
+        },
+        {
+          "type": "resource",
+          "key": "void_shard",
+          "name": "공허 파편",
+          "amount": 40
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 MP +60 & 모든 피해 +5%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 60,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_dark_forge_material",
+      "name": "심연 골편과 암흑 정련술",
+      "icon": "🦴",
+      "category": "material",
+      "desc": "억센 마수 골격과 질긴 가죽을 흑연의 고열과 암흑 정수, 순수 접두석의 파동으로 담금질하여 무구의 파괴력을 극한으로 끌어올립니다.",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "bone",
+          "name": "짐승 뼈",
+          "amount": 150
+        },
+        {
+          "type": "resource",
+          "key": "coal",
+          "name": "석탄",
+          "amount": 150
+        },
+        {
+          "type": "resource",
+          "key": "leather",
+          "name": "가죽",
+          "amount": 100
+        },
+        {
+          "type": "resource",
+          "key": "dark_essence",
+          "name": "암흑 정수",
+          "amount": 30
+        },
+        {
+          "type": "resource",
+          "key": "pure_prefix_stone",
+          "name": "순수 접두석",
+          "amount": 5
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +20 & 치명타율 +4%",
+        "atk": 20,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 4,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_pure_enchant_harmony",
+      "name": "순수 마도석과 비전 융합록",
+      "icon": "🌟",
+      "category": "material",
+      "desc": "심연 심층에서 채취한 순수 접두·접미석의 양극 마력을 마력 수정과 정령 실크의 유연함으로 융합시켜 전역 능력치를 고루 각성시킵니…",
+      "requirements": [
+        {
+          "type": "resource",
+          "key": "pure_prefix_stone",
+          "name": "순수 접두석",
+          "amount": 6
+        },
+        {
+          "type": "resource",
+          "key": "pure_suffix_stone",
+          "name": "순수 접미석",
+          "amount": 6
+        },
+        {
+          "type": "resource",
+          "key": "crystal",
+          "name": "마력수정",
+          "amount": 80
+        },
+        {
+          "type": "resource",
+          "key": "silk",
+          "name": "실크",
+          "amount": 60
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +15 & 방어력 +15 & 전능력치 +2",
+        "atk": 15,
+        "def": 15,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t1",
+      "name": "수습 대장장이의 입문 장구",
+      "icon": "🗡️",
+      "category": "armory",
+      "desc": "병기창 1단계에서 단조된 기초 철검과 경량 가죽 갑옷, 은빛 반지의 표준 입문 구성.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t1_sword",
+          "name": "수습 대장장이의 철검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t1_armor",
+          "name": "수습 가죽 갑옷",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t1_ring",
+          "name": "은빛 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +8 & 방어력 +5",
+        "atk": 8,
+        "def": 5,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t2",
+      "name": "단련된 강철 중보병 세트",
+      "icon": "🔱",
+      "category": "armory",
+      "desc": "병기창 2단계의 석탄 열기로 단련한 기병창과 두터운 판금갑, 결계 목걸이의 견고한 중보병 장구.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t2_spear",
+          "name": "강철 기병창",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t2_armor",
+          "name": "정련 강철 판금갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t2_necklace",
+          "name": "수호 결계 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 HP +80 & 방어력 +8",
+        "atk": 0,
+        "def": 8,
+        "hp": 80,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t3",
+      "name": "마도 룬 각인 원소 학도 세트",
+      "icon": "🪄",
+      "category": "armory",
+      "desc": "병기창 3단계에서 마력 수정을 주입해 룬을 새긴 마도 지팡이와 공명 로브, 영혼 부적.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t3_staff",
+          "name": "원소 마도 지팡이",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t3_robe",
+          "name": "원소 공명 로브",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t3_amulet",
+          "name": "영혼 공명 부적",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +12 & 최대 MP +40",
+        "atk": 12,
+        "def": 0,
+        "hp": 0,
+        "mp": 40,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t4",
+      "name": "흑요석 그림자 암살 장구",
+      "icon": "🗡️",
+      "category": "armory",
+      "desc": "병기창 4단계의 흑요석과 에테르를 결속한 기습 단검과 정예 가죽 경갑, 에테르 심장 반지. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t4_dagger",
+          "name": "환영 흑요석 단검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t4_leather",
+          "name": "흑요석 정예 경갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t4_ring",
+          "name": "에테르 심장 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +15 & 피해 감소 +3%",
+        "atk": 0,
+        "def": 15,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 3,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t5",
+      "name": "심연 공허의 중포격 무구",
+      "icon": "🔫",
+      "category": "armory",
+      "desc": "병기창 5단계의 공허 파편을 제련해 결전 화력을 부여한 파멸포와 수호 판금갑, 왜곡 부적. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t5_gun",
+          "name": "모노리스 파멸포",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t5_plate",
+          "name": "공허 지배 수호갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t5_amulet",
+          "name": "차원 왜곡 부적",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +5% & 공격력 +15",
+        "atk": 15,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t6",
+      "name": "진홍 혈염의 결전 사격 무구",
+      "icon": "🏹",
+      "category": "armory",
+      "desc": "병기창 6단계의 진홍빛 혈염 권능을 머금은 환영궁과 선혈 로브, 불멸 목걸이. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t6_bow",
+          "name": "혈염 환영궁",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t6_robe",
+          "name": "진홍 선혈 로브",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t6_necklace",
+          "name": "불멸 선혈 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "치명타율 +4% & 공격력 +18",
+        "atk": 18,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 4,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t7",
+      "name": "망각 사신의 영혼 파열 장구",
+      "icon": "🔱",
+      "category": "armory",
+      "desc": "병기창 7단계의 망각 묘역 원혼 에너지를 벼려낸 사령 극창과 철벽 사령갑, 속박 반지. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t7_spear",
+          "name": "사령 절단 극창",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t7_plate",
+          "name": "망각 철벽 사령갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t7_ring",
+          "name": "사령 속박 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +4 & 모든 피해 +6%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 4,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 6,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t8",
+      "name": "단죄 성역의 심판 대주교 무구",
+      "icon": "🪄",
+      "category": "armory",
+      "desc": "병기창 8단계의 단죄 요새 결계 강철로 축성된 대지팡이와 단죄 성의, 심판 부적. [에픽 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t8_staff",
+          "name": "단죄 성역 대지팡이",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t8_robe",
+          "name": "칠흑 단죄 성의",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t8_amulet",
+          "name": "단죄 심판 부적",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +20 & 피해 감소 +4%",
+        "atk": 0,
+        "def": 20,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 4,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t9",
+      "name": "만화경 환영의 차원 저격 장구",
+      "icon": "🔫",
+      "category": "armory",
+      "desc": "병기창 9단계의 거울 차원 굴절 마력을 담은 환영 마총과 굴절 경갑, 진실 목걸이. [에픽 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t9_gun",
+          "name": "환영 굴절 마총",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t9_leather",
+          "name": "만화경 환영 경갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t9_necklace",
+          "name": "미궁 진실 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행운 +8 & 치명타율 +5%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 8,
+        "critRate": 5,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_armory_t10",
+      "name": "절대 종말의 심연 신화 무구",
+      "icon": "👑",
+      "category": "armory",
+      "desc": "병기창 10단계, 심연의 정점에 도달한 마도 공학의 궁극 초월 장비 3종 세트. [에픽 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_t10_sword",
+          "name": "절대 종말의 심연검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t10_armor",
+          "name": "아스모데우스 절대갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_t10_ring",
+          "name": "절대 종말 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +10% & 공격력/방어력 +25 & HP +150",
+        "atk": 25,
+        "def": 25,
+        "hp": 150,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 10,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_1",
+      "name": "1F 침묵의 감시자 보스 세트",
+      "icon": "👁️",
+      "category": "boss_equip",
+      "desc": "1층 지배자 [침묵의 감시자]를 처치하고 회수한 전설의 고유 3종 무구 세트.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_1_wpn",
+          "name": "감시자의 심안 대검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_1_arm",
+          "name": "망자의 감시 흉갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_1_acc",
+          "name": "침묵의 시선 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +10 & 방어력 +8",
+        "atk": 10,
+        "def": 8,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_2",
+      "name": "2F 망령의 군주 보스 세트",
+      "icon": "💀",
+      "category": "boss_equip",
+      "desc": "2층 지배자 [망령의 군주]가 수많은 원혼을 수확하던 사신의 무구 세트.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_2_wpn",
+          "name": "영혼 수확자의 사신 낫",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_2_arm",
+          "name": "망령 군주의 유령 로브",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_2_acc",
+          "name": "원한의 영혼석 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 MP +50 & 공격력 +14",
+        "atk": 14,
+        "def": 0,
+        "hp": 0,
+        "mp": 50,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_3",
+      "name": "3F 원초의 골렘 보스 세트",
+      "icon": "🗿",
+      "category": "boss_equip",
+      "desc": "3층 광맥의 수호자 [원초의 골렘]의 거암을 깎아 만든 중장갑 세트.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_3_wpn",
+          "name": "광맥 파쇄 대형 해머",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_3_arm",
+          "name": "태고 광맥의 거인 갑주",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_3_acc",
+          "name": "대지의 심장 수호 인장",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 HP +100 & 방어력 +12",
+        "atk": 0,
+        "def": 12,
+        "hp": 100,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_4",
+      "name": "4F 심연의 시공 왜곡자 보스 세트",
+      "icon": "🌀",
+      "category": "boss_equip",
+      "desc": "4층 차원 균열을 지배하던 [심연의 시공 왜곡자]의 잔해로 완성된 시공간 장구. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_4_wpn",
+          "name": "시공 왜곡의 비전 지팡이",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_4_arm",
+          "name": "시공 왜곡자의 성운 로브",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_4_acc",
+          "name": "차원 앵커의 비전 마도구",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +5 & 치명타율 +3%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 5,
+        "luck": 0,
+        "critRate": 3,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_5",
+      "name": "5F 공허의 지배자 보스 세트",
+      "icon": "🌌",
+      "category": "boss_equip",
+      "desc": "5층 나락의 심연에서 군림하던 [공허의 지배자]의 모노리스 파멸 세트. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_5_wpn",
+          "name": "모노리스 공허 분쇄포",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_5_arm",
+          "name": "공허 지배자의 멸망 중갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_5_acc",
+          "name": "모노리스의 파멸 핵 성물",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +6% & 파티 공격력 +16",
+        "atk": 16,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 6,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_6",
+      "name": "6F 핏빛 성역의 지배자 보스 세트",
+      "icon": "🍷",
+      "category": "boss_equip",
+      "desc": "6층 핏빛 성역의 지배자 [핏빛 대공]의 선혈 예복과 흡혈 마검. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_6_wpn",
+          "name": "진홍 군주의 흡혈 마검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_6_arm",
+          "name": "핏빛 대공의 선혈 예복",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_6_acc",
+          "name": "진홍 마안의 흡혈 루비",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +18 & 치명타율 +4%",
+        "atk": 18,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 4,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_7",
+      "name": "7F 망각의 묘지기 보스 세트",
+      "icon": "⛏️",
+      "category": "boss_equip",
+      "desc": "7층 망각 묘역에서 시신을 파헤치고 영혼을 참살하던 [망각의 묘지기]의 사령 장구. [희귀 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_7_wpn",
+          "name": "망각 묘지기의 영혼 참살낫",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_7_arm",
+          "name": "망각 사신의 칠흑 사령의",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_7_acc",
+          "name": "영혼 속박의 사슬 인장",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "골드 획득 +10% & 행운 +6",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 6,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 10
+      }
+    },
+    {
+      "id": "codex_boss_set_8",
+      "name": "8F 타락한 성기사단장 보스 세트",
+      "icon": "⚔️",
+      "category": "boss_equip",
+      "desc": "8층 단죄의 성채를 방어하던 [타락한 성기사단장]의 단죄 성검과 불패 판금갑. [에픽 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_8_wpn",
+          "name": "타락 기사단장의 단죄 성검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_8_arm",
+          "name": "칠흑 성역의 불패 판금갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_8_acc",
+          "name": "단죄 수호자의 칠흑 성배",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 피해 감소 +5% & 방어력 +18",
+        "atk": 0,
+        "def": 18,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 5,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_9",
+      "name": "9F 거울 미궁의 지배자 보스 세트",
+      "icon": "🪞",
+      "category": "boss_equip",
+      "desc": "9층 환영의 미궁을 뒤흔들던 [거울 미궁의 지배자]의 차원 마도봉과 거울 외투. [에픽 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_9_wpn",
+          "name": "만화경 환영의 차원 마도봉",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_9_arm",
+          "name": "환영 차원의 거울 외투",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_9_acc",
+          "name": "진실의 거울 마도 파편",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +6 & 치명타율 +5%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 6,
+        "luck": 0,
+        "critRate": 5,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_boss_set_10",
+      "name": "10F 심연의 군주 아스모데우스 보스 세트",
+      "icon": "👿",
+      "category": "boss_equip",
+      "desc": "10층 심연의 심장부 정점에 군림하던 [심연의 군주 아스모데우스]의 파멸검과 종말 왕관. [에픽 등급 이상]",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "boss_uniq_10_wpn",
+          "name": "종말의 심연 파멸검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_10_arm",
+          "name": "아스모데우스의 종말 성의",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "boss_uniq_10_acc",
+          "name": "심연 지배자의 종말 왕관",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +10% & 최대 HP +120 & 공격력 +20",
+        "atk": 20,
+        "def": 0,
+        "hp": 120,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 10,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_vanguard",
+      "name": "차원 투사의 불패 참격 세트",
+      "icon": "🗡️",
+      "category": "arena_equip",
+      "desc": "차원 아레나 명예 암시장에서 수여되는 투사의 처형검, 불패 판금갑, 결전 목걸이로 구성된 전열 지휘관의 불패 방진 무구.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_sword",
+          "name": "투사의 처형검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_plate",
+          "name": "투사의 불패 판금갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_necklace",
+          "name": "투사의 결전 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +18 & 최대 HP +120 & 피해 감소 +3%",
+        "atk": 0,
+        "def": 18,
+        "hp": 120,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 3,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_assault",
+      "name": "차원 투사의 강습 파쇄 세트",
+      "icon": "🔱",
+      "category": "arena_equip",
+      "desc": "적의 중장갑 방진을 일격에 붕괴시키는 투사의 파쇄창, 불패 판금갑, 용맹 목걸이의 돌격 분쇄 무구.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_spear",
+          "name": "투사의 파쇄창",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_plate",
+          "name": "투사의 불패 판금갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_amulet",
+          "name": "투사의 용맹 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +20 & 방어력 +12 & 치명타율 +3%",
+        "atk": 20,
+        "def": 12,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 3,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_skirmisher",
+      "name": "차원 투사의 신속 암영 세트",
+      "icon": "🗡️",
+      "category": "arena_equip",
+      "desc": "선제 기습과 급소 암살에 특화된 투사의 암살 비수, 신속 경갑주, 영광 반지의 결투 암살 무구.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_dagger",
+          "name": "투사의 암살 비수",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_leather",
+          "name": "투사의 신속 경갑주",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_ring",
+          "name": "투사의 영광 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +6 & 치명타율 +5% & 공격력 +15",
+        "atk": 15,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 6,
+        "luck": 0,
+        "critRate": 5,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_sniper",
+      "name": "차원 투사의 정밀 저격 세트",
+      "icon": "🏹",
+      "category": "arena_equip",
+      "desc": "원거리에서 적의 심장을 꿰뚫는 투사의 초장거리 저격궁, 신속 경갑주, 용맹 목걸이의 저격 무구.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_bow",
+          "name": "투사의 저격궁",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_leather",
+          "name": "투사의 신속 경갑주",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_amulet",
+          "name": "투사의 용맹 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +22 & 치명타율 +4% & 행동속도 +4",
+        "atk": 22,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 4,
+        "luck": 0,
+        "critRate": 4,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_arcane",
+      "name": "차원 투사의 비전 원소 세트",
+      "icon": "🪄",
+      "category": "arena_equip",
+      "desc": "차원 에테르 마력을 공명해 비전 폭격을 쏟아붓는 투사의 원소 마도봉, 마나 성의, 결전 목걸이.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_staff",
+          "name": "투사의 원소 마도봉",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_robe",
+          "name": "투사의 마나 성의",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_necklace",
+          "name": "투사의 결전 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 MP +70 & 공격력 +18 & 방어력 +10",
+        "atk": 18,
+        "def": 10,
+        "hp": 0,
+        "mp": 70,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_gunner",
+      "name": "차원 투사의 에테르 결전 세트",
+      "icon": "🔫",
+      "category": "arena_equip",
+      "desc": "에테르 탄환을 고속 연사하여 전선을 초토화하는 투사의 결전 마총, 마나 성의, 영광 반지의 제식 사격 무구.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_gun",
+          "name": "투사의 결전 마총",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_robe",
+          "name": "투사의 마나 성의",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_ring",
+          "name": "투사의 영광 반지",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +5% & 파티 공격력 +18 & 행동속도 +4",
+        "atk": 18,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 4,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_three_armors",
+      "name": "차원 투사의 3대 제식 방호 갑주 세트",
+      "icon": "🛡️",
+      "category": "arena_equip",
+      "desc": "중장갑, 경갑, 마도 로브로 이어지는 차원 투사의 3대 제식 방호 갑주(불패 판금갑, 신속 경갑주, 마나 성의) 세트.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_plate",
+          "name": "투사의 불패 판금갑",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_leather",
+          "name": "투사의 신속 경갑주",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_robe",
+          "name": "투사의 마나 성의",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +25 & 최대 HP +150 & 피해 감소 +4%",
+        "atk": 0,
+        "def": 25,
+        "hp": 150,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 4,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_jewelry",
+      "name": "차원 투사의 승전 영예 장신구 세트",
+      "icon": "👑",
+      "category": "arena_equip",
+      "desc": "아레나에서 승리를 거듭한 전설적 투사에게만 허락된 3대 영예 장신구(영광 반지, 결전 목걸이, 용맹 목걸이)의 총람.",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_ring",
+          "name": "투사의 영광 반지",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_necklace",
+          "name": "투사의 결전 목걸이",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_amulet",
+          "name": "투사의 용맹 목걸이",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 스탯 +5 & 모든 피해 +5%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_arena_six_weapons",
+      "name": "차원 투사 6대 제식 병기 총람",
+      "icon": "⚔️",
+      "category": "arena_equip",
+      "desc": "명예 암시장을 상징하는 차원 투사의 6대 전술 제식 무기(검, 창, 마총, 활, 지팡이, 비수)를 모두 모아 완성한 전설의 병기…",
+      "requirements": [
+        {
+          "type": "equipment",
+          "key": "equip_arena_sword",
+          "name": "투사의 처형검",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_spear",
+          "name": "투사의 파쇄창",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_gun",
+          "name": "투사의 결전 마총",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_bow",
+          "name": "투사의 저격궁",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_staff",
+          "name": "투사의 원소 마도봉",
+          "amount": 1
+        },
+        {
+          "type": "equipment",
+          "key": "equip_arena_dagger",
+          "name": "투사의 암살 비수",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +35 & 치명타율 +6% & 모든 피해 +5%",
+        "atk": 35,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 6,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_book_monster_low",
+      "name": "심연 상층 마물 비전서군",
+      "icon": "🦇",
+      "category": "skillbook",
+      "desc": "심연 1~3층에 서식하는 대표 마물들의 고유 비기가 담긴 마도서 4종을 영구 서고에 보존합니다.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_stalker",
+          "name": "마도서: 그림자 기습",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_rot_slime",
+          "name": "마도서: 독성 분사",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_tomb_banshee",
+          "name": "마도서: 비탄의 절규",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_crystal_scorpion",
+          "name": "마도서: 비전 침 찌르기",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 물리 공격력 +12 & 방어력 +8",
+        "atk": 12,
+        "def": 8,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_book_monster_mid",
+      "name": "심연 중층 마물 비전서군",
+      "icon": "⏳",
+      "category": "skillbook",
+      "desc": "균열과 종언의 제단(4~5층)을 배회하는 마물들의 시공간 및 흑염 마력이 담긴 마도서 4종.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_rift_stalker",
+          "name": "마도서: 차원 도약 습격",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_dimension_eater",
+          "name": "마도서: 차원 균열 붕괴",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_altar_cultist",
+          "name": "마도서: 묵시록의 흑염",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_monolith_guardian",
+          "name": "마도서: 파멸의 모노리스 강타",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 마법 공격력 +16 & 최대 MP +50",
+        "atk": 16,
+        "def": 0,
+        "hp": 0,
+        "mp": 50,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_book_monster_high",
+      "name": "심연 심층 마물 비전서군",
+      "icon": "🍷",
+      "category": "skillbook",
+      "desc": "진홍의 혈계와 망각의 묘역(6~7층) 마물들의 흡혈 권능과 사령의 냉기가 담긴 마도서 4종.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_blood_wolf",
+          "name": "마도서: 물어뜯기",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_crimson_vampire",
+          "name": "마도서: 진홍의 연회",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_oblivion_ghost",
+          "name": "마도서: 한기 서린 손아귀",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_bone_golem",
+          "name": "마도서: 뼈 분쇄",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 HP +120 & 피해 감소 +4%",
+        "atk": 0,
+        "def": 0,
+        "hp": 120,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 4,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_book_monster_deep",
+      "name": "심연 나락 마물 비전서군",
+      "icon": "🪐",
+      "category": "skillbook",
+      "desc": "단죄의 요새, 거울의 미궁, 심연 최심부(8~10층) 마물들의 치명적 비전 마도서 4종.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_fallen_paladin",
+          "name": "마도서: 칠흑의 검",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_mirror_phantom",
+          "name": "마도서: 일루전 스트라이크",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_abyssal_fiend",
+          "name": "마도서: 악마의 손톱",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_m_monster_abyssal_harbinger",
+          "name": "마도서: 공허의 특이점",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +5 & 치명타율 +5%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 5,
+        "luck": 0,
+        "critRate": 5,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_book_boss_low",
+      "name": "지배자의 비전서: 1~5층편",
+      "icon": "👑",
+      "category": "skillbook",
+      "desc": "1F~5F 보스들의 특수 비기가 담긴 고유 마도서 5종을 모두 수집한 위업.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_colossus_core",
+          "name": "비전서: 흑핵의 영구동결 [1F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_deathknight_reap",
+          "name": "비전서: 사령의 영혼 수확 [2F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_behemoth_eruption",
+          "name": "비전서: 광맥의 마도 분출 [3F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_chrono_warp",
+          "name": "비전서: 시공간 차원 붕괴 [4F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_void_cataclysm",
+          "name": "비전서: 원초의 공허 묵시록 [5F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +7% & 공격력 +15",
+        "atk": 15,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 7,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_book_boss_high",
+      "name": "군주의 비전서: 6~10층편",
+      "icon": "📖",
+      "category": "skillbook",
+      "desc": "6F~10F 심연 최심부 군주들의 궁극 절기가 봉인된 고유 마도서 5종.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_blood_monarch",
+          "name": "비전서: 진홍의 피의 지배 [6F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_oblivion_scythe",
+          "name": "비전서: 망각의 사신 낫 [7F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_judgment_sanctum",
+          "name": "비전서: 단죄의 칠흑 성역 [8F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_mirror_kaleidoscope",
+          "name": "비전서: 만화경 환영 폭풍 [9F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_asmodeus_armageddon",
+          "name": "비전서: 종말의 심연 아마게돈 [10F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +10% & 올스탯 +10 영구 증가",
+        "atk": 10,
+        "def": 10,
+        "hp": 0,
+        "mp": 0,
+        "spd": 10,
+        "luck": 10,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 10,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_1",
+      "name": "1F 비기 마도서: 흑핵의 영구동결",
+      "icon": "❄️",
+      "category": "skillbook",
+      "desc": "심연 1층의 거대한 지배자 [침묵의 흑핵 거신]을 처치하고 추출한 절대 영도의 빙결 비전 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_colossus_core",
+          "name": "비전서: 흑핵의 영구동결 [1F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +8 & 최대 HP +50",
+        "atk": 0,
+        "def": 8,
+        "hp": 50,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_2",
+      "name": "2F 비기 마도서: 사령의 영혼 수확",
+      "icon": "💀",
+      "category": "skillbook",
+      "desc": "심연 2층 납골당의 군주 [망령 군주 데스나이트]의 영혼 수확 절기가 담긴 암흑 흡혈 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_deathknight_reap",
+          "name": "비전서: 사령의 영혼 수확 [2F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +10 & 최대 MP +30",
+        "atk": 10,
+        "def": 0,
+        "hp": 0,
+        "mp": 30,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_3",
+      "name": "3F 비기 마도서: 광맥의 마도 분출",
+      "icon": "🌋",
+      "category": "skillbook",
+      "desc": "심연 3층 에테르 광맥의 태고 괴수 [태고의 광맥 베히모스]의 폭발적 화산 마력이 깃든 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_behemoth_eruption",
+          "name": "비전서: 광맥의 마도 분출 [3F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +12 & 최대 HP +80",
+        "atk": 12,
+        "def": 0,
+        "hp": 80,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_4",
+      "name": "4F 비기 마도서: 시공간 차원 붕괴",
+      "icon": "⏳",
+      "category": "skillbook",
+      "desc": "심연 4층 균열의 지배자 [심연의 시공 왜곡자]의 시공간 왜곡 파동이 봉인된 치명 저격 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_chrono_warp",
+          "name": "비전서: 시공간 차원 붕괴 [4F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 속도 +4 & 방어력 +10",
+        "atk": 0,
+        "def": 10,
+        "hp": 0,
+        "mp": 0,
+        "spd": 4,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_5",
+      "name": "5F 비기 마도서: 원초의 공허 묵시록",
+      "icon": "🔮",
+      "category": "skillbook",
+      "desc": "심연 5층 공허의 심장을 잠식한 [공허의 침식자]의 파멸적 공허 마법과 무적 결계 비전서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_void_cataclysm",
+          "name": "비전서: 원초의 공허 묵시록 [5F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +5% & 공격력 +15",
+        "atk": 15,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_6",
+      "name": "6F 비기 마도서: 진홍의 피의 지배",
+      "icon": "🍷",
+      "category": "skillbook",
+      "desc": "심연 6층 진홍빛 혈계의 지배자 [핏빛 대공]의 선혈 흡혈과 치명 출혈 파동이 담긴 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_blood_monarch",
+          "name": "비전서: 진홍의 피의 지배 [6F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +16 & 최대 HP +100",
+        "atk": 16,
+        "def": 0,
+        "hp": 100,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_7",
+      "name": "7F 비기 마도서: 망각의 사신 낫",
+      "icon": "⛓️",
+      "category": "skillbook",
+      "desc": "심연 7층 망각의 묘역을 지키는 [망각의 묘지기]의 거대한 사신 낫 초극딜 참격과 침묵/기절 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_oblivion_scythe",
+          "name": "비전서: 망각의 사신 낫 [7F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +18 & 피해 감소 +3%",
+        "atk": 0,
+        "def": 18,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 3,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_8",
+      "name": "8F 비기 마도서: 단죄의 칠흑 성역",
+      "icon": "🏰",
+      "category": "skillbook",
+      "desc": "심연 8층 단죄의 요새를 통솔하는 [타락한 기사단장]의 집행 심판 보호막과 공격력 40% 증폭 비전서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_judgment_sanctum",
+          "name": "비전서: 단죄의 칠흑 성역 [8F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +20 & 방어력 +15",
+        "atk": 20,
+        "def": 15,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_9",
+      "name": "9F 비기 마도서: 만화경 환영 폭풍",
+      "icon": "🪞",
+      "category": "skillbook",
+      "desc": "심연 9층 거울의 미궁 환영을 엮어내는 [미궁의 지배자]의 마법 관통 파편 폭풍과 회피율 50% 버프 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_mirror_kaleidoscope",
+          "name": "비전서: 만화경 환영 폭풍 [9F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행운 +10 & 치명타율 +5%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 10,
+        "critRate": 5,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_floor_10",
+      "name": "10F 비기 마도서: 종말의 심연 아마게돈",
+      "icon": "🪐",
+      "category": "skillbook",
+      "desc": "심연 10층 나락의 정점, [심연의 군주 아스모데우스]의 종말 파멸과 5턴 공허 침식 궁극 마도서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_asmodeus_armageddon",
+          "name": "비전서: 종말의 심연 아마게돈 [10F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +8% & 올스탯 +12",
+        "atk": 12,
+        "def": 12,
+        "hp": 0,
+        "mp": 0,
+        "spd": 12,
+        "luck": 12,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 8,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_grimoire_grand_master",
+      "name": "심연 10대 군주 대마도 전서",
+      "icon": "📜",
+      "category": "skillbook",
+      "desc": "심연 1층부터 10층까지 모든 군주 마물의 비기 마도서 10종을 방주 대서고에 집대성한 궁극의 대마도 전서.",
+      "requirements": [
+        {
+          "type": "skillbook",
+          "key": "book_boss_colossus_core",
+          "name": "비전서: 흑핵의 영구동결 [1F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_deathknight_reap",
+          "name": "비전서: 사령의 영혼 수확 [2F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_behemoth_eruption",
+          "name": "비전서: 광맥의 마도 분출 [3F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_chrono_warp",
+          "name": "비전서: 시공간 차원 붕괴 [4F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_void_cataclysm",
+          "name": "비전서: 원초의 공허 묵시록 [5F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_blood_monarch",
+          "name": "비전서: 진홍의 피의 지배 [6F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_oblivion_scythe",
+          "name": "비전서: 망각의 사신 낫 [7F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_judgment_sanctum",
+          "name": "비전서: 단죄의 칠흑 성역 [8F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_mirror_kaleidoscope",
+          "name": "비전서: 만화경 환영 폭풍 [9F 보스]",
+          "amount": 1
+        },
+        {
+          "type": "skillbook",
+          "key": "book_boss_asmodeus_armageddon",
+          "name": "비전서: 종말의 심연 아마게돈 [10F 보스]",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 모든 피해 +15% & 올스탯 +15 & 피해 감소 +5%",
+        "atk": 15,
+        "def": 15,
+        "hp": 0,
+        "mp": 0,
+        "spd": 15,
+        "luck": 15,
+        "critRate": 0,
+        "dmgReduction": 5,
+        "allDmgPct": 15,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_1",
+      "name": "1F 회고록: 침묵의 회랑과 부서진 성문",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "1층 침묵의 회랑 바닥에 흩뿌려진 쪽지들을 모아 복원한 최초의 참상 기록.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_1",
+          "name": "1층 회고록 쪽지",
+          "amount": 3
+        }
+      ],
+      "bonus": {
+        "label": "파티 피해 감소 +3% & 최대 HP +50",
+        "atk": 0,
+        "def": 0,
+        "hp": 50,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 3,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_2",
+      "name": "2F 회고록: 망령의 납골당과 잠들지 못하는 자들",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "2층 납골당의 무덤 틈새에서 수습한 3장의 쪽지로 완성한 비가.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_2",
+          "name": "2층 회고록 쪽지",
+          "amount": 3
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +12 & 최대 MP +30",
+        "atk": 0,
+        "def": 12,
+        "hp": 0,
+        "mp": 30,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_3",
+      "name": "3F 회고록: 에테르 광맥의 탐욕과 붕괴",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "3층 광산 카트와 광부들의 유골 사이에서 찾아낸 3장의 채굴 일지 쪽지.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_3",
+          "name": "3층 회고록 쪽지",
+          "amount": 3
+        }
+      ],
+      "bonus": {
+        "label": "자원 생산력 +8% & 방어력 +10",
+        "atk": 0,
+        "def": 10,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 8,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_4",
+      "name": "4F 회고록: 심연의 균열, 차원 너머의 시선",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "4층 시공의 뒤틀림 속에서 흩어진 4장의 쪽지를 엮어 복원한 관측 보고서.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_4",
+          "name": "4층 회고록 쪽지",
+          "amount": 4
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +4 & 회피/행운 +5",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 4,
+        "luck": 5,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_5",
+      "name": "5F 회고록: 원초의 제단, 신을 죽인 의식",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "5층 피 묻은 제단 모서리에서 발견된 4장의 금기된 제사 수기 쪽지.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_5",
+          "name": "5층 회고록 쪽지",
+          "amount": 4
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +5% & 파티 공격력 +14",
+        "atk": 14,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 5,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_6",
+      "name": "6F 회고록: 핏빛 성역, 광기의 연회",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "6층 귀족들의 연회장 카펫 밑에 숨겨져 있던 4장의 일기장 쪽지.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_6",
+          "name": "6층 회고록 쪽지",
+          "amount": 4
+        }
+      ],
+      "bonus": {
+        "label": "치명타율 +4% & 공격력 +15",
+        "atk": 15,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 4,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_7",
+      "name": "7F 회고록: 망각의 묘지, 잃어버린 이름들",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "7층 무명용사들의 묘비명 조각 4장을 모아 맞춘 최후의 유서록.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_7",
+          "name": "7층 회고록 쪽지",
+          "amount": 4
+        }
+      ],
+      "bonus": {
+        "label": "골드 획득 +8% & 경험치 +8%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 8
+      }
+    },
+    {
+      "id": "codex_memoir_8",
+      "name": "8F 회고록: 단죄의 성채, 배반자의 요새",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "8층 철통같던 성채 사령실의 책상 서랍에서 찾아낸 5장의 군사 기밀 쪽지.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_8",
+          "name": "8층 회고록 쪽지",
+          "amount": 5
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +18 & 피해 감소 +4%",
+        "atk": 0,
+        "def": 18,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 4,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_9",
+      "name": "9F 회고록: 환영의 미궁, 진실의 거울",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "9층 거울 파편에 비친 문구들을 기록한 5장의 유리 석판 쪽지.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_9",
+          "name": "9층 회고록 쪽지",
+          "amount": 5
+        }
+      ],
+      "bonus": {
+        "label": "파티 행운 +10 & 행동속도 +5",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 5,
+        "luck": 10,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_memoir_10",
+      "name": "10F 회고록: 심연의 심장부, 종말의 독백",
+      "icon": "📜",
+      "category": "lore",
+      "desc": "10층 최심부, 종말의 군주 아스모데우스의 옥좌 밑에서 수습한 5장의 고대 쪽지.",
+      "requirements": [
+        {
+          "type": "memoir_note",
+          "key": "memoir_note_10",
+          "name": "10층 회고록 쪽지",
+          "amount": 5
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +10% & 최대 HP +150 & 공격력 +20",
+        "atk": 20,
+        "def": 0,
+        "hp": 150,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 10,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_cemetery_epitaph",
+      "name": "성채 묘비명: 영원한 불꽃의 결사대",
+      "icon": "🪦",
+      "category": "lore",
+      "desc": "성채 묘지에 잠든 결사대원들의 숭고한 넋을 기리고 비문을 수습하여 기록한 서사록. (최초로 영웅이 전사하여 묘비명이 새겨져야 등…",
+      "requirements": [
+        {
+          "type": "cemetery_epitaph",
+          "key": "cemetery",
+          "name": "성채 묘비명",
+          "amount": 1
+        },
+        {
+          "type": "resource",
+          "key": "wood",
+          "name": "목재",
+          "amount": 100
+        },
+        {
+          "type": "resource",
+          "key": "ether",
+          "name": "에테르",
+          "amount": 50
+        }
+      ],
+      "bonus": {
+        "label": "파티 전능력치 +2 & 피해 감소 +3%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 3,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_1",
+      "name": "1F 오파츠: 도시의 아침 (스마트폰 & 텀블러)",
+      "icon": "📱",
+      "category": "artifact",
+      "desc": "1F 침묵의 회랑 발굴품 페어. 손바닥 안의 검은 유리판(스마트폰)과 온기를 보존하던 금속 용기(텀블러). 매일 아침 만원 열차…",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_1_1",
+          "name": "금이 간 스마트폰 액정",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_1_2",
+          "name": "녹슨 스테인리스 텀블러",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 최대 HP +40 & 최대 MP +25",
+        "atk": 0,
+        "def": 0,
+        "hp": 40,
+        "mp": 25,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_2",
+      "name": "2F 오파츠: 소비와 멜로디 (신용카드 & 카세트)",
+      "icon": "💳",
+      "category": "artifact",
+      "desc": "2F 망령의 납골당 발굴품 페어. 실물 화폐 대신 신용이라는 숫자로 물건을 사고, 자성 띠에 녹음된 사랑의 유행가에 울고 웃던 …",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_2_1",
+          "name": "빛바랜 플라스틱 신용카드",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_2_2",
+          "name": "먼지 쌓인 카세트 테이프",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "골드 획득 +5% & 파티 행운 +3",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 3,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 5
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_3",
+      "name": "3F 오파츠: 철야의 연구실 (리튬 배터리 & 머그잔)",
+      "icon": "🔋",
+      "category": "artifact",
+      "desc": "3F 에테르 광맥 발굴품 페어. 고갈되는 자원을 대체할 무한 에너지를 찾기 위해 연구실에서 커피를 들이켜며 밤을 지새우던 과학자…",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_3_1",
+          "name": "방전된 리튬 배터리",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_3_2",
+          "name": "금이 간 세라믹 머그잔",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +8 & 시설 유지비 -3% 감면",
+        "atk": 8,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 3,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_4",
+      "name": "4F 오파츠: 11시 47분의 대피령 (지하철 노선도 & 쿼츠 시계)",
+      "icon": "⌚",
+      "category": "artifact",
+      "desc": "4F 심연의 균열 발굴품 페어. 거대 도시의 지하 신경망 노선도와 공습 사이렌 속에서 11시 47분에 멈춰버린 정밀 바늘 시계의…",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_4_1",
+          "name": "찢겨진 지하철 노선도",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_4_2",
+          "name": "멈춰버린 쿼츠 손목시계",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 행동속도 +3 & 치명타율 +2%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 3,
+        "luck": 0,
+        "critRate": 2,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_5",
+      "name": "5F 오파츠: 마지막 등굣길 (부서진 헤드폰 & 학생증)",
+      "icon": "🪪",
+      "category": "artifact",
+      "desc": "5F 원초의 제단 발굴품 페어. 소음을 차단하고 음악에 몰입하던 귀마개와 책가방을 메고 학교로 향하던 어느 소년의 앳된 사진.",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_5_1",
+          "name": "부서진 헤드폰",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_5_2",
+          "name": "비닐 코팅된 학생증",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "경험치 획득 +5% & 파티 피해 감소 +2%",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 2,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_6",
+      "name": "6F 오파츠: 멸망 전야의 낭만 (와인 오프너 & 립스틱)",
+      "icon": "🍷",
+      "category": "artifact",
+      "desc": "6F 핏빛 성역 발굴품 페어. 종말이 문턱까지 다가왔음을 잊으려 화려하게 꾸미고 붉은 포도주 축배를 들었던 연인들의 마지막 잔해.",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_6_1",
+          "name": "녹슨 와인 오프너",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_6_2",
+          "name": "말라붙은 립스틱 케이스",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 공격력 +10 & 파티 행운 +4",
+        "atk": 10,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 4,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_7",
+      "name": "7F 오파츠: 빛바랜 바다의 맹세 (폴라로이드 & 3색 볼펜)",
+      "icon": "📷",
+      "category": "artifact",
+      "desc": "7F 망각의 묘지 발굴품 페어. 눈부신 모래사장과 에메랄드빛 파도, 그리고 사진 뒤편에 꾹꾹 눌러쓴 영원의 약속.",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_7_1",
+          "name": "빛바랜 폴라로이드 사진",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_7_2",
+          "name": "굳어버린 3색 볼펜",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +10 & HP +50 & 자원 생산 +5%",
+        "atk": 0,
+        "def": 10,
+        "hp": 50,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 5,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_8",
+      "name": "8F 오파츠: 최후 방어선의 SOS (무전기 트랜시버 & 안경테)",
+      "icon": "📻",
+      "category": "artifact",
+      "desc": "8F 단죄의 성채 발굴품 페어. 핏빛으로 물든 안경 너머로 쏟아지는 괴수들을 보며 마지막 조난 신호를 타전했던 방위군의 유품.",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_8_1",
+          "name": "부서진 무전기 트랜시버",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_8_2",
+          "name": "찌그러진 티타늄 안경테",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "파티 방어력 +14 & 치명타율 +3%",
+        "atk": 0,
+        "def": 14,
+        "hp": 0,
+        "mp": 0,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 3,
+        "dmgReduction": 0,
+        "allDmgPct": 0,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_9",
+      "name": "9F 오파츠: 빛의 기록관 (홀로그램 큐브 & 카메라 렌즈)",
+      "icon": "🧊",
+      "category": "artifact",
+      "desc": "9F 환영의 미궁 발굴품 페어. 허공에 광자로 도시를 세우던 기술과, 멸망의 순간마저 렌즈에 담아 후대에 전하려 했던 기록자.",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_9_1",
+          "name": "홀로그램 디스플레이 큐브",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_9_2",
+          "name": "녹아내린 카메라 렌즈",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +4% & 속도 +3 & 파티 행운 +6",
+        "atk": 0,
+        "def": 0,
+        "hp": 0,
+        "mp": 0,
+        "spd": 3,
+        "luck": 6,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 4,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 0,
+        "goldBonusPct": 0
+      }
+    },
+    {
+      "id": "codex_ooparts_floor_10",
+      "name": "10F 오파츠: 타임캡슐 특이점 (양자 코어 & 황동 열쇠)",
+      "icon": "🗝️",
+      "category": "artifact",
+      "desc": "10F 심연의 심장부 발굴품 페어. 인공지능이 스스로 사유하던 특이점의 칩셋과 최후의 방공호 타임캡슐을 열 황동 마스터 키.",
+      "requirements": [
+        {
+          "type": "ooparts",
+          "key": "ooparts_10_1",
+          "name": "양자 코어 칩셋",
+          "amount": 1
+        },
+        {
+          "type": "ooparts",
+          "key": "ooparts_10_2",
+          "name": "타임캡슐 황동 열쇠",
+          "amount": 1
+        }
+      ],
+      "bonus": {
+        "label": "모든 피해 +6% & 공격력 +15 & 최대 MP +50 & 골드 +10% & 자원 생산 +10% & 방어력 +15",
+        "atk": 15,
+        "def": 15,
+        "hp": 0,
+        "mp": 50,
+        "spd": 0,
+        "luck": 0,
+        "critRate": 0,
+        "dmgReduction": 0,
+        "allDmgPct": 6,
+        "upkeepDiscountPct": 0,
+        "productionBonusPct": 10,
+        "goldBonusPct": 10
+      }
+    }
+  ]
+}

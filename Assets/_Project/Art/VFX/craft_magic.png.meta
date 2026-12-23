@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 99014f47ac730554b84259c4c788e68c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8334003157055903089
+    second: craft_magic_0
+  - first:
+      213: 5889419742406700156
+    second: craft_magic_1
+  - first:
+      213: 4436908441980859624
+    second: craft_magic_2
+  - first:
+      213: 5467663761343551392
+    second: craft_magic_3
+  - first:
+      213: 8740995224190804731
+    second: craft_magic_4
+  - first:
+      213: 4093987168202454517
+    second: craft_magic_5
+  - first:
+      213: -1355488747802371955
+    second: craft_magic_6
+  - first:
+      213: 3871929208768177340
+    second: craft_magic_7
+  - first:
+      213: -4175068953921440695
+    second: craft_magic_8
+  - first:
+      213: -1438608956095079245
+    second: craft_magic_9
+  - first:
+      213: 2592496353251506081
+    second: craft_magic_10
+  - first:
+      213: 9193517848744114247
+    second: craft_magic_11
+  - first:
+      213: -152273231457838109
+    second: craft_magic_12
+  - first:
+      213: 759158638040173108
+    second: craft_magic_13
+  - first:
+      213: -8154337805735929821
+    second: craft_magic_14
+  - first:
+      213: 2137692814374810025
+    second: craft_magic_15
+  - first:
+      213: 6551070026554223334
+    second: craft_magic_16
+  - first:
+      213: -954995943609207322
+    second: craft_magic_17
+  - first:
+      213: -8547674990248650639
+    second: craft_magic_18
+  - first:
+      213: -6196266533400806460
+    second: craft_magic_19
+  - first:
+      213: -1630843187772158765
+    second: craft_magic_20
+  - first:
+      213: 915689226654016122
+    second: craft_magic_21
+  - first:
+      213: -7352683518644608534
+    second: craft_magic_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: craft_magic_0
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 774
+        width: 79
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1751d4547b358a370800000000000000
+      internalID: 8334003157055903089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 782
+        width: 77
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ce25f5d0c6bb150800000000000000
+      internalID: 5889419742406700156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 775
+        width: 85
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4733168b0139d30800000000000000
+      internalID: 4436908441980859624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 781
+        width: 85
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a79826d83b01eb40800000000000000
+      internalID: 5467663761343551392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_4
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 770
+        width: 93
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2674938d04e4970800000000000000
+      internalID: 8740995224190804731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_5
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 766
+        width: 145
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5f6bb73a3c0d830800000000000000
+      internalID: 4093987168202454517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_6
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 766
+        width: 102
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8853326a26503de0800000000000000
+      internalID: -1355488747802371955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_7
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 599
+        width: 42
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4261cd91bdbb530800000000000000
+      internalID: 3871929208768177340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_8
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 636
+        width: 196
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94430c828ec2f06c0800000000000000
+      internalID: -4175068953921440695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_9
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 634
+        width: 183
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcd149c6c8090ce0800000000000000
+      internalID: -1438608956095079245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_10
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 585
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a73d0992b56af320800000000000000
+      internalID: 2592496353251506081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_11
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 590
+        width: 171
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7483b9a26cfe59f70800000000000000
+      internalID: 9193517848744114247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 382
+        width: 193
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb97228d4403edf0800000000000000
+      internalID: -152273231457838109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_13
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 382
+        width: 182
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43acd8452c2198a00800000000000000
+      internalID: 759158638040173108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_14
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 382
+        width: 154
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328529e18f8f5de80800000000000000
+      internalID: -8154337805735929821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_15
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 382
+        width: 154
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a137b7e94c9aad10800000000000000
+      internalID: 2137692814374810025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_16
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 382
+        width: 161
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea2977ea731aea50800000000000000
+      internalID: 6551070026554223334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_17
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 190
+        width: 157
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5fb33cf3c2fb2f0800000000000000
+      internalID: -954995943609207322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_18
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 190
+        width: 143
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1781db642ee806980800000000000000
+      internalID: -8547674990248650639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_19
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 190
+        width: 114
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbf007ca60720aa0800000000000000
+      internalID: -6196266533400806460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_20
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 203
+        width: 167
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc8974e2c41e59e0800000000000000
+      internalID: -1630843187772158765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_21
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 203
+        width: 167
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a726d57008e25bc00800000000000000
+      internalID: 915689226654016122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craft_magic_22
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 11
+        width: 167
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1a155cb4506f990800000000000000
+      internalID: -7352683518644608534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      craft_magic_0: 8334003157055903089
+      craft_magic_1: 5889419742406700156
+      craft_magic_10: 2592496353251506081
+      craft_magic_11: 9193517848744114247
+      craft_magic_12: -152273231457838109
+      craft_magic_13: 759158638040173108
+      craft_magic_14: -8154337805735929821
+      craft_magic_15: 2137692814374810025
+      craft_magic_16: 6551070026554223334
+      craft_magic_17: -954995943609207322
+      craft_magic_18: -8547674990248650639
+      craft_magic_19: -6196266533400806460
+      craft_magic_2: 4436908441980859624
+      craft_magic_20: -1630843187772158765
+      craft_magic_21: 915689226654016122
+      craft_magic_22: -7352683518644608534
+      craft_magic_3: 5467663761343551392
+      craft_magic_4: 8740995224190804731
+      craft_magic_5: 4093987168202454517
+      craft_magic_6: -1355488747802371955
+      craft_magic_7: 3871929208768177340
+      craft_magic_8: -4175068953921440695
+      craft_magic_9: -1438608956095079245
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,977 @@
+fileFormatVersion: 2
+guid: 48c46f63f0a25fe439b9d63bc67bb3f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6045491423972388497
+    second: bullet_aoe_0
+  - first:
+      213: -194064392219952457
+    second: bullet_aoe_1
+  - first:
+      213: 8796371658990695395
+    second: bullet_aoe_2
+  - first:
+      213: -7023591149353983833
+    second: bullet_aoe_3
+  - first:
+      213: 2968860017637467525
+    second: bullet_aoe_4
+  - first:
+      213: -4429217586362709460
+    second: bullet_aoe_5
+  - first:
+      213: -5599300765624066114
+    second: bullet_aoe_6
+  - first:
+      213: -3695683869251748829
+    second: bullet_aoe_7
+  - first:
+      213: 1513529091172075405
+    second: bullet_aoe_8
+  - first:
+      213: -6195140964114536830
+    second: bullet_aoe_9
+  - first:
+      213: -7360861298782899179
+    second: bullet_aoe_10
+  - first:
+      213: 3953562468351108905
+    second: bullet_aoe_11
+  - first:
+      213: -5141560586732629070
+    second: bullet_aoe_12
+  - first:
+      213: -585926253269561880
+    second: bullet_aoe_13
+  - first:
+      213: 6669114872443298812
+    second: bullet_aoe_14
+  - first:
+      213: 8312503313714443555
+    second: bullet_aoe_15
+  - first:
+      213: -6930063085838987358
+    second: bullet_aoe_16
+  - first:
+      213: 1083089100690906488
+    second: bullet_aoe_17
+  - first:
+      213: 7749103282407614485
+    second: bullet_aoe_18
+  - first:
+      213: 6244380520375839495
+    second: bullet_aoe_19
+  - first:
+      213: -294384085534575115
+    second: bullet_aoe_20
+  - first:
+      213: -7123390574949010354
+    second: bullet_aoe_21
+  - first:
+      213: -11262027973182444
+    second: bullet_aoe_22
+  - first:
+      213: -2638074383781472081
+    second: bullet_aoe_23
+  - first:
+      213: -906522881049468638
+    second: bullet_aoe_24
+  - first:
+      213: -8617258069504553757
+    second: bullet_aoe_25
+  - first:
+      213: 5591177187981724756
+    second: bullet_aoe_26
+  - first:
+      213: 1190590831741570304
+    second: bullet_aoe_27
+  - first:
+      213: -3829137187105273821
+    second: bullet_aoe_28
+  - first:
+      213: 8216372760663773324
+    second: bullet_aoe_29
+  - first:
+      213: -4075611442884661309
+    second: bullet_aoe_30
+  - first:
+      213: 3718743763664459612
+    second: bullet_aoe_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bullet_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 542
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61947d84991a1ca0800000000000000
+      internalID: -6045491423972388497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 541
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba7d26a67b8e4df0800000000000000
+      internalID: -194064392219952457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 541
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3347e2b6df21a70800000000000000
+      internalID: 8796371658990695395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 540
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0ad2fef01378e90800000000000000
+      internalID: -7023591149353983833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 539
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5852423d472833920800000000000000
+      internalID: 2968860017637467525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 439
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a00fb72124882c0800000000000000
+      internalID: -4429217586362709460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 438
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf976abe994b42b0800000000000000
+      internalID: -5599300765624066114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 438
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cbb1bf91b46bcc0800000000000000
+      internalID: -3695683869251748829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 437
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87088c70b2210510800000000000000
+      internalID: 1513529091172075405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 436
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2866b7ccd10760aa0800000000000000
+      internalID: -6195140964114536830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 436
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514ff15f5a7f8d990800000000000000
+      internalID: -7360861298782899179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 335
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927626b3e10edd630800000000000000
+      internalID: 3953562468351108905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 335
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b317a433e185a8b0800000000000000
+      internalID: -5141560586732629070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 334
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edca415d2f5ed7f0800000000000000
+      internalID: -585926253269561880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 333
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3e14a54a47d8c50800000000000000
+      internalID: 6669114872443298812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 333
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325f438e8b1fb5370800000000000000
+      internalID: 8312503313714443555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 332
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af0589275873df90800000000000000
+      internalID: -6930063085838987358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 232
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d57c27cc7e70f00800000000000000
+      internalID: 1083089100690906488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 231
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51828bbf0685a8b60800000000000000
+      internalID: 7749103282407614485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 231
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bee57cffe78a650800000000000000
+      internalID: 6244380520375839495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 231
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5fe22eb332aebf0800000000000000
+      internalID: -294384085534575115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 230
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e447ccf6302a42d90800000000000000
+      internalID: -7123390574949010354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 230
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c3537ce3df7dff0800000000000000
+      internalID: -11262027973182444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 130
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8d5a7335da36bd0800000000000000
+      internalID: -2638074383781472081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 129
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221684e1e326b63f0800000000000000
+      internalID: -906522881049468638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 129
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec00552179596880800000000000000
+      internalID: -8617258069504553757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 129
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c0be5770ad79d40800000000000000
+      internalID: 5591177187981724756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 128
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d0bcead04d58010800000000000000
+      internalID: 1190590831741570304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 128
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3280a56140c2cdac0800000000000000
+      internalID: -3829137187105273821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 28
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c805f8d5e7b660270800000000000000
+      internalID: 8216372760663773324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 50
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfa7587cf48077c0800000000000000
+      internalID: -4075611442884661309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullet_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 31
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c575be310c1ab9330800000000000000
+      internalID: 3718743763664459612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bullet_aoe_0: -6045491423972388497
+      bullet_aoe_1: -194064392219952457
+      bullet_aoe_10: -7360861298782899179
+      bullet_aoe_11: 3953562468351108905
+      bullet_aoe_12: -5141560586732629070
+      bullet_aoe_13: -585926253269561880
+      bullet_aoe_14: 6669114872443298812
+      bullet_aoe_15: 8312503313714443555
+      bullet_aoe_16: -6930063085838987358
+      bullet_aoe_17: 1083089100690906488
+      bullet_aoe_18: 7749103282407614485
+      bullet_aoe_19: 6244380520375839495
+      bullet_aoe_2: 8796371658990695395
+      bullet_aoe_20: -294384085534575115
+      bullet_aoe_21: -7123390574949010354
+      bullet_aoe_22: -11262027973182444
+      bullet_aoe_23: -2638074383781472081
+      bullet_aoe_24: -906522881049468638
+      bullet_aoe_25: -8617258069504553757
+      bullet_aoe_26: 5591177187981724756
+      bullet_aoe_27: 1190590831741570304
+      bullet_aoe_28: -3829137187105273821
+      bullet_aoe_29: 8216372760663773324
+      bullet_aoe_3: -7023591149353983833
+      bullet_aoe_30: -4075611442884661309
+      bullet_aoe_31: 3718743763664459612
+      bullet_aoe_4: 2968860017637467525
+      bullet_aoe_5: -4429217586362709460
+      bullet_aoe_6: -5599300765624066114
+      bullet_aoe_7: -3695683869251748829
+      bullet_aoe_8: 1513529091172075405
+      bullet_aoe_9: -6195140964114536830
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

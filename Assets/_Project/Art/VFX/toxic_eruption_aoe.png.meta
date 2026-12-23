@@ -1,0 +1,5007 @@
+fileFormatVersion: 2
+guid: 0134ae1a768d6b842be707bd56813c71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7971825616842884623
+    second: toxic_eruption_aoe_0
+  - first:
+      213: 3957241030066076050
+    second: toxic_eruption_aoe_1
+  - first:
+      213: -2808015532465573330
+    second: toxic_eruption_aoe_2
+  - first:
+      213: 1686840671963622413
+    second: toxic_eruption_aoe_3
+  - first:
+      213: -7209293839826004898
+    second: toxic_eruption_aoe_4
+  - first:
+      213: -3942757837139672773
+    second: toxic_eruption_aoe_5
+  - first:
+      213: 4831615593806184790
+    second: toxic_eruption_aoe_6
+  - first:
+      213: -8701561176418620949
+    second: toxic_eruption_aoe_7
+  - first:
+      213: -4340555115357247642
+    second: toxic_eruption_aoe_8
+  - first:
+      213: -9089039236509276026
+    second: toxic_eruption_aoe_9
+  - first:
+      213: -1994781763349040183
+    second: toxic_eruption_aoe_10
+  - first:
+      213: -185151471382291433
+    second: toxic_eruption_aoe_11
+  - first:
+      213: -4773969420351291283
+    second: toxic_eruption_aoe_12
+  - first:
+      213: -1885428176252668928
+    second: toxic_eruption_aoe_13
+  - first:
+      213: 5485648508414911205
+    second: toxic_eruption_aoe_14
+  - first:
+      213: 4693814195285078593
+    second: toxic_eruption_aoe_15
+  - first:
+      213: 2593043823847055515
+    second: toxic_eruption_aoe_16
+  - first:
+      213: -5127780423454211117
+    second: toxic_eruption_aoe_17
+  - first:
+      213: -4464830516055146915
+    second: toxic_eruption_aoe_18
+  - first:
+      213: 4041854279275543926
+    second: toxic_eruption_aoe_19
+  - first:
+      213: -8100503700413996697
+    second: toxic_eruption_aoe_20
+  - first:
+      213: 4379835316854674012
+    second: toxic_eruption_aoe_21
+  - first:
+      213: 553880905459264762
+    second: toxic_eruption_aoe_22
+  - first:
+      213: 2661133716483776419
+    second: toxic_eruption_aoe_23
+  - first:
+      213: 927308300498907143
+    second: toxic_eruption_aoe_24
+  - first:
+      213: -3552038650476374843
+    second: toxic_eruption_aoe_25
+  - first:
+      213: 5619350301220754470
+    second: toxic_eruption_aoe_26
+  - first:
+      213: -4568192698521458222
+    second: toxic_eruption_aoe_27
+  - first:
+      213: -1875163882129067136
+    second: toxic_eruption_aoe_28
+  - first:
+      213: -2391377425100669306
+    second: toxic_eruption_aoe_29
+  - first:
+      213: 2528105515821770356
+    second: toxic_eruption_aoe_30
+  - first:
+      213: 8059286251980580097
+    second: toxic_eruption_aoe_31
+  - first:
+      213: -4406279792235809530
+    second: toxic_eruption_aoe_32
+  - first:
+      213: 9090790633710537007
+    second: toxic_eruption_aoe_33
+  - first:
+      213: -6320281025730949391
+    second: toxic_eruption_aoe_34
+  - first:
+      213: 2129925362024076508
+    second: toxic_eruption_aoe_35
+  - first:
+      213: 7585820239626540127
+    second: toxic_eruption_aoe_36
+  - first:
+      213: 1137050882106685658
+    second: toxic_eruption_aoe_37
+  - first:
+      213: 6045065677383226940
+    second: toxic_eruption_aoe_38
+  - first:
+      213: -2297887221747691233
+    second: toxic_eruption_aoe_39
+  - first:
+      213: -5201749737830995153
+    second: toxic_eruption_aoe_40
+  - first:
+      213: 4030581358485353305
+    second: toxic_eruption_aoe_41
+  - first:
+      213: -2895537275847862256
+    second: toxic_eruption_aoe_42
+  - first:
+      213: 3954694485837885516
+    second: toxic_eruption_aoe_43
+  - first:
+      213: 6387098387565550444
+    second: toxic_eruption_aoe_44
+  - first:
+      213: 8345397428848289523
+    second: toxic_eruption_aoe_45
+  - first:
+      213: -8935587687751922435
+    second: toxic_eruption_aoe_46
+  - first:
+      213: 2259663218603096450
+    second: toxic_eruption_aoe_47
+  - first:
+      213: -7282714019445773309
+    second: toxic_eruption_aoe_48
+  - first:
+      213: -8206732076591035388
+    second: toxic_eruption_aoe_49
+  - first:
+      213: -6913542501766157007
+    second: toxic_eruption_aoe_50
+  - first:
+      213: 8770513456268551631
+    second: toxic_eruption_aoe_51
+  - first:
+      213: -6950252569208391966
+    second: toxic_eruption_aoe_52
+  - first:
+      213: -6248550262546662317
+    second: toxic_eruption_aoe_53
+  - first:
+      213: 3812082874889008988
+    second: toxic_eruption_aoe_54
+  - first:
+      213: -8358569931099345523
+    second: toxic_eruption_aoe_55
+  - first:
+      213: 4205447186466534332
+    second: toxic_eruption_aoe_56
+  - first:
+      213: 8469992213056818878
+    second: toxic_eruption_aoe_57
+  - first:
+      213: 53116047812147033
+    second: toxic_eruption_aoe_58
+  - first:
+      213: 5676320272140270754
+    second: toxic_eruption_aoe_59
+  - first:
+      213: -137882196750219988
+    second: toxic_eruption_aoe_60
+  - first:
+      213: 1482918933850108313
+    second: toxic_eruption_aoe_61
+  - first:
+      213: 6536911852391491695
+    second: toxic_eruption_aoe_62
+  - first:
+      213: 4050969276425135463
+    second: toxic_eruption_aoe_63
+  - first:
+      213: 7679579115749794854
+    second: toxic_eruption_aoe_64
+  - first:
+      213: -1854540715765874399
+    second: toxic_eruption_aoe_65
+  - first:
+      213: -6073021978471871686
+    second: toxic_eruption_aoe_66
+  - first:
+      213: -3890300809729599315
+    second: toxic_eruption_aoe_67
+  - first:
+      213: -4381566849912794011
+    second: toxic_eruption_aoe_68
+  - first:
+      213: -3675602559812824891
+    second: toxic_eruption_aoe_69
+  - first:
+      213: -8524765850228376969
+    second: toxic_eruption_aoe_70
+  - first:
+      213: -3630449921095122838
+    second: toxic_eruption_aoe_71
+  - first:
+      213: -2382126988405686777
+    second: toxic_eruption_aoe_72
+  - first:
+      213: 3444427539893022311
+    second: toxic_eruption_aoe_73
+  - first:
+      213: -5596538604365926818
+    second: toxic_eruption_aoe_74
+  - first:
+      213: -8538249112135084823
+    second: toxic_eruption_aoe_75
+  - first:
+      213: -1673580033555281294
+    second: toxic_eruption_aoe_76
+  - first:
+      213: 5808454486616447316
+    second: toxic_eruption_aoe_77
+  - first:
+      213: 5566634960693978941
+    second: toxic_eruption_aoe_78
+  - first:
+      213: -8298278235559396134
+    second: toxic_eruption_aoe_79
+  - first:
+      213: -6082804555292905266
+    second: toxic_eruption_aoe_80
+  - first:
+      213: 4822625563572124567
+    second: toxic_eruption_aoe_81
+  - first:
+      213: 558345617104571639
+    second: toxic_eruption_aoe_82
+  - first:
+      213: 8674766932795762414
+    second: toxic_eruption_aoe_83
+  - first:
+      213: 8225871585307445636
+    second: toxic_eruption_aoe_84
+  - first:
+      213: -8927315760676961825
+    second: toxic_eruption_aoe_85
+  - first:
+      213: -4251063699789264086
+    second: toxic_eruption_aoe_86
+  - first:
+      213: 4588803608101611004
+    second: toxic_eruption_aoe_87
+  - first:
+      213: -8179816085552147470
+    second: toxic_eruption_aoe_88
+  - first:
+      213: 6897980804223308628
+    second: toxic_eruption_aoe_89
+  - first:
+      213: 914928844482226169
+    second: toxic_eruption_aoe_90
+  - first:
+      213: 476993083052606155
+    second: toxic_eruption_aoe_91
+  - first:
+      213: 5429575381482536246
+    second: toxic_eruption_aoe_92
+  - first:
+      213: -5215799664294671330
+    second: toxic_eruption_aoe_93
+  - first:
+      213: 1862603131366086235
+    second: toxic_eruption_aoe_94
+  - first:
+      213: -5919147055953802743
+    second: toxic_eruption_aoe_95
+  - first:
+      213: -1165210002818706758
+    second: toxic_eruption_aoe_96
+  - first:
+      213: 7747976973725449514
+    second: toxic_eruption_aoe_97
+  - first:
+      213: 3253097697072712795
+    second: toxic_eruption_aoe_98
+  - first:
+      213: -45757306355520194
+    second: toxic_eruption_aoe_99
+  - first:
+      213: -8097717134626981130
+    second: toxic_eruption_aoe_100
+  - first:
+      213: -5411152508569200917
+    second: toxic_eruption_aoe_101
+  - first:
+      213: 3383610588066597897
+    second: toxic_eruption_aoe_102
+  - first:
+      213: 6009498858186902445
+    second: toxic_eruption_aoe_103
+  - first:
+      213: -8696812745601016958
+    second: toxic_eruption_aoe_104
+  - first:
+      213: -4981906711534623996
+    second: toxic_eruption_aoe_105
+  - first:
+      213: -8731385139635696378
+    second: toxic_eruption_aoe_106
+  - first:
+      213: 2709655368369050314
+    second: toxic_eruption_aoe_107
+  - first:
+      213: -7567793714791825959
+    second: toxic_eruption_aoe_108
+  - first:
+      213: -7243577847050350937
+    second: toxic_eruption_aoe_109
+  - first:
+      213: -1397783462206486121
+    second: toxic_eruption_aoe_110
+  - first:
+      213: -77350850046703129
+    second: toxic_eruption_aoe_111
+  - first:
+      213: -1907971689515969442
+    second: toxic_eruption_aoe_112
+  - first:
+      213: 6524902411343180923
+    second: toxic_eruption_aoe_113
+  - first:
+      213: -6269790412763535530
+    second: toxic_eruption_aoe_114
+  - first:
+      213: 8159900031087531034
+    second: toxic_eruption_aoe_115
+  - first:
+      213: -6854832250355792680
+    second: toxic_eruption_aoe_116
+  - first:
+      213: -3498728270927746542
+    second: toxic_eruption_aoe_117
+  - first:
+      213: -5359149094113465786
+    second: toxic_eruption_aoe_118
+  - first:
+      213: -2770462506485514824
+    second: toxic_eruption_aoe_119
+  - first:
+      213: -8350204944633853067
+    second: toxic_eruption_aoe_120
+  - first:
+      213: -7503476144615946033
+    second: toxic_eruption_aoe_121
+  - first:
+      213: -3017228150531917439
+    second: toxic_eruption_aoe_122
+  - first:
+      213: 2343873933335817786
+    second: toxic_eruption_aoe_123
+  - first:
+      213: -4223486603150050197
+    second: toxic_eruption_aoe_124
+  - first:
+      213: -9067979174290748580
+    second: toxic_eruption_aoe_125
+  - first:
+      213: -4266634304019107366
+    second: toxic_eruption_aoe_126
+  - first:
+      213: -224575032251612619
+    second: toxic_eruption_aoe_127
+  - first:
+      213: 9133146131531419275
+    second: toxic_eruption_aoe_128
+  - first:
+      213: 8379938215427306146
+    second: toxic_eruption_aoe_129
+  - first:
+      213: 7824459998913460474
+    second: toxic_eruption_aoe_130
+  - first:
+      213: 8630682282305586716
+    second: toxic_eruption_aoe_131
+  - first:
+      213: 429810024906887644
+    second: toxic_eruption_aoe_132
+  - first:
+      213: 1464278607603084345
+    second: toxic_eruption_aoe_133
+  - first:
+      213: 6586077282341979481
+    second: toxic_eruption_aoe_134
+  - first:
+      213: 6734123188462269070
+    second: toxic_eruption_aoe_135
+  - first:
+      213: -6488738021652380259
+    second: toxic_eruption_aoe_136
+  - first:
+      213: -8482892109334511474
+    second: toxic_eruption_aoe_137
+  - first:
+      213: 7346723410255380638
+    second: toxic_eruption_aoe_138
+  - first:
+      213: 2500038408988137254
+    second: toxic_eruption_aoe_139
+  - first:
+      213: 961668267315053568
+    second: toxic_eruption_aoe_140
+  - first:
+      213: 820724530565215886
+    second: toxic_eruption_aoe_141
+  - first:
+      213: -8914026162631226153
+    second: toxic_eruption_aoe_142
+  - first:
+      213: 3639870137999322422
+    second: toxic_eruption_aoe_143
+  - first:
+      213: -4422578208502278835
+    second: toxic_eruption_aoe_144
+  - first:
+      213: -4457726395591868575
+    second: toxic_eruption_aoe_145
+  - first:
+      213: 8140499190935134724
+    second: toxic_eruption_aoe_146
+  - first:
+      213: 9192551787693686798
+    second: toxic_eruption_aoe_147
+  - first:
+      213: 8182961790250259191
+    second: toxic_eruption_aoe_148
+  - first:
+      213: -623269363721026849
+    second: toxic_eruption_aoe_149
+  - first:
+      213: -7713188511208898306
+    second: toxic_eruption_aoe_150
+  - first:
+      213: 2416919334105312018
+    second: toxic_eruption_aoe_151
+  - first:
+      213: -5900371501917047757
+    second: toxic_eruption_aoe_152
+  - first:
+      213: -452688243678620153
+    second: toxic_eruption_aoe_153
+  - first:
+      213: -354566099353400734
+    second: toxic_eruption_aoe_154
+  - first:
+      213: -7645380528468600054
+    second: toxic_eruption_aoe_155
+  - first:
+      213: 1820712434401553806
+    second: toxic_eruption_aoe_156
+  - first:
+      213: -5984155409532185799
+    second: toxic_eruption_aoe_157
+  - first:
+      213: -8431960429296623312
+    second: toxic_eruption_aoe_158
+  - first:
+      213: 5283602737647559949
+    second: toxic_eruption_aoe_159
+  - first:
+      213: -6685811276736567053
+    second: toxic_eruption_aoe_160
+  - first:
+      213: -8954945686463017876
+    second: toxic_eruption_aoe_161
+  - first:
+      213: -6429554587316074815
+    second: toxic_eruption_aoe_162
+  - first:
+      213: 1045981401627992605
+    second: toxic_eruption_aoe_163
+  - first:
+      213: -4998858990637638723
+    second: toxic_eruption_aoe_164
+  - first:
+      213: 3859632418079918752
+    second: toxic_eruption_aoe_165
+  - first:
+      213: 5802664050612560669
+    second: toxic_eruption_aoe_166
+  - first:
+      213: 115222352576385948
+    second: toxic_eruption_aoe_167
+  - first:
+      213: 3047135566948430856
+    second: toxic_eruption_aoe_168
+  - first:
+      213: -1275736395147059082
+    second: toxic_eruption_aoe_169
+  - first:
+      213: -3762680562786117670
+    second: toxic_eruption_aoe_170
+  - first:
+      213: -6497378414550934246
+    second: toxic_eruption_aoe_171
+  - first:
+      213: 6301542104064347807
+    second: toxic_eruption_aoe_172
+  - first:
+      213: -7143964614577180976
+    second: toxic_eruption_aoe_173
+  - first:
+      213: -6475298898719631896
+    second: toxic_eruption_aoe_174
+  - first:
+      213: -1494412208134337840
+    second: toxic_eruption_aoe_175
+  - first:
+      213: 1080779089013687927
+    second: toxic_eruption_aoe_176
+  - first:
+      213: 5435110825544297437
+    second: toxic_eruption_aoe_177
+  - first:
+      213: -3378684533156855089
+    second: toxic_eruption_aoe_178
+  - first:
+      213: -7759883193858933977
+    second: toxic_eruption_aoe_179
+  - first:
+      213: 6438428209612754240
+    second: toxic_eruption_aoe_180
+  - first:
+      213: -7699087883610912144
+    second: toxic_eruption_aoe_181
+  - first:
+      213: 2423093434169999499
+    second: toxic_eruption_aoe_182
+  - first:
+      213: 298949373364733135
+    second: toxic_eruption_aoe_183
+  - first:
+      213: -6927881455293037542
+    second: toxic_eruption_aoe_184
+  - first:
+      213: -3960800379458235626
+    second: toxic_eruption_aoe_185
+  - first:
+      213: -5917819505690766410
+    second: toxic_eruption_aoe_186
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 2103
+        y: 77
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f978b886d26e5190800000000000000
+      internalID: -7971825616842884623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 95
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29970bf10c1fae630800000000000000
+      internalID: 3957241030066076050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 103
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e223c9f20cce709d0800000000000000
+      internalID: -2808015532465573330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 106
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ca21567acd86710800000000000000
+      internalID: 1686840671963622413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 104
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5452cbf27173fb90800000000000000
+      internalID: -7209293839826004898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 106
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3107e103a28849c0800000000000000
+      internalID: -3942757837139672773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 109
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6514e0898c85d0340800000000000000
+      internalID: 4831615593806184790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 109
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9ec308638dd3780800000000000000
+      internalID: -8701561176418620949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 2379
+        y: 103
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667602dae1043c3c0800000000000000
+      internalID: -4340555115357247642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 2389
+        y: 113
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688e64e58fe3dd180800000000000000
+      internalID: -9089039236509276026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 2450
+        y: 84
+        width: 77
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c337271e8c1154e0800000000000000
+      internalID: -1994781763349040183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 2596
+        y: 17
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c1e9eb7b53e6df0800000000000000
+      internalID: -185151471382291433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 16
+        width: 55
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6042631b147fbdb0800000000000000
+      internalID: -4773969420351291283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 58
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00472f8201d95d5e0800000000000000
+      internalID: -1885428176252668928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 18
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2e8b21140f02c40800000000000000
+      internalID: 5485648508414911205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 92
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14237a74427c32140800000000000000
+      internalID: 4693814195285078593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 87
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90ac678e975cf320800000000000000
+      internalID: 2593043823847055515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 83
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d34fcd7fd676d8b0800000000000000
+      internalID: -5127780423454211117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 72
+        width: 18
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e75342d4cb902c0800000000000000
+      internalID: -4464830516055146915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 95
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d7c166d0d871830800000000000000
+      internalID: 4041854279275543926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 98
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76126138dca359f80800000000000000
+      internalID: -8100503700413996697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 101
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5255dbe30d48cc30800000000000000
+      internalID: 4379835316854674012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 88
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc65c9bfb7cfa700800000000000000
+      internalID: 553880905459264762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 101
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af94de040f3ee420800000000000000
+      internalID: 2661133716483776419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 2210
+        y: 101
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70032887cf57edc00800000000000000
+      internalID: 927308300498907143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 103
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4d5e9baaf94bec0800000000000000
+      internalID: -3552038650476374843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 79
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6245fbc8351fbfd40800000000000000
+      internalID: 5619350301220754470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 96
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9681ba1f48a90c0800000000000000
+      internalID: -4568192698521458222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 84
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083fd0e52641af5e0800000000000000
+      internalID: -1875163882129067136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 94
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e7cf4e6ee10ded0800000000000000
+      internalID: -2391377425100669306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 2353
+        y: 98
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47623497292a51320800000000000000
+      internalID: 2528105515821770356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 105
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105ed70752658df60800000000000000
+      internalID: 8059286251980580097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 102
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6057dcadfdfb9d2c0800000000000000
+      internalID: -4406279792235809530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 2522
+        y: 99
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29c3c19ae9f82e70800000000000000
+      internalID: 9090790633710537007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 90
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe4aa4b4e9d948a0800000000000000
+      internalID: -6320281025730949391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 2853
+        y: 33
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd45a89f4d30f8d10800000000000000
+      internalID: 2129925362024076508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 50
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5498e8015f364960800000000000000
+      internalID: 7585820239626540127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 40
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8738fb0cd97cf00800000000000000
+      internalID: 1137050882106685658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 56
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c365558943364e350800000000000000
+      internalID: 6045065677383226940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 84
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11d1dd1fb34c10e0800000000000000
+      internalID: -2297887221747691233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 84
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b2a1a6c2cafc7b0800000000000000
+      internalID: -5201749737830995153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 84
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953b4def3608fe730800000000000000
+      internalID: 4030581358485353305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 97
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0189f27503cf0d7d0800000000000000
+      internalID: -2895537275847862256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 84
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4030979ea5e1e630800000000000000
+      internalID: 3954694485837885516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 73
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b9058a42883a850800000000000000
+      internalID: 6387098387565550444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 84
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6e5f7eebec0d370800000000000000
+      internalID: 8345397428848289523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 60
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc413c375a6ef380800000000000000
+      internalID: -8935587687751922435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 2387
+        y: 84
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2897ad0a9bfeb5f10800000000000000
+      internalID: 2259663218603096450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 86
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c6d2e4f2a9eea90800000000000000
+      internalID: -7282714019445773309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 32
+        width: 880
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cccff48a4db1e80800000000000000
+      internalID: -8206732076591035388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 59
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13da9a269b92e00a0800000000000000
+      internalID: -6913542501766157007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 47
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5aba2358f17b970800000000000000
+      internalID: 8770513456268551631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_52
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 73
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e67611cc1ebb8f90800000000000000
+      internalID: -6950252569208391966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_53
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 71
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c7bb774a0b849a0800000000000000
+      internalID: -6248550262546662317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_54
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 80
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57fb1c6d2d37e430800000000000000
+      internalID: 3812082874889008988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_55
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 82
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8def8aeee4600c80800000000000000
+      internalID: -8358569931099345523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_56
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 72
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3f0074fefbc5a30800000000000000
+      internalID: 4205447186466534332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_57
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe8395ba057b8570800000000000000
+      internalID: 8469992213056818878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_58
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 79
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95737b993c4bcb000800000000000000
+      internalID: 53116047812147033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_59
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 89
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acf44c863756ce40800000000000000
+      internalID: 5676320272140270754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_60
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 84
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c254ad16fd4261ef0800000000000000
+      internalID: -137882196750219988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_61
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 77
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99136dad9e2649410800000000000000
+      internalID: 1482918933850108313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_62
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 72
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68e5d912b6c7ba50800000000000000
+      internalID: 6536911852391491695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_63
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 77
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765675d081fe73830800000000000000
+      internalID: 4050969276425135463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_64
+      rect:
+        serializedVersion: 2
+        x: 2373
+        y: 63
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62466c28488539a60800000000000000
+      internalID: 7679579115749794854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_65
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 84
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121c6477b095346e0800000000000000
+      internalID: -1854540715765874399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_66
+      rect:
+        serializedVersion: 2
+        x: 2457
+        y: 12
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b4b04dfaa48bba0800000000000000
+      internalID: -6073021978471871686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_67
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 78
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da817a67600e20ac0800000000000000
+      internalID: -3890300809729599315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_68
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 83
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564125f1a2c8133c0800000000000000
+      internalID: -4381566849912794011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_69
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c017de22f2adfcc0800000000000000
+      internalID: -3675602559812824891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_70
+      rect:
+        serializedVersion: 2
+        x: 2622
+        y: 81
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ab1c710a2f1b980800000000000000
+      internalID: -8524765850228376969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_71
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 61
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60c74e180d0e9dc0800000000000000
+      internalID: -3630449921095122838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_72
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 18
+        width: 61
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e3536002cf0fed0800000000000000
+      internalID: -2382126988405686777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_73
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 67
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e65e129901dcf20800000000000000
+      internalID: 3444427539893022311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_74
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 42
+        width: 61
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e22038ac91552b0800000000000000
+      internalID: -5596538604365926818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_75
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 68
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4d46b8bab028980800000000000000
+      internalID: -8538249112135084823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_76
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 72
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a40c493df36c8e0800000000000000
+      internalID: -1673580033555281294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_77
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 77
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4591cc0c496cb9050800000000000000
+      internalID: 5808454486616447316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_78
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 78
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d376f62e009a04d40800000000000000
+      internalID: 5566634960693978941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_79
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 59
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc702239e796dc80800000000000000
+      internalID: -8298278235559396134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_80
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec073ab2c79859ba0800000000000000
+      internalID: -6082804555292905266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_81
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 73
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b3f6116686de240800000000000000
+      internalID: 4822625563572124567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_82
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 73
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc0a696164afb700800000000000000
+      internalID: 558345617104571639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_83
+      rect:
+        serializedVersion: 2
+        x: 2133
+        y: 80
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6a8928096f26870800000000000000
+      internalID: 8674766932795762414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_84
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 62
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489ca32df9a282270800000000000000
+      internalID: 8225871585307445636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_85
+      rect:
+        serializedVersion: 2
+        x: 2201
+        y: 76
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd18a175d9dcb1480800000000000000
+      internalID: -8927315760676961825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_86
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 80
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bc08096103105c0800000000000000
+      internalID: -4251063699789264086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_87
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 76
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf56deca194beaf30800000000000000
+      internalID: 4588803608101611004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_88
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 76
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f353a4db947b7e80800000000000000
+      internalID: -8179816085552147470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_89
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453913f8efc8abf50800000000000000
+      internalID: 6897980804223308628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_90
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 60
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f72f12cfea72bc00800000000000000
+      internalID: 914928844482226169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_91
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 13
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc24bab8eae9e9600800000000000000
+      internalID: 476993083052606155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_92
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 76
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63df876da0ab95b40800000000000000
+      internalID: 5429575381482536246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_93
+      rect:
+        serializedVersion: 2
+        x: 2750
+        y: 77
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c4d1ef6d1cd97b0800000000000000
+      internalID: -5215799664294671330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_94
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 24
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b561b92fdab49d910800000000000000
+      internalID: 1862603131366086235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_95
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 30
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a03941d17fadda0800000000000000
+      internalID: -5919147055953802743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_96
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 36
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2524d0da754dfe0800000000000000
+      internalID: -1165210002818706758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_97
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dbfcec108568b60800000000000000
+      internalID: 7747976973725449514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_98
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 52
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c09adae13552d20800000000000000
+      internalID: 3253097697072712795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_99
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 52
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3decc8e8ff6d5ff0800000000000000
+      internalID: -45757306355520194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_100
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 17
+        width: 13
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faf6fa6b212f9f80800000000000000
+      internalID: -8097717134626981130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_101
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 58
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6d4458679b7e4b0800000000000000
+      internalID: -5411152508569200917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_102
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 40
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cc5f717eff4fe20800000000000000
+      internalID: 3383610588066597897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_103
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 60
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab88503f57066350800000000000000
+      internalID: 6009498858186902445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_104
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 56
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b9c54b2e6be4780800000000000000
+      internalID: -8696812745601016958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_105
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40328dabd36bcdab0800000000000000
+      internalID: -4981906711534623996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_106
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 15
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dc3e2f973e3d680800000000000000
+      internalID: -8731385139635696378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_107
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 60
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac21e5f7331aa9520800000000000000
+      internalID: 2709655368369050314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_108
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 14
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd366856bbc9f690800000000000000
+      internalID: -7567793714791825959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_109
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 21
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aecca38354a97b90800000000000000
+      internalID: -7243577847050350937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_110
+      rect:
+        serializedVersion: 2
+        x: 2404
+        y: 61
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799444ec8531a9ce0800000000000000
+      internalID: -1397783462206486121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_111
+      rect:
+        serializedVersion: 2
+        x: 2515
+        y: 62
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e944ebcfc13deef0800000000000000
+      internalID: -77350850046703129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_112
+      rect:
+        serializedVersion: 2
+        x: 2533
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5416e47bd58585e0800000000000000
+      internalID: -1907971689515969442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_113
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 24
+        width: 76
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7433363c2c1d8a50800000000000000
+      internalID: 6524902411343180923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_114
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 34
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657641f96da3df8a0800000000000000
+      internalID: -6269790412763535530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_115
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 39
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14dba368d9cd3170800000000000000
+      internalID: 8159900031087531034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_116
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 50
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4c6a2036ebed0a0800000000000000
+      internalID: -6854832250355792680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_117
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 50
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a2cb5bc25027fc0800000000000000
+      internalID: -3498728270927746542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_118
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 50
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64aa20bfa4a70a5b0800000000000000
+      internalID: -5359149094113465786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_119
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 63
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd746567075d89d0800000000000000
+      internalID: -2770462506485514824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_120
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 50
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b836918dc1e1c80800000000000000
+      internalID: -8350204944633853067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_121
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 58
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc88c8b933c4ed790800000000000000
+      internalID: -7503476144615946033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_122
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 60
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1897c39abf6a026d0800000000000000
+      internalID: -3017228150531917439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_123
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e67ca8cec178020800000000000000
+      internalID: 2343873933335817786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_124
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 60
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cbe99bf492365c0800000000000000
+      internalID: -4223486603150050197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_125
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 60
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b82c53cf0182280800000000000000
+      internalID: -9067979174290748580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_126
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 60
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1f172c4bed9c4c0800000000000000
+      internalID: -4266634304019107366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_127
+      rect:
+        serializedVersion: 2
+        x: 2211
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5328831b23622ecf0800000000000000
+      internalID: -224575032251612619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_128
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 14
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ec9a364047fbe70800000000000000
+      internalID: 9133146131531419275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_129
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 14
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2f34a78658b4470800000000000000
+      internalID: 8379938215427306146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_130
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 51
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af87d7ac9e0169c60800000000000000
+      internalID: 7824459998913460474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_131
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 44
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c160516fec756c770800000000000000
+      internalID: 8630682282305586716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_132
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 40
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd11a7fb0fdf6f500800000000000000
+      internalID: 429810024906887644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_133
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 30
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ca262b2a9225410800000000000000
+      internalID: 1464278607603084345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_134
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955834dc462766b50800000000000000
+      internalID: 6586077282341979481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_135
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 32
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82b30a6c59647d50800000000000000
+      internalID: 6734123188462269070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_136
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 36
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95c6dae52f53f5a0800000000000000
+      internalID: -6488738021652380259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_137
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 40
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8007232296b64a80800000000000000
+      internalID: -8482892109334511474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_138
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 42
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90815b540ec4f560800000000000000
+      internalID: 7346723410255380638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_139
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627129cefabe1b220800000000000000
+      internalID: 2500038408988137254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_140
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 45
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0044419a138885d00800000000000000
+      internalID: 961668267315053568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_141
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 44
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86f9c6bc9cc36b00800000000000000
+      internalID: 820724530565215886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_142
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 42
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcc3d10f640b4480800000000000000
+      internalID: -8914026162631226153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_143
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 52
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d600c0b9a638230800000000000000
+      internalID: 3639870137999322422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_144
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 40
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4596da1d88df92c0800000000000000
+      internalID: -4422578208502278835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_145
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 52
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f3dd41679f222c0800000000000000
+      internalID: -4457726395591868575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_146
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 42
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4022b0a42ecd8f070800000000000000
+      internalID: 8140499190935134724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_147
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 42
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e004ddc8521829f70800000000000000
+      internalID: 9192551787693686798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_148
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 46
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2167e9468bf8170800000000000000
+      internalID: 8182961790250259191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_149
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 26
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd24600e0d3b957f0800000000000000
+      internalID: -623269363721026849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_150
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 22
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef005cf4aef35f490800000000000000
+      internalID: -7713188511208898306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_151
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 14
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bee18345f9a8120800000000000000
+      internalID: 2416919334105312018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_152
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 18
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3347569616bad1ea0800000000000000
+      internalID: -5900371501917047757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_153
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 31
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7065a89d07ab7b9f0800000000000000
+      internalID: -452688243678620153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_154
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a05aed204541bf0800000000000000
+      internalID: -354566099353400734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_155
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 41
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bd0f39ae626e590800000000000000
+      internalID: -7645380528468600054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_156
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 20
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d24a20058744910800000000000000
+      internalID: 1820712434401553806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_157
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9331a164c5204fca0800000000000000
+      internalID: -5984155409532185799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_158
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031ef9bf9a8abfa80800000000000000
+      internalID: -8431960429296623312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_159
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 34
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05a3c732b0235940800000000000000
+      internalID: 5283602737647559949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_160
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 22
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8e0d6111a3733a0800000000000000
+      internalID: -6685811276736567053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_161
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c847fe754a9b380800000000000000
+      internalID: -8954945686463017876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_162
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 32
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6ca070b22a5c6a0800000000000000
+      internalID: -6429554587316074815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_163
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 14
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12a3bdfa82148e00800000000000000
+      internalID: 1045981401627992605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_164
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 30
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb96ccab3c70aab0800000000000000
+      internalID: -4998858990637638723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_165
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 17
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa4c3b2c3b209530800000000000000
+      internalID: 3859632418079918752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_166
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 30
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13e0bfc534378050800000000000000
+      internalID: 5802664050612560669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_167
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 28
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9310838e1a599100800000000000000
+      internalID: 115222352576385948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_168
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 26
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8047b6a57a9994a20800000000000000
+      internalID: 3047135566948430856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_169
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 16
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670e83cf18cab4ee0800000000000000
+      internalID: -1275736395147059082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_170
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 20
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7ddd3b6f548cbc0800000000000000
+      internalID: -3762680562786117670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_171
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 18
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d966da1cca4d5a0800000000000000
+      internalID: -6497378414550934246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_172
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 24
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e4ce91823937750800000000000000
+      internalID: 6301542104064347807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_173
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 24
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deaa2c880a8bdc90800000000000000
+      internalID: -7143964614577180976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_174
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 27
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5965f85fd1326a0800000000000000
+      internalID: -6475298898719631896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_175
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da4522b308c24be0800000000000000
+      internalID: -1494412208134337840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_176
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 13
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776c451fad2bffe00800000000000000
+      internalID: 1080779089013687927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_177
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddba277df746d6b40800000000000000
+      internalID: 5435110825544297437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_178
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2441171508c11d0800000000000000
+      internalID: -3378684533156855089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_179
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 18
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bb38b495b5f4490800000000000000
+      internalID: -7759883193858933977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_180
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d82d92854e95950800000000000000
+      internalID: 6438428209612754240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_181
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 18
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a8bd28c58572590800000000000000
+      internalID: -7699087883610912144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_182
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 18
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c849e3ae80a120800000000000000
+      internalID: 2423093434169999499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_183
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 18
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc40b350fd4162400800000000000000
+      internalID: 298949373364733135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_184
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a140e3b95883bdf90800000000000000
+      internalID: -6927881455293037542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_185
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 8
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613d8244a096809c0800000000000000
+      internalID: -3960800379458235626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: toxic_eruption_aoe_186
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 10
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b39c66738eafdda0800000000000000
+      internalID: -5917819505690766410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      toxic_eruption_aoe_0: -7971825616842884623
+      toxic_eruption_aoe_1: 3957241030066076050
+      toxic_eruption_aoe_10: -1994781763349040183
+      toxic_eruption_aoe_100: -8097717134626981130
+      toxic_eruption_aoe_101: -5411152508569200917
+      toxic_eruption_aoe_102: 3383610588066597897
+      toxic_eruption_aoe_103: 6009498858186902445
+      toxic_eruption_aoe_104: -8696812745601016958
+      toxic_eruption_aoe_105: -4981906711534623996
+      toxic_eruption_aoe_106: -8731385139635696378
+      toxic_eruption_aoe_107: 2709655368369050314
+      toxic_eruption_aoe_108: -7567793714791825959
+      toxic_eruption_aoe_109: -7243577847050350937
+      toxic_eruption_aoe_11: -185151471382291433
+      toxic_eruption_aoe_110: -1397783462206486121
+      toxic_eruption_aoe_111: -77350850046703129
+      toxic_eruption_aoe_112: -1907971689515969442
+      toxic_eruption_aoe_113: 6524902411343180923
+      toxic_eruption_aoe_114: -6269790412763535530
+      toxic_eruption_aoe_115: 8159900031087531034
+      toxic_eruption_aoe_116: -6854832250355792680
+      toxic_eruption_aoe_117: -3498728270927746542
+      toxic_eruption_aoe_118: -5359149094113465786
+      toxic_eruption_aoe_119: -2770462506485514824
+      toxic_eruption_aoe_12: -4773969420351291283
+      toxic_eruption_aoe_120: -8350204944633853067
+      toxic_eruption_aoe_121: -7503476144615946033
+      toxic_eruption_aoe_122: -3017228150531917439
+      toxic_eruption_aoe_123: 2343873933335817786
+      toxic_eruption_aoe_124: -4223486603150050197
+      toxic_eruption_aoe_125: -9067979174290748580
+      toxic_eruption_aoe_126: -4266634304019107366
+      toxic_eruption_aoe_127: -224575032251612619
+      toxic_eruption_aoe_128: 9133146131531419275
+      toxic_eruption_aoe_129: 8379938215427306146
+      toxic_eruption_aoe_13: -1885428176252668928
+      toxic_eruption_aoe_130: 7824459998913460474
+      toxic_eruption_aoe_131: 8630682282305586716
+      toxic_eruption_aoe_132: 429810024906887644
+      toxic_eruption_aoe_133: 1464278607603084345
+      toxic_eruption_aoe_134: 6586077282341979481
+      toxic_eruption_aoe_135: 6734123188462269070
+      toxic_eruption_aoe_136: -6488738021652380259
+      toxic_eruption_aoe_137: -8482892109334511474
+      toxic_eruption_aoe_138: 7346723410255380638
+      toxic_eruption_aoe_139: 2500038408988137254
+      toxic_eruption_aoe_14: 5485648508414911205
+      toxic_eruption_aoe_140: 961668267315053568
+      toxic_eruption_aoe_141: 820724530565215886
+      toxic_eruption_aoe_142: -8914026162631226153
+      toxic_eruption_aoe_143: 3639870137999322422
+      toxic_eruption_aoe_144: -4422578208502278835
+      toxic_eruption_aoe_145: -4457726395591868575
+      toxic_eruption_aoe_146: 8140499190935134724
+      toxic_eruption_aoe_147: 9192551787693686798
+      toxic_eruption_aoe_148: 8182961790250259191
+      toxic_eruption_aoe_149: -623269363721026849
+      toxic_eruption_aoe_15: 4693814195285078593
+      toxic_eruption_aoe_150: -7713188511208898306
+      toxic_eruption_aoe_151: 2416919334105312018
+      toxic_eruption_aoe_152: -5900371501917047757
+      toxic_eruption_aoe_153: -452688243678620153
+      toxic_eruption_aoe_154: -354566099353400734
+      toxic_eruption_aoe_155: -7645380528468600054
+      toxic_eruption_aoe_156: 1820712434401553806
+      toxic_eruption_aoe_157: -5984155409532185799
+      toxic_eruption_aoe_158: -8431960429296623312
+      toxic_eruption_aoe_159: 5283602737647559949
+      toxic_eruption_aoe_16: 2593043823847055515
+      toxic_eruption_aoe_160: -6685811276736567053
+      toxic_eruption_aoe_161: -8954945686463017876
+      toxic_eruption_aoe_162: -6429554587316074815
+      toxic_eruption_aoe_163: 1045981401627992605
+      toxic_eruption_aoe_164: -4998858990637638723
+      toxic_eruption_aoe_165: 3859632418079918752
+      toxic_eruption_aoe_166: 5802664050612560669
+      toxic_eruption_aoe_167: 115222352576385948
+      toxic_eruption_aoe_168: 3047135566948430856
+      toxic_eruption_aoe_169: -1275736395147059082
+      toxic_eruption_aoe_17: -5127780423454211117
+      toxic_eruption_aoe_170: -3762680562786117670
+      toxic_eruption_aoe_171: -6497378414550934246
+      toxic_eruption_aoe_172: 6301542104064347807
+      toxic_eruption_aoe_173: -7143964614577180976
+      toxic_eruption_aoe_174: -6475298898719631896
+      toxic_eruption_aoe_175: -1494412208134337840
+      toxic_eruption_aoe_176: 1080779089013687927
+      toxic_eruption_aoe_177: 5435110825544297437
+      toxic_eruption_aoe_178: -3378684533156855089
+      toxic_eruption_aoe_179: -7759883193858933977
+      toxic_eruption_aoe_18: -4464830516055146915
+      toxic_eruption_aoe_180: 6438428209612754240
+      toxic_eruption_aoe_181: -7699087883610912144
+      toxic_eruption_aoe_182: 2423093434169999499
+      toxic_eruption_aoe_183: 298949373364733135
+      toxic_eruption_aoe_184: -6927881455293037542
+      toxic_eruption_aoe_185: -3960800379458235626
+      toxic_eruption_aoe_186: -5917819505690766410
+      toxic_eruption_aoe_19: 4041854279275543926
+      toxic_eruption_aoe_2: -2808015532465573330
+      toxic_eruption_aoe_20: -8100503700413996697
+      toxic_eruption_aoe_21: 4379835316854674012
+      toxic_eruption_aoe_22: 553880905459264762
+      toxic_eruption_aoe_23: 2661133716483776419
+      toxic_eruption_aoe_24: 927308300498907143
+      toxic_eruption_aoe_25: -3552038650476374843
+      toxic_eruption_aoe_26: 5619350301220754470
+      toxic_eruption_aoe_27: -4568192698521458222
+      toxic_eruption_aoe_28: -1875163882129067136
+      toxic_eruption_aoe_29: -2391377425100669306
+      toxic_eruption_aoe_3: 1686840671963622413
+      toxic_eruption_aoe_30: 2528105515821770356
+      toxic_eruption_aoe_31: 8059286251980580097
+      toxic_eruption_aoe_32: -4406279792235809530
+      toxic_eruption_aoe_33: 9090790633710537007
+      toxic_eruption_aoe_34: -6320281025730949391
+      toxic_eruption_aoe_35: 2129925362024076508
+      toxic_eruption_aoe_36: 7585820239626540127
+      toxic_eruption_aoe_37: 1137050882106685658
+      toxic_eruption_aoe_38: 6045065677383226940
+      toxic_eruption_aoe_39: -2297887221747691233
+      toxic_eruption_aoe_4: -7209293839826004898
+      toxic_eruption_aoe_40: -5201749737830995153
+      toxic_eruption_aoe_41: 4030581358485353305
+      toxic_eruption_aoe_42: -2895537275847862256
+      toxic_eruption_aoe_43: 3954694485837885516
+      toxic_eruption_aoe_44: 6387098387565550444
+      toxic_eruption_aoe_45: 8345397428848289523
+      toxic_eruption_aoe_46: -8935587687751922435
+      toxic_eruption_aoe_47: 2259663218603096450
+      toxic_eruption_aoe_48: -7282714019445773309
+      toxic_eruption_aoe_49: -8206732076591035388
+      toxic_eruption_aoe_5: -3942757837139672773
+      toxic_eruption_aoe_50: -6913542501766157007
+      toxic_eruption_aoe_51: 8770513456268551631
+      toxic_eruption_aoe_52: -6950252569208391966
+      toxic_eruption_aoe_53: -6248550262546662317
+      toxic_eruption_aoe_54: 3812082874889008988
+      toxic_eruption_aoe_55: -8358569931099345523
+      toxic_eruption_aoe_56: 4205447186466534332
+      toxic_eruption_aoe_57: 8469992213056818878
+      toxic_eruption_aoe_58: 53116047812147033
+      toxic_eruption_aoe_59: 5676320272140270754
+      toxic_eruption_aoe_6: 4831615593806184790
+      toxic_eruption_aoe_60: -137882196750219988
+      toxic_eruption_aoe_61: 1482918933850108313
+      toxic_eruption_aoe_62: 6536911852391491695
+      toxic_eruption_aoe_63: 4050969276425135463
+      toxic_eruption_aoe_64: 7679579115749794854
+      toxic_eruption_aoe_65: -1854540715765874399
+      toxic_eruption_aoe_66: -6073021978471871686
+      toxic_eruption_aoe_67: -3890300809729599315
+      toxic_eruption_aoe_68: -4381566849912794011
+      toxic_eruption_aoe_69: -3675602559812824891
+      toxic_eruption_aoe_7: -8701561176418620949
+      toxic_eruption_aoe_70: -8524765850228376969
+      toxic_eruption_aoe_71: -3630449921095122838
+      toxic_eruption_aoe_72: -2382126988405686777
+      toxic_eruption_aoe_73: 3444427539893022311
+      toxic_eruption_aoe_74: -5596538604365926818
+      toxic_eruption_aoe_75: -8538249112135084823
+      toxic_eruption_aoe_76: -1673580033555281294
+      toxic_eruption_aoe_77: 5808454486616447316
+      toxic_eruption_aoe_78: 5566634960693978941
+      toxic_eruption_aoe_79: -8298278235559396134
+      toxic_eruption_aoe_8: -4340555115357247642
+      toxic_eruption_aoe_80: -6082804555292905266
+      toxic_eruption_aoe_81: 4822625563572124567
+      toxic_eruption_aoe_82: 558345617104571639
+      toxic_eruption_aoe_83: 8674766932795762414
+      toxic_eruption_aoe_84: 8225871585307445636
+      toxic_eruption_aoe_85: -8927315760676961825
+      toxic_eruption_aoe_86: -4251063699789264086
+      toxic_eruption_aoe_87: 4588803608101611004
+      toxic_eruption_aoe_88: -8179816085552147470
+      toxic_eruption_aoe_89: 6897980804223308628
+      toxic_eruption_aoe_9: -9089039236509276026
+      toxic_eruption_aoe_90: 914928844482226169
+      toxic_eruption_aoe_91: 476993083052606155
+      toxic_eruption_aoe_92: 5429575381482536246
+      toxic_eruption_aoe_93: -5215799664294671330
+      toxic_eruption_aoe_94: 1862603131366086235
+      toxic_eruption_aoe_95: -5919147055953802743
+      toxic_eruption_aoe_96: -1165210002818706758
+      toxic_eruption_aoe_97: 7747976973725449514
+      toxic_eruption_aoe_98: 3253097697072712795
+      toxic_eruption_aoe_99: -45757306355520194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

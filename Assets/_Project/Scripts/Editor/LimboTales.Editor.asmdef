@@ -1,0 +1,21 @@
+{
+  "name": "LimboTales.Editor",
+  "rootNamespace": "LimboTales.EditorTools",
+  "references": [
+    "LimboTales.Core",
+    "LimboTales.Data",
+    "LimboTales.Presentation",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

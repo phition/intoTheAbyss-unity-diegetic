@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: 40d4810f0560c0748ae375e2bfa33bf8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7075838151068209767
+    second: heavy_slash_aoe_0
+  - first:
+      213: 154103687202202613
+    second: heavy_slash_aoe_1
+  - first:
+      213: 4038571888934148298
+    second: heavy_slash_aoe_2
+  - first:
+      213: -2943209993326559227
+    second: heavy_slash_aoe_3
+  - first:
+      213: -6384044142309853238
+    second: heavy_slash_aoe_4
+  - first:
+      213: 6598947563405560296
+    second: heavy_slash_aoe_5
+  - first:
+      213: 8791762565933473343
+    second: heavy_slash_aoe_6
+  - first:
+      213: 1516521610912449203
+    second: heavy_slash_aoe_7
+  - first:
+      213: 1822705329500179532
+    second: heavy_slash_aoe_8
+  - first:
+      213: 4977092883063983324
+    second: heavy_slash_aoe_9
+  - first:
+      213: -3126462330115616318
+    second: heavy_slash_aoe_10
+  - first:
+      213: 6759673915871611582
+    second: heavy_slash_aoe_11
+  - first:
+      213: 5624944142613203424
+    second: heavy_slash_aoe_12
+  - first:
+      213: -2559089675898513399
+    second: heavy_slash_aoe_13
+  - first:
+      213: -8279080483112771692
+    second: heavy_slash_aoe_14
+  - first:
+      213: 4085903419327113712
+    second: heavy_slash_aoe_15
+  - first:
+      213: 830223789626242115
+    second: heavy_slash_aoe_16
+  - first:
+      213: -2538602975665487692
+    second: heavy_slash_aoe_17
+  - first:
+      213: 6999131373145142142
+    second: heavy_slash_aoe_18
+  - first:
+      213: -4274763074228369167
+    second: heavy_slash_aoe_19
+  - first:
+      213: -290527637084330089
+    second: heavy_slash_aoe_20
+  - first:
+      213: -8623610023209455828
+    second: heavy_slash_aoe_21
+  - first:
+      213: -3860747793159404042
+    second: heavy_slash_aoe_22
+  - first:
+      213: -1909703481442176587
+    second: heavy_slash_aoe_23
+  - first:
+      213: 8661385778727377444
+    second: heavy_slash_aoe_24
+  - first:
+      213: -2898367072544503440
+    second: heavy_slash_aoe_25
+  - first:
+      213: -8685785128949560171
+    second: heavy_slash_aoe_26
+  - first:
+      213: 1058862665139423558
+    second: heavy_slash_aoe_27
+  - first:
+      213: 3509519184542273113
+    second: heavy_slash_aoe_28
+  - first:
+      213: -1785590521470120626
+    second: heavy_slash_aoe_29
+  - first:
+      213: -8296162116302065693
+    second: heavy_slash_aoe_30
+  - first:
+      213: 1252075161260980062
+    second: heavy_slash_aoe_31
+  - first:
+      213: -2652194107131581019
+    second: heavy_slash_aoe_32
+  - first:
+      213: 1419115986539615368
+    second: heavy_slash_aoe_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heavy_slash_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 94
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2c65e0b29dcd90800000000000000
+      internalID: -7075838151068209767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3e34eac7c732200800000000000000
+      internalID: 154103687202202613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac85cc75cb3eb0830800000000000000
+      internalID: 4038571888934148298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 104
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5000468da1e9727d0800000000000000
+      internalID: -2943209993326559227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 56
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7353b3da15767a0800000000000000
+      internalID: -6384044142309853238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 17
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9c730a8db249b50800000000000000
+      internalID: 6598947563405560296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 0
+        width: 56
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e9a04197d920a70800000000000000
+      internalID: 8791762565933473343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 17
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2c3a8ce54cb0510800000000000000
+      internalID: 1516521610912449203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 23
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cc11f07dc8b4910800000000000000
+      internalID: 1822705329500179532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 12
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc472d7b9f221540800000000000000
+      internalID: 4977092883063983324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 19
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c191d153139c94d0800000000000000
+      internalID: -3126462330115616318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 0
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba4009bc9f2fcd50800000000000000
+      internalID: 6759673915871611582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 25
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9cfdd35e0df0e40800000000000000
+      internalID: 5624944142613203424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 21
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90813b79f794c7cd0800000000000000
+      internalID: -2559089675898513399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 17
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f91314a2cca1d80800000000000000
+      internalID: -8279080483112771692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 17
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9eb87038b04b830800000000000000
+      internalID: 4085903419327113712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 0
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34430c0532c858b00800000000000000
+      internalID: 830223789626242115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 21
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b085b13b0215ccd0800000000000000
+      internalID: -2538602975665487692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 25
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73bb90a6e8e12160800000000000000
+      internalID: 6999131373145142142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 19
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f849a5f1adfca4c0800000000000000
+      internalID: -4274763074228369167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 23
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797a72247a6d7fbf0800000000000000
+      internalID: -290527637084330089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 12
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f2a1daf58c25880800000000000000
+      internalID: -8623610023209455828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 10
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f54c55565edb6ac0800000000000000
+      internalID: -3860747793159404042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1ff4a3dce5f75e0800000000000000
+      internalID: -1909703481442176587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a5aabc97c633870800000000000000
+      internalID: 8661385778727377444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1
+        width: 341
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079cb44f08ee6c7d0800000000000000
+      internalID: -2898367072544503440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c4799c174e57780800000000000000
+      internalID: -8685785128949560171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6490f8ddbf5d1be00800000000000000
+      internalID: 1058862665139423558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 7
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e8f07aa1154b030800000000000000
+      internalID: 3509519184542273113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 7
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d087591ee4837e0800000000000000
+      internalID: -1785590521470120626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 14
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef23ca928c1edc80800000000000000
+      internalID: -8296162116302065693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 14
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57fc03b9b3406110800000000000000
+      internalID: 1252075161260980062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 7
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ada901f283813bd0800000000000000
+      internalID: -2652194107131581019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slash_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 7
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88495c09876b1b310800000000000000
+      internalID: 1419115986539615368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heavy_slash_aoe_0: -7075838151068209767
+      heavy_slash_aoe_1: 154103687202202613
+      heavy_slash_aoe_10: -3126462330115616318
+      heavy_slash_aoe_11: 6759673915871611582
+      heavy_slash_aoe_12: 5624944142613203424
+      heavy_slash_aoe_13: -2559089675898513399
+      heavy_slash_aoe_14: -8279080483112771692
+      heavy_slash_aoe_15: 4085903419327113712
+      heavy_slash_aoe_16: 830223789626242115
+      heavy_slash_aoe_17: -2538602975665487692
+      heavy_slash_aoe_18: 6999131373145142142
+      heavy_slash_aoe_19: -4274763074228369167
+      heavy_slash_aoe_2: 4038571888934148298
+      heavy_slash_aoe_20: -290527637084330089
+      heavy_slash_aoe_21: -8623610023209455828
+      heavy_slash_aoe_22: -3860747793159404042
+      heavy_slash_aoe_23: -1909703481442176587
+      heavy_slash_aoe_24: 8661385778727377444
+      heavy_slash_aoe_25: -2898367072544503440
+      heavy_slash_aoe_26: -8685785128949560171
+      heavy_slash_aoe_27: 1058862665139423558
+      heavy_slash_aoe_28: 3509519184542273113
+      heavy_slash_aoe_29: -1785590521470120626
+      heavy_slash_aoe_3: -2943209993326559227
+      heavy_slash_aoe_30: -8296162116302065693
+      heavy_slash_aoe_31: 1252075161260980062
+      heavy_slash_aoe_32: -2652194107131581019
+      heavy_slash_aoe_33: 1419115986539615368
+      heavy_slash_aoe_4: -6384044142309853238
+      heavy_slash_aoe_5: 6598947563405560296
+      heavy_slash_aoe_6: 8791762565933473343
+      heavy_slash_aoe_7: 1516521610912449203
+      heavy_slash_aoe_8: 1822705329500179532
+      heavy_slash_aoe_9: 4977092883063983324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

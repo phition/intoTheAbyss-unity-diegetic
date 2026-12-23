@@ -1,0 +1,390 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &-1228662720731111554
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TextMeshPro/Sprite
+  m_Shader: {fileID: 4800000, guid: cf81c85f95fe47e1a27f6ae460cf182c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 12c7737eb89e5194095ff2b870d5c73d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _CullMode: 0
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84a92b25f83d49b9bc132d206b370281, type: 3}
+  m_Name: AbyssInlineIcons
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TMP_SpriteAsset
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: AbyssInlineIcons
+    m_StyleName: 
+    m_PointSize: 64
+    m_Scale: 1
+    m_UnitsPerEM: 0
+    m_LineHeight: 64
+    m_AscentLine: 54.4
+    m_CapLine: 54.4
+    m_MeanLine: 32
+    m_Baseline: 0
+    m_DescentLine: -9.6
+    m_SuperscriptOffset: 0
+    m_SuperscriptSize: 0
+    m_SubscriptOffset: 0
+    m_SubscriptSize: 0
+    m_UnderlineOffset: 0
+    m_UnderlineThickness: 0
+    m_StrikethroughOffset: 0
+    m_StrikethroughThickness: 0
+    m_TabWidth: 0
+  m_Material: {fileID: -1228662720731111554}
+  spriteSheet: {fileID: 2800000, guid: 12c7737eb89e5194095ff2b870d5c73d, type: 3}
+  m_SpriteCharacterTable:
+  - m_ElementType: 2
+    m_Unicode: 57344
+    m_GlyphIndex: 0
+    m_Scale: 1
+    m_Name: alchemy
+  - m_ElementType: 2
+    m_Unicode: 57345
+    m_GlyphIndex: 1
+    m_Scale: 1
+    m_Name: anvil
+  - m_ElementType: 2
+    m_Unicode: 57346
+    m_GlyphIndex: 2
+    m_Scale: 1
+    m_Name: arena
+  - m_ElementType: 2
+    m_Unicode: 57347
+    m_GlyphIndex: 3
+    m_Scale: 1
+    m_Name: arenaGate
+  - m_ElementType: 2
+    m_Unicode: 57348
+    m_GlyphIndex: 4
+    m_Scale: 1
+    m_Name: bandage
+  - m_ElementType: 2
+    m_Unicode: 57349
+    m_GlyphIndex: 5
+    m_Scale: 1
+    m_Name: blacksmith
+  - m_ElementType: 2
+    m_Unicode: 57350
+    m_GlyphIndex: 6
+    m_Scale: 1
+    m_Name: blood_contract
+  - m_ElementType: 2
+    m_Unicode: 57351
+    m_GlyphIndex: 7
+    m_Scale: 1
+    m_Name: bone
+  - m_ElementType: 2
+    m_Unicode: 57352
+    m_GlyphIndex: 8
+    m_Scale: 1
+    m_Name: bonfire
+  - m_ElementType: 2
+    m_Unicode: 57353
+    m_GlyphIndex: 9
+    m_Scale: 1
+    m_Name: butchery
+  - m_ElementType: 2
+    m_Unicode: 57354
+    m_GlyphIndex: 10
+    m_Scale: 1
+    m_Name: cabin
+  - m_ElementType: 2
+    m_Unicode: 57355
+    m_GlyphIndex: 11
+    m_Scale: 1
+    m_Name: coal
+  - m_ElementType: 2
+    m_Unicode: 57356
+    m_GlyphIndex: 12
+    m_Scale: 1
+    m_Name: codex
+  - m_ElementType: 2
+    m_Unicode: 57357
+    m_GlyphIndex: 13
+    m_Scale: 1
+    m_Name: compass
+  - m_ElementType: 2
+    m_Unicode: 57358
+    m_GlyphIndex: 14
+    m_Scale: 1
+    m_Name: crystal
+  - m_ElementType: 2
+    m_Unicode: 57359
+    m_GlyphIndex: 15
+    m_Scale: 1
+    m_Name: enhanced_bandage
+  - m_ElementType: 2
+    m_Unicode: 57360
+    m_GlyphIndex: 16
+    m_Scale: 1
+    m_Name: enhanced_food
+  - m_ElementType: 2
+    m_Unicode: 57361
+    m_GlyphIndex: 17
+    m_Scale: 1
+    m_Name: enhanced_holy_water
+  - m_ElementType: 2
+    m_Unicode: 57362
+    m_GlyphIndex: 18
+    m_Scale: 1
+    m_Name: enhanced_key
+  - m_ElementType: 2
+    m_Unicode: 57363
+    m_GlyphIndex: 19
+    m_Scale: 1
+    m_Name: enhanced_pickaxe
+  - m_ElementType: 2
+    m_Unicode: 57364
+    m_GlyphIndex: 20
+    m_Scale: 1
+    m_Name: enhanced_rift_anchor
+  - m_ElementType: 2
+    m_Unicode: 57365
+    m_GlyphIndex: 21
+    m_Scale: 1
+    m_Name: enhanced_torch
+  - m_ElementType: 2
+    m_Unicode: 57366
+    m_GlyphIndex: 22
+    m_Scale: 1
+    m_Name: ether
+  - m_ElementType: 2
+    m_Unicode: 57367
+    m_GlyphIndex: 23
+    m_Scale: 1
+    m_Name: food
+  - m_ElementType: 2
+    m_Unicode: 57368
+    m_GlyphIndex: 24
+    m_Scale: 1
+    m_Name: forge
+  - m_ElementType: 2
+    m_Unicode: 57369
+    m_GlyphIndex: 25
+    m_Scale: 1
+    m_Name: gold
+  - m_ElementType: 2
+    m_Unicode: 57370
+    m_GlyphIndex: 26
+    m_Scale: 1
+    m_Name: herb
+  - m_ElementType: 2
+    m_Unicode: 57371
+    m_GlyphIndex: 27
+    m_Scale: 1
+    m_Name: holy_water
+  - m_ElementType: 2
+    m_Unicode: 57372
+    m_GlyphIndex: 28
+    m_Scale: 1
+    m_Name: infirmary
+  - m_ElementType: 2
+    m_Unicode: 57373
+    m_GlyphIndex: 29
+    m_Scale: 1
+    m_Name: iron
+  - m_ElementType: 2
+    m_Unicode: 57374
+    m_GlyphIndex: 30
+    m_Scale: 1
+    m_Name: key
+  - m_ElementType: 2
+    m_Unicode: 57375
+    m_GlyphIndex: 31
+    m_Scale: 1
+    m_Name: leather
+  - m_ElementType: 2
+    m_Unicode: 57376
+    m_GlyphIndex: 32
+    m_Scale: 1
+    m_Name: lumberCamp
+  - m_ElementType: 2
+    m_Unicode: 57377
+    m_GlyphIndex: 33
+    m_Scale: 1
+    m_Name: market
+  - m_ElementType: 2
+    m_Unicode: 57378
+    m_GlyphIndex: 34
+    m_Scale: 1
+    m_Name: pickaxe
+  - m_ElementType: 2
+    m_Unicode: 57379
+    m_GlyphIndex: 35
+    m_Scale: 1
+    m_Name: prefix_stone
+  - m_ElementType: 2
+    m_Unicode: 57380
+    m_GlyphIndex: 36
+    m_Scale: 1
+    m_Name: pure_mana_stone
+  - m_ElementType: 2
+    m_Unicode: 57381
+    m_GlyphIndex: 37
+    m_Scale: 1
+    m_Name: pure_prefix_stone
+  - m_ElementType: 2
+    m_Unicode: 57382
+    m_GlyphIndex: 38
+    m_Scale: 1
+    m_Name: pure_suffix_stone
+  - m_ElementType: 2
+    m_Unicode: 57383
+    m_GlyphIndex: 39
+    m_Scale: 1
+    m_Name: quarry
+  - m_ElementType: 2
+    m_Unicode: 57384
+    m_GlyphIndex: 40
+    m_Scale: 1
+    m_Name: quests
+  - m_ElementType: 2
+    m_Unicode: 57385
+    m_GlyphIndex: 41
+    m_Scale: 1
+    m_Name: relic_floor_1
+  - m_ElementType: 2
+    m_Unicode: 57386
+    m_GlyphIndex: 42
+    m_Scale: 1
+    m_Name: relic_floor_10
+  - m_ElementType: 2
+    m_Unicode: 57387
+    m_GlyphIndex: 43
+    m_Scale: 1
+    m_Name: relic_floor_2
+  - m_ElementType: 2
+    m_Unicode: 57388
+    m_GlyphIndex: 44
+    m_Scale: 1
+    m_Name: relic_floor_3
+  - m_ElementType: 2
+    m_Unicode: 57389
+    m_GlyphIndex: 45
+    m_Scale: 1
+    m_Name: relic_floor_4
+  - m_ElementType: 2
+    m_Unicode: 57390
+    m_GlyphIndex: 46
+    m_Scale: 1
+    m_Name: relic_floor_5
+  - m_ElementType: 2
+    m_Unicode: 57391
+    m_GlyphIndex: 47
+    m_Scale: 1
+    m_Name: relic_floor_6
+  - m_ElementType: 2
+    m_Unicode: 57392
+    m_GlyphIndex: 48
+    m_Scale: 1
+    m_Name: relic_floor_8
+  - m_ElementType: 2
+    m_Unicode: 57393
+    m_GlyphIndex: 49
+    m_Scale: 1
+    m_Name: relic_floor_9
+  - m_ElementType: 2
+    m_Unicode: 57394
+    m_GlyphIndex: 50
+    m_Scale: 1
+    m_Name: rift_anchor
+  - m_ElementType: 2
+    m_Unicode: 57395
+    m_GlyphIndex: 51
+    m_Scale: 1
+    m_Name: sanctuary
+  - m_ElementType: 2
+    m_Unicode: 57396
+    m_GlyphIndex: 52
+    m_Scale: 1
+    m_Name: shield
+  - m_ElementType: 2
+    m_Unicode: 57397
+    m_GlyphIndex: 53
+    m_Scale: 1
+    m_Name: silk
+  - m_ElementType: 2
+    m_Unicode: 57398
+    m_GlyphIndex: 54
+    m_Scale: 1
+    m_Name: stone
+  - m_ElementType: 2
+    m_Unicode: 57399
+    m_GlyphIndex: 55
+    m_Scale: 1
+    m_Name: storage
+  - m_ElementType: 2
+    m_Unicode: 57400
+    m_GlyphIndex: 56
+    m_Scale: 1
+    m_Name: suffix_stone
+  - m_ElementType: 2
+    m_Unicode: 57401
+    m_GlyphIndex: 57
+    m_Scale: 1
+    m_Name: tavern
+  - m_ElementType: 2
+    m_Unicode: 57402
+    m_GlyphIndex: 58
+    m_Scale: 1
+    m_Name: torch
+  - m_ElementType: 2
+    m_Unicode: 57403
+    m_GlyphIndex: 59
+    m_Scale: 1
+    m_Name: void_shard
+  - m_ElementType: 2
+    m_Unicode: 57404
+    m_GlyphIndex: 60
+    m_Scale: 1
+    m_Name: wood
+  m_GlyphTable: []
+  spriteInfoList: []
+  fallbackSpriteAssets: []

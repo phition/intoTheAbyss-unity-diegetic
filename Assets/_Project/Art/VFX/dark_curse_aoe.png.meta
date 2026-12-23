@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: 0f73407f13645044d9c0a7a7e3c6336f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3607269413209825685
+    second: dark_curse_aoe_0
+  - first:
+      213: 2209960823630022892
+    second: dark_curse_aoe_1
+  - first:
+      213: 1461775633960536260
+    second: dark_curse_aoe_2
+  - first:
+      213: 4000383995229666104
+    second: dark_curse_aoe_3
+  - first:
+      213: -2122216024897852757
+    second: dark_curse_aoe_4
+  - first:
+      213: 1779857995656522976
+    second: dark_curse_aoe_5
+  - first:
+      213: 8073556958723048377
+    second: dark_curse_aoe_6
+  - first:
+      213: -214302038599871948
+    second: dark_curse_aoe_7
+  - first:
+      213: -8325336826735222593
+    second: dark_curse_aoe_8
+  - first:
+      213: -1739302669344029225
+    second: dark_curse_aoe_9
+  - first:
+      213: -2070032799341970051
+    second: dark_curse_aoe_10
+  - first:
+      213: 1271952194771224410
+    second: dark_curse_aoe_11
+  - first:
+      213: -5374756464278488362
+    second: dark_curse_aoe_12
+  - first:
+      213: 5206093313012561044
+    second: dark_curse_aoe_13
+  - first:
+      213: 925082001304920460
+    second: dark_curse_aoe_14
+  - first:
+      213: 7969990529214529368
+    second: dark_curse_aoe_15
+  - first:
+      213: 8683815355212877887
+    second: dark_curse_aoe_16
+  - first:
+      213: 6876684670961068053
+    second: dark_curse_aoe_17
+  - first:
+      213: -9124008743983579815
+    second: dark_curse_aoe_18
+  - first:
+      213: 6149541883048434535
+    second: dark_curse_aoe_19
+  - first:
+      213: 9053428339425625907
+    second: dark_curse_aoe_20
+  - first:
+      213: -8106176983433365553
+    second: dark_curse_aoe_21
+  - first:
+      213: -5629080738976269565
+    second: dark_curse_aoe_22
+  - first:
+      213: -6431587055228645673
+    second: dark_curse_aoe_23
+  - first:
+      213: 4351422036590685271
+    second: dark_curse_aoe_24
+  - first:
+      213: -6952576107727200519
+    second: dark_curse_aoe_25
+  - first:
+      213: 2007395956295621096
+    second: dark_curse_aoe_26
+  - first:
+      213: 1360349936079179703
+    second: dark_curse_aoe_27
+  - first:
+      213: -4159550459697575817
+    second: dark_curse_aoe_28
+  - first:
+      213: -3717764657668875764
+    second: dark_curse_aoe_29
+  - first:
+      213: 2359577899631644576
+    second: dark_curse_aoe_30
+  - first:
+      213: -3153085179367324701
+    second: dark_curse_aoe_31
+  - first:
+      213: -1867866715514001251
+    second: dark_curse_aoe_32
+  - first:
+      213: -7476577484825041301
+    second: dark_curse_aoe_33
+  - first:
+      213: 4134883561096565852
+    second: dark_curse_aoe_34
+  - first:
+      213: -1219977775407529440
+    second: dark_curse_aoe_35
+  - first:
+      213: -1642654467483402285
+    second: dark_curse_aoe_36
+  - first:
+      213: 2563432943910779575
+    second: dark_curse_aoe_37
+  - first:
+      213: -3411073942188871265
+    second: dark_curse_aoe_38
+  - first:
+      213: 7790047988038151559
+    second: dark_curse_aoe_39
+  - first:
+      213: 8851259678549325422
+    second: dark_curse_aoe_40
+  - first:
+      213: 5168309757891232999
+    second: dark_curse_aoe_41
+  - first:
+      213: -5306989218928578108
+    second: dark_curse_aoe_42
+  - first:
+      213: -8327237912705415140
+    second: dark_curse_aoe_43
+  - first:
+      213: 2585574757236274422
+    second: dark_curse_aoe_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark_curse_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 7
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e1f70b49760fdc0800000000000000
+      internalID: -3607269413209825685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 6
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce84ff309ab5bae10800000000000000
+      internalID: 2209960823630022892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 4
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c80a8bb135494410800000000000000
+      internalID: 1461775633960536260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 2
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b72d87c08348730800000000000000
+      internalID: 4000383995229666104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 53
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa6253f4cf5c82e0800000000000000
+      internalID: -2122216024897852757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 31
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eceebdba6353b810800000000000000
+      internalID: 1779857995656522976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 53
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3029647490b0070800000000000000
+      internalID: 8073556958723048377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 13
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432dc9a6e65a60df0800000000000000
+      internalID: -214302038599871948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 21
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb028fef346767c80800000000000000
+      internalID: -8325336826735222593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 55
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d54cdcff61ccd7e0800000000000000
+      internalID: -1739302669344029225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 56
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d70d1f224c543e0800000000000000
+      internalID: -2070032799341970051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 55
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a570e9438c1e6a110800000000000000
+      internalID: 1271952194771224410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 49
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da3270f8770965b0800000000000000
+      internalID: -5374756464278488362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 42
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49476adf842cf3840800000000000000
+      internalID: 5206093313012561044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8123ebcd2d86dc00800000000000000
+      internalID: 925082001304920460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 51
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f3f05d8281b9e60800000000000000
+      internalID: 7969990529214529368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 42
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30db868e0c138870800000000000000
+      internalID: 8683815355212877887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51822052644ee6f50800000000000000
+      internalID: 6876684670961068053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 49
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dfc4f6362016180800000000000000
+      internalID: -9124008743983579815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 44
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b1d7ec2cf875550800000000000000
+      internalID: 6149541883048434535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 15
+        width: 108
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3374bea8b1d34ad70800000000000000
+      internalID: 9053428339425625907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 25
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7b1006bf2118f80800000000000000
+      internalID: -8106176983433365553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 11
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b735d54ec71e1b0800000000000000
+      internalID: -5629080738976269565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 32
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de881736a96eb6a0800000000000000
+      internalID: -6431587055228645673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 13
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c6bc6994b536c30800000000000000
+      internalID: 4351422036590685271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 32
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe5d09cddc738f90800000000000000
+      internalID: -6952576107727200519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 13
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e95e829cf3bbdb10800000000000000
+      internalID: 2007395956295621096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf89363f0fe0e210800000000000000
+      internalID: 1360349936079179703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778c96825ee4646c0800000000000000
+      internalID: -4159550459697575817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 7
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a152dcdb8d76cc0800000000000000
+      internalID: -3717764657668875764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 7
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af086f1997eeb020800000000000000
+      internalID: 2359577899631644576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 7
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e303413cbdfd34d0800000000000000
+      internalID: -3153085179367324701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98230e5e110416e0800000000000000
+      internalID: -1867866715514001251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66e151e36cdd3890800000000000000
+      internalID: -7476577484825041301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5453c6f0be026930800000000000000
+      internalID: 4134883561096565852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 10
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02286fe4da4c11fe0800000000000000
+      internalID: -1219977775407529440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df71f8077e1439e0800000000000000
+      internalID: -1642654467483402285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baf55b4ea4239320800000000000000
+      internalID: 2563432943910779575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91bd3d725e69a0d0800000000000000
+      internalID: -3411073942188871265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78da2462f5fcb1c60800000000000000
+      internalID: 7790047988038151559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66bbaa18cdf5da70800000000000000
+      internalID: 8851259678549325422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 11
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4ca48875689b740800000000000000
+      internalID: 5168309757891232999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 11
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c13fea4c69c956b0800000000000000
+      internalID: -5306989218928578108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18470dec35bf6c80800000000000000
+      internalID: -8327237912705415140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_curse_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4f841fa8ec1e320800000000000000
+      internalID: 2585574757236274422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dark_curse_aoe_0: -3607269413209825685
+      dark_curse_aoe_1: 2209960823630022892
+      dark_curse_aoe_10: -2070032799341970051
+      dark_curse_aoe_11: 1271952194771224410
+      dark_curse_aoe_12: -5374756464278488362
+      dark_curse_aoe_13: 5206093313012561044
+      dark_curse_aoe_14: 925082001304920460
+      dark_curse_aoe_15: 7969990529214529368
+      dark_curse_aoe_16: 8683815355212877887
+      dark_curse_aoe_17: 6876684670961068053
+      dark_curse_aoe_18: -9124008743983579815
+      dark_curse_aoe_19: 6149541883048434535
+      dark_curse_aoe_2: 1461775633960536260
+      dark_curse_aoe_20: 9053428339425625907
+      dark_curse_aoe_21: -8106176983433365553
+      dark_curse_aoe_22: -5629080738976269565
+      dark_curse_aoe_23: -6431587055228645673
+      dark_curse_aoe_24: 4351422036590685271
+      dark_curse_aoe_25: -6952576107727200519
+      dark_curse_aoe_26: 2007395956295621096
+      dark_curse_aoe_27: 1360349936079179703
+      dark_curse_aoe_28: -4159550459697575817
+      dark_curse_aoe_29: -3717764657668875764
+      dark_curse_aoe_3: 4000383995229666104
+      dark_curse_aoe_30: 2359577899631644576
+      dark_curse_aoe_31: -3153085179367324701
+      dark_curse_aoe_32: -1867866715514001251
+      dark_curse_aoe_33: -7476577484825041301
+      dark_curse_aoe_34: 4134883561096565852
+      dark_curse_aoe_35: -1219977775407529440
+      dark_curse_aoe_36: -1642654467483402285
+      dark_curse_aoe_37: 2563432943910779575
+      dark_curse_aoe_38: -3411073942188871265
+      dark_curse_aoe_39: 7790047988038151559
+      dark_curse_aoe_4: -2122216024897852757
+      dark_curse_aoe_40: 8851259678549325422
+      dark_curse_aoe_41: 5168309757891232999
+      dark_curse_aoe_42: -5306989218928578108
+      dark_curse_aoe_43: -8327237912705415140
+      dark_curse_aoe_44: 2585574757236274422
+      dark_curse_aoe_5: 1779857995656522976
+      dark_curse_aoe_6: 8073556958723048377
+      dark_curse_aoe_7: -214302038599871948
+      dark_curse_aoe_8: -8325336826735222593
+      dark_curse_aoe_9: -1739302669344029225
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

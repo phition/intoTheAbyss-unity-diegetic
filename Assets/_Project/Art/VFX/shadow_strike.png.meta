@@ -1,0 +1,1419 @@
+fileFormatVersion: 2
+guid: 56bd7f92191e6074fb5820b417aae65c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1478852539278454271
+    second: shadow_strike_0
+  - first:
+      213: 1034207595118650381
+    second: shadow_strike_1
+  - first:
+      213: 5440964649602514439
+    second: shadow_strike_2
+  - first:
+      213: -8682733058105258945
+    second: shadow_strike_3
+  - first:
+      213: -7159451692028943268
+    second: shadow_strike_4
+  - first:
+      213: -8232075701931833362
+    second: shadow_strike_5
+  - first:
+      213: 6565461372958658534
+    second: shadow_strike_6
+  - first:
+      213: 8503052921595700652
+    second: shadow_strike_7
+  - first:
+      213: -2034626907612344834
+    second: shadow_strike_8
+  - first:
+      213: 6183743876763996560
+    second: shadow_strike_9
+  - first:
+      213: -1678355851466333441
+    second: shadow_strike_10
+  - first:
+      213: 2250671684763532376
+    second: shadow_strike_11
+  - first:
+      213: 8240905298463982611
+    second: shadow_strike_12
+  - first:
+      213: 8156227617321658339
+    second: shadow_strike_13
+  - first:
+      213: -163753044251185405
+    second: shadow_strike_14
+  - first:
+      213: -4356807039299763006
+    second: shadow_strike_15
+  - first:
+      213: -2186938568966233868
+    second: shadow_strike_16
+  - first:
+      213: -2590794048689230196
+    second: shadow_strike_17
+  - first:
+      213: -1582434756759974208
+    second: shadow_strike_18
+  - first:
+      213: 8103101589298936765
+    second: shadow_strike_19
+  - first:
+      213: -1250521166578686218
+    second: shadow_strike_20
+  - first:
+      213: -6285833007135159118
+    second: shadow_strike_21
+  - first:
+      213: -744052112171083900
+    second: shadow_strike_22
+  - first:
+      213: -7904000176514156191
+    second: shadow_strike_23
+  - first:
+      213: 6237275855281133710
+    second: shadow_strike_24
+  - first:
+      213: -4597533364040839717
+    second: shadow_strike_25
+  - first:
+      213: 6615508865584751892
+    second: shadow_strike_26
+  - first:
+      213: -1175739064994802348
+    second: shadow_strike_27
+  - first:
+      213: 3200111049478141148
+    second: shadow_strike_28
+  - first:
+      213: -714836970199839411
+    second: shadow_strike_29
+  - first:
+      213: 2776408462278866094
+    second: shadow_strike_30
+  - first:
+      213: 5754579615433454405
+    second: shadow_strike_31
+  - first:
+      213: 2674804078419457161
+    second: shadow_strike_32
+  - first:
+      213: -2177387061514534783
+    second: shadow_strike_33
+  - first:
+      213: 5973739677340593889
+    second: shadow_strike_34
+  - first:
+      213: 8898930490175609688
+    second: shadow_strike_35
+  - first:
+      213: -81199474923687127
+    second: shadow_strike_36
+  - first:
+      213: -7369350807016648512
+    second: shadow_strike_37
+  - first:
+      213: -7319015629282307834
+    second: shadow_strike_38
+  - first:
+      213: -3682242817805810718
+    second: shadow_strike_39
+  - first:
+      213: 3731345956844405099
+    second: shadow_strike_40
+  - first:
+      213: 6757657698236209187
+    second: shadow_strike_41
+  - first:
+      213: 8563769541652076540
+    second: shadow_strike_42
+  - first:
+      213: -7004735831847479008
+    second: shadow_strike_43
+  - first:
+      213: 434762979650868542
+    second: shadow_strike_44
+  - first:
+      213: 9002318503498962943
+    second: shadow_strike_45
+  - first:
+      213: 3719407140553124734
+    second: shadow_strike_46
+  - first:
+      213: 1568877601805455299
+    second: shadow_strike_47
+  - first:
+      213: 3377022766422984651
+    second: shadow_strike_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shadow_strike_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 254
+        width: 121
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1029f19637f0a7be0800000000000000
+      internalID: -1478852539278454271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_1
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 224
+        width: 139
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04ee0b045e3a5e00800000000000000
+      internalID: 1034207595118650381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_2
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 203
+        width: 128
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ef3077580328b40800000000000000
+      internalID: 5440964649602514439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_3
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 325
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c4818694cb08780800000000000000
+      internalID: -8682733058105258945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_4
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 316
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54ab065e9484ac90800000000000000
+      internalID: -7159451692028943268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_5
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 328
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee78a36b3cac1cd80800000000000000
+      internalID: -8232075701931833362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_6
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 319
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efcfb955543d1b50800000000000000
+      internalID: 6565461372958658534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_7
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 333
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca52f02c499e00670800000000000000
+      internalID: 8503052921595700652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_8
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 314
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd80518b9d83c3e0800000000000000
+      internalID: -2034626907612344834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_9
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 282
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091d3840b4211d550800000000000000
+      internalID: 6183743876763996560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_10
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 315
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2a6a2de3845b8e0800000000000000
+      internalID: -1678355851466333441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_11
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 284
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c3c5409fdfb3f10800000000000000
+      internalID: 2250671684763532376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_12
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 191
+        width: 115
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314849ee4b39d5270800000000000000
+      internalID: 8240905298463982611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_13
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 284
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e720bdedcdb03170800000000000000
+      internalID: 8156227617321658339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_14
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 283
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fe48e497b3abdf0800000000000000
+      internalID: -163753044251185405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_15
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 296
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4cd93c4138983c0800000000000000
+      internalID: -4356807039299763006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_16
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 274
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0aa2b55fe66a1e0800000000000000
+      internalID: -2186938568966233868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_17
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 265
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8eaea11a86ab0cd0800000000000000
+      internalID: -2590794048689230196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_18
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 282
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce071b09ff0a0ae0800000000000000
+      internalID: -1582434756759974208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_19
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 275
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbf011a6fff37070800000000000000
+      internalID: 8103101589298936765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_20
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 251
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f668f1ef9145aee0800000000000000
+      internalID: -1250521166578686218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_21
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 246
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc884c0f2c34c8a0800000000000000
+      internalID: -6285833007135159118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_22
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 265
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487d9afcb889ca5f0800000000000000
+      internalID: -744052112171083900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_23
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 249
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169bf3677b95f4290800000000000000
+      internalID: -7904000176514156191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_24
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 255
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88172808514f8650800000000000000
+      internalID: 6237275855281133710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_25
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 247
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddc651a3c74230c0800000000000000
+      internalID: -4597533364040839717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_26
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 248
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41560a543420fcb50800000000000000
+      internalID: 6615508865584751892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_27
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 242
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4555f6abc8feeafe0800000000000000
+      internalID: -1175739064994802348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_28
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 239
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd472f96b04196c20800000000000000
+      internalID: 3200111049478141148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_29
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 138
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d0cee10936416f0800000000000000
+      internalID: -714836970199839411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_30
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 145
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4358159c8c78620800000000000000
+      internalID: 2776408462278866094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_31
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 145
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5437d91dbaf5cdf40800000000000000
+      internalID: 5754579615433454405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_32
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 124
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98435f93320de1520800000000000000
+      internalID: 2674804078419457161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 130
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18005ebf00e58c1e0800000000000000
+      internalID: -2177387061514534783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 95
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eeea88169cf6e250800000000000000
+      internalID: 5973739677340593889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_35
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 109
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b5fcbd12a5f7b70800000000000000
+      internalID: 8898930490175609688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_36
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 112
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923b93df1858fdef0800000000000000
+      internalID: -81199474923687127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_37
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 102
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0d88a4c7ecab990800000000000000
+      internalID: -7369350807016648512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_38
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 110
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601981f1012ad6a90800000000000000
+      internalID: -7319015629282307834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_39
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 98
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e383f3aaab06ecc0800000000000000
+      internalID: -3682242817805810718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_40
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 76
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b610dc3d06768c330800000000000000
+      internalID: 3731345956844405099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_41
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 91
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3289d097fd508cd50800000000000000
+      internalID: 6757657698236209187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_42
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 94
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf75b7c760f98d670800000000000000
+      internalID: 8563769541652076540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_43
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 79
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029d745afdd2ace90800000000000000
+      internalID: -7004735831847479008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_44
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 84
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35949360a6980600800000000000000
+      internalID: 434762979650868542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_45
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 59
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff75bfb8bf8aeec70800000000000000
+      internalID: 9002318503498962943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_46
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 65
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b68bb861dfd9330800000000000000
+      internalID: 3719407140553124734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_47
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 55
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf4ea7ddd5c5c510800000000000000
+      internalID: 1568877601805455299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_strike_48
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 42
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc78c0750589dde20800000000000000
+      internalID: 3377022766422984651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shadow_strike_0: -1478852539278454271
+      shadow_strike_1: 1034207595118650381
+      shadow_strike_10: -1678355851466333441
+      shadow_strike_11: 2250671684763532376
+      shadow_strike_12: 8240905298463982611
+      shadow_strike_13: 8156227617321658339
+      shadow_strike_14: -163753044251185405
+      shadow_strike_15: -4356807039299763006
+      shadow_strike_16: -2186938568966233868
+      shadow_strike_17: -2590794048689230196
+      shadow_strike_18: -1582434756759974208
+      shadow_strike_19: 8103101589298936765
+      shadow_strike_2: 5440964649602514439
+      shadow_strike_20: -1250521166578686218
+      shadow_strike_21: -6285833007135159118
+      shadow_strike_22: -744052112171083900
+      shadow_strike_23: -7904000176514156191
+      shadow_strike_24: 6237275855281133710
+      shadow_strike_25: -4597533364040839717
+      shadow_strike_26: 6615508865584751892
+      shadow_strike_27: -1175739064994802348
+      shadow_strike_28: 3200111049478141148
+      shadow_strike_29: -714836970199839411
+      shadow_strike_3: -8682733058105258945
+      shadow_strike_30: 2776408462278866094
+      shadow_strike_31: 5754579615433454405
+      shadow_strike_32: 2674804078419457161
+      shadow_strike_33: -2177387061514534783
+      shadow_strike_34: 5973739677340593889
+      shadow_strike_35: 8898930490175609688
+      shadow_strike_36: -81199474923687127
+      shadow_strike_37: -7369350807016648512
+      shadow_strike_38: -7319015629282307834
+      shadow_strike_39: -3682242817805810718
+      shadow_strike_4: -7159451692028943268
+      shadow_strike_40: 3731345956844405099
+      shadow_strike_41: 6757657698236209187
+      shadow_strike_42: 8563769541652076540
+      shadow_strike_43: -7004735831847479008
+      shadow_strike_44: 434762979650868542
+      shadow_strike_45: 9002318503498962943
+      shadow_strike_46: 3719407140553124734
+      shadow_strike_47: 1568877601805455299
+      shadow_strike_48: 3377022766422984651
+      shadow_strike_5: -8232075701931833362
+      shadow_strike_6: 6565461372958658534
+      shadow_strike_7: 8503052921595700652
+      shadow_strike_8: -2034626907612344834
+      shadow_strike_9: 6183743876763996560
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

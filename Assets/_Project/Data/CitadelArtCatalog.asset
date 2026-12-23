@@ -1,0 +1,380 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75243a7d958f8d542b19d6c60e78b776, type: 3}
+  m_Name: CitadelArtCatalog
+  m_EditorClassIdentifier: LimboTales.Data::LimboTales.Data.CitadelArtCatalog
+  exteriorStillSprite: {fileID: 21300000, guid: 3b4edf0f6db23ca49a46b924cf82ec69, type: 3}
+  exteriorBonfireClip: {fileID: 32900000, guid: 29ab531f87d8ed54ea2eee36578bfee3, type: 3}
+  livePortraitMaterial: {fileID: 2100000, guid: 82b3ed1230277834d81a5dfd2d970659, type: 2}
+  exteriorDioramaRuinsSprite: {fileID: 21300000, guid: 7c87aeab240d496459cac05201fe522e, type: 3}
+  exteriorDioramaBuiltSprite: {fileID: 21300000, guid: 722c213d0dbb40841a68f329116cdcf1, type: 3}
+  exteriorDioramaGrandSprite: {fileID: 21300000, guid: aaeccf9c3410b294eb7b270d0f45854d, type: 3}
+  dioramaRegions:
+  - key: codex
+    anchorMin: {x: 0.05, y: 0.75}
+    anchorMax: {x: 0.45, y: 0.91}
+    builtCutoutSprite: {fileID: 21300000, guid: d076768a3ec44f44bb1ed3af503c47a0, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 5fda2a30a3ce24147b749783fadf5559, type: 3}
+  - key: quests
+    anchorMin: {x: 0.51, y: 0.74}
+    anchorMax: {x: 0.85, y: 0.96}
+    builtCutoutSprite: {fileID: 21300000, guid: 62d7e2db444ac4b4488833d69e7cb188, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: d74edb36fdee9624e92ebccc5fac91b2, type: 3}
+  - key: barracks
+    anchorMin: {x: 0.02, y: 0.6}
+    anchorMax: {x: 0.46, y: 0.75}
+    builtCutoutSprite: {fileID: 21300000, guid: 0e6e1510a3a0b9a42929132978c86477, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 73bd0a1741787064abbb4f01c8be3418, type: 3}
+  - key: sanctuary
+    anchorMin: {x: 0.62, y: 0.61}
+    anchorMax: {x: 0.97, y: 0.8}
+    builtCutoutSprite: {fileID: 21300000, guid: e25e7848102f74a45b1af40aaeb9e6dc, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 321515ac0247b6145bbb5270fbb38f5a, type: 3}
+  - key: blacksmith
+    anchorMin: {x: 0.01, y: 0.45}
+    anchorMax: {x: 0.37, y: 0.64}
+    builtCutoutSprite: {fileID: 21300000, guid: 4baf2b4ecc3c9024fbce04067c858388, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 78159d1c99d29da468fe1907fd9e3606, type: 3}
+  - key: alchemy
+    anchorMin: {x: 0.37, y: 0.47}
+    anchorMax: {x: 0.66, y: 0.65}
+    builtCutoutSprite: {fileID: 21300000, guid: b7e1fab2b10c5a040a117710d5514296, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: da64a8c6ef080b64aa7fee9ad4d8504d, type: 3}
+  - key: infirmary
+    anchorMin: {x: 0.67, y: 0.45}
+    anchorMax: {x: 0.99, y: 0.62}
+    builtCutoutSprite: {fileID: 21300000, guid: 423bbb8e2651a684d9b4a39cc7dbddc5, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 1c00313911923d4499bcfaf165ef2a84, type: 3}
+  - key: tavern
+    anchorMin: {x: 0.01, y: 0.31}
+    anchorMax: {x: 0.33, y: 0.48}
+    builtCutoutSprite: {fileID: 21300000, guid: 43d0a75cb5fdc5d4e8a01c3363228811, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 4128105c3e762cf42a7be6bbdef8a237, type: 3}
+  - key: market
+    anchorMin: {x: 0.37, y: 0.3}
+    anchorMax: {x: 0.66, y: 0.46}
+    builtCutoutSprite: {fileID: 21300000, guid: ba6eb82b1edd6894781af9213f555ee7, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 1c58255850bfd28409eceb1f72eff94d, type: 3}
+  - key: cemetery
+    anchorMin: {x: 0.62, y: 0.31}
+    anchorMax: {x: 0.99, y: 0.46}
+    builtCutoutSprite: {fileID: 21300000, guid: aea05cd136d78df42abaf0843d64c0b8, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: a2fef6657caafc440b19b2566f0b9b5c, type: 3}
+  - key: production
+    anchorMin: {x: 0.01, y: 0.14}
+    anchorMax: {x: 0.4, y: 0.3}
+    builtCutoutSprite: {fileID: 21300000, guid: 359f8819a10bc0c41af5be776f610a3a, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: f80fbc3c639e7b24996b07eecbe296f8, type: 3}
+  - key: bonfire
+    anchorMin: {x: 0.6, y: 0.16}
+    anchorMax: {x: 0.98, y: 0.35}
+    builtCutoutSprite: {fileID: 21300000, guid: ce3d5b5bb952fcf419dfed9a9ec0d457, type: 3}
+    grandCutoutSprite: {fileID: 21300000, guid: 49110bcc2ad6a0148ab39e5a27594632, type: 3}
+  interiorSprites:
+  - key: menu_alchemy
+    sprite: {fileID: 21300000, guid: 10a1e4539bc19074db7d4b51e46f6e23, type: 3}
+  - key: menu_arena
+    sprite: {fileID: 21300000, guid: ba910a3a8dd33c14b9633c2d789b5401, type: 3}
+  - key: menu_barracks
+    sprite: {fileID: 21300000, guid: dfb940e8bced3224e81f59750abfee69, type: 3}
+  - key: menu_butchery
+    sprite: {fileID: 21300000, guid: aa46a61a493264144a9b829b410b18ab, type: 3}
+  - key: menu_cabin
+    sprite: {fileID: 21300000, guid: bfb8fb9e75c34f1498b3f2db05815c61, type: 3}
+  - key: menu_cemetery
+    sprite: {fileID: 21300000, guid: ca25186a339632c449518a8cc499c76f, type: 3}
+  - key: menu_codex
+    sprite: {fileID: 21300000, guid: 9378f2d51a46d7b49a075d29220f75e6, type: 3}
+  - key: menu_explore
+    sprite: {fileID: 21300000, guid: 26599b9ee3c22084ebc7e61bf33fcddd, type: 3}
+  - key: menu_forge
+    sprite: {fileID: 21300000, guid: 9f1517c5791b351468944b5f6ade7fb8, type: 3}
+  - key: menu_infirmary
+    sprite: {fileID: 21300000, guid: 89b734f4db5ef74458ea404f1023d29e, type: 3}
+  - key: menu_lumber_camp
+    sprite: {fileID: 21300000, guid: 38a46f2cdb3b2b441b01e62ca39fe762, type: 3}
+  - key: menu_market
+    sprite: {fileID: 21300000, guid: d2cc8c8d85000804c95a65fc9a107fca, type: 3}
+  - key: menu_quarry
+    sprite: {fileID: 21300000, guid: 2c694adf6a781cf4c8bbeadcb5052b9d, type: 3}
+  - key: menu_quests
+    sprite: {fileID: 21300000, guid: 16a7810082c8676458db4c8ea8243d4a, type: 3}
+  - key: menu_sanctuary
+    sprite: {fileID: 21300000, guid: 6b04e93dc524d7940ae25b69f7c062f7, type: 3}
+  - key: menu_storage
+    sprite: {fileID: 21300000, guid: c06483037565fde4fb8c6f118466eb8b, type: 3}
+  - key: menu_tavern
+    sprite: {fileID: 21300000, guid: 64179866f5e50d54290e80bc255cb149, type: 3}
+  npcSprites:
+  - key: npc_alyssa
+    sprite: {fileID: 21300000, guid: 7185c6ec49726f94e951751f5e98f382, type: 3}
+  - key: npc_ark_ai
+    sprite: {fileID: 21300000, guid: b5968b61c3016c742975378f417e91ef, type: 3}
+  - key: npc_asmodeus
+    sprite: {fileID: -2880391488698575642, guid: a7a898ba910df4f489fbb2e2c02a04c2, type: 3}
+  - key: npc_bernhard
+    sprite: {fileID: -4076320376585767655, guid: 37d617ced8afaa1469b29623319f3a64, type: 3}
+  - key: npc_chief_advisor
+    sprite: {fileID: 21300000, guid: 567d4dd027997d245aab104e147b2d12, type: 3}
+  - key: npc_elrik
+    sprite: {fileID: 1645586398043157656, guid: c5b7a968c8cd99e40816d299c7673ee6, type: 3}
+  - key: npc_ian
+    sprite: {fileID: -4639710927761625818, guid: ea00182dce2fd5d47a4c15056db57869, type: 3}
+  - key: npc_knights_soul
+    sprite: {fileID: 5772452252626513109, guid: 739fedaeeff9c2343a95206fcdfa03b5, type: 3}
+  - key: npc_lloyd
+    sprite: {fileID: 21300000, guid: 0ac68f551e15aef4ea10888cc6dbd459, type: 3}
+  - key: npc_sylvia_virgin
+    sprite: {fileID: -3406956183336674242, guid: 36dd7c3f9a9e1134aaa79ceaaf55d86c, type: 3}
+  - key: npc_valkyria
+    sprite: {fileID: 21300000, guid: aeab9a0f0c630d84e9bd16f267d2c9b3, type: 3}
+  - key: npc_void_overlord_echo
+    sprite: {fileID: 2176155755792501838, guid: 65ce1f3cfb5161e4493c4323538bfbd5, type: 3}
+  - key: npc_vulcanus
+    sprite: {fileID: 21300000, guid: 3f4ef0cfc6aa1364683e704d80225882, type: 3}
+  iconSprites:
+  - key: alchemy
+    sprite: {fileID: 7726297777705996179, guid: b6f22529c923ba24983ffb098da93e32, type: 3}
+  - key: anvil
+    sprite: {fileID: -1060740448181984941, guid: c1376c4e9204d5949a99e38922086863, type: 3}
+  - key: arena
+    sprite: {fileID: -1993050390034824194, guid: d39fd8e0c6b00324cadddcb2628fa8e1, type: 3}
+  - key: arenaGate
+    sprite: {fileID: 2809714029275895048, guid: 2b2e13d489a0d594d91fd9080a903390, type: 3}
+  - key: blacksmith
+    sprite: {fileID: -8337281393119725202, guid: 737dd59632df90c478f70a0850e90679, type: 3}
+  - key: bone
+    sprite: {fileID: 7553835203902197830, guid: 8c405d75c861a624686ff4538c3b3d06, type: 3}
+  - key: bonfire
+    sprite: {fileID: 5801255725635399724, guid: 5188d73424c1f58489e13f03cde820bc, type: 3}
+  - key: book_abyssal_hex
+    sprite: {fileID: 21300000, guid: 9e579d079c5b28740970b0d1590487d6, type: 3}
+  - key: book_armageddon
+    sprite: {fileID: 21300000, guid: f470c077c0322a849b94814ffe4a1673, type: 3}
+  - key: book_flame_cleave
+    sprite: {fileID: 21300000, guid: 432b555cf9adf4646b22e96209416de8, type: 3}
+  - key: book_holy_blessing
+    sprite: {fileID: 21300000, guid: b0d00fd3d08c31e458ba7d7b17b62a12, type: 3}
+  - key: book_shadow_ambush
+    sprite: {fileID: 21300000, guid: cbdaaf3479698ae418035f5637e6e98a, type: 3}
+  - key: book_thunderbolt
+    sprite: {fileID: 21300000, guid: 5636f83455d9ff24491ddacdb880c26d, type: 3}
+  - key: butchery
+    sprite: {fileID: 641576789292125100, guid: 0a04a8850ea9eb94490dc007bb125a35, type: 3}
+  - key: cabin
+    sprite: {fileID: 4268214376947299466, guid: 7b0db88ad2b5df8408b983ed04349643, type: 3}
+  - key: coal
+    sprite: {fileID: 6482737013037613852, guid: 152eebef9fedb59449c064a4bd637976, type: 3}
+  - key: codex
+    sprite: {fileID: 5643722957983313062, guid: a058efd6b9e54ca4ca6fc4c68557f223, type: 3}
+  - key: crystal
+    sprite: {fileID: 7479642271789056252, guid: 421b46fcb10c6fe4cb2beb853c1c6600, type: 3}
+  - key: ether
+    sprite: {fileID: 7620807097080832373, guid: a6086a37cfe00de4d9a1ab33b207ea98, type: 3}
+  - key: food
+    sprite: {fileID: -1045181238759104467, guid: 1add85b88c0b6144f95be81de02978c8, type: 3}
+  - key: forge
+    sprite: {fileID: -3534647325576296009, guid: 10ebba34fc0e53b48818006eefcf7578, type: 3}
+  - key: forge_t3_amulet
+    sprite: {fileID: 21300000, guid: 0cfdf7b0935252b48b4c25c96e84c341, type: 3}
+  - key: forge_t3_bow
+    sprite: {fileID: 21300000, guid: afc2b3cbc729e3b4cbdc417d411f9973, type: 3}
+  - key: forge_t3_dagger
+    sprite: {fileID: 21300000, guid: 5ade4c41fb9f7854aa678d598249700e, type: 3}
+  - key: forge_t3_gun
+    sprite: {fileID: 21300000, guid: 178540908fc516d439bb46b1d8f6ae63, type: 3}
+  - key: forge_t3_leather_armor
+    sprite: {fileID: 21300000, guid: 9ac1dab40d5fcc14fbd411b2e20df25b, type: 3}
+  - key: forge_t3_necklace
+    sprite: {fileID: 21300000, guid: c14a0927ed697934abcfcc8bf63c2d49, type: 3}
+  - key: forge_t3_plate_armor
+    sprite: {fileID: 21300000, guid: 592904ac7ab856240b5acd6d7ae6d603, type: 3}
+  - key: forge_t3_ring
+    sprite: {fileID: 21300000, guid: 248474cedf79b4f499c6092f1e4003a8, type: 3}
+  - key: forge_t3_robe
+    sprite: {fileID: 21300000, guid: cca732a5b6728174e8914e931fa3f8f9, type: 3}
+  - key: forge_t3_spear
+    sprite: {fileID: 21300000, guid: 0ec2367c28afe7f49afcddd75b62f918, type: 3}
+  - key: forge_t3_staff
+    sprite: {fileID: 21300000, guid: 0309dc6cbc1399c409c0d125690e741b, type: 3}
+  - key: forge_t3_sword
+    sprite: {fileID: 21300000, guid: 9342d918acf85804dba65f2138e180c7, type: 3}
+  - key: gold
+    sprite: {fileID: -6301429047446442448, guid: f0ac0b53bde70b44f9fb948adb92b684, type: 3}
+  - key: herb
+    sprite: {fileID: 974520379904492227, guid: c6a5ca169945e8f459528e892c196f4b, type: 3}
+  - key: infirmary
+    sprite: {fileID: 4146719202606272858, guid: 43c550040fb2b7045854d639b93a38ed, type: 3}
+  - key: iron
+    sprite: {fileID: 4750651203034271755, guid: 899f6c72ab826284f9c97996189228e2, type: 3}
+  - key: leather
+    sprite: {fileID: 7373608591449670567, guid: 5ccdfee4fd7955f4391b5ad57589476a, type: 3}
+  - key: lumberCamp
+    sprite: {fileID: 5738875893098289379, guid: 732796196e60cce4598de2c814380415, type: 3}
+  - key: market
+    sprite: {fileID: 2609851761605400732, guid: 02dae75875bc9654dba2ae59c7da9420, type: 3}
+  - key: prefix_stone
+    sprite: {fileID: -6237423612919250674, guid: d0d98ffa53dc8f74f8dcf90e6d069a67, type: 3}
+  - key: pure_mana_stone
+    sprite: {fileID: 1969529401888991966, guid: 0861da6e6770b1240b82d656cd0f56e7, type: 3}
+  - key: pure_prefix_stone
+    sprite: {fileID: -6420695897558311218, guid: ecfe9ee1bfba45943a48a835d9053742, type: 3}
+  - key: pure_suffix_stone
+    sprite: {fileID: 2031196186747969343, guid: 5fa43f6d5ef4b2e42902eedc65a88d8f, type: 3}
+  - key: quarry
+    sprite: {fileID: -892183819787830546, guid: a8cd2d82b79f51a4ebbd1e7e4cd6be70, type: 3}
+  - key: quests
+    sprite: {fileID: -8075148566640098004, guid: b5c257546b229db40bf6a98e1d2a8e14, type: 3}
+  - key: rift_anchor
+    sprite: {fileID: -3438054798370598364, guid: bd9d2cdc44627034782501bccc8f3f31, type: 3}
+  - key: sanctuary
+    sprite: {fileID: 7329544534109221975, guid: 9c5f36ac7b3f1754088dbefe60d6aadf, type: 3}
+  - key: silk
+    sprite: {fileID: -17048080478417823, guid: d68d81f785e14e145ae112460ed7b77a, type: 3}
+  - key: stone
+    sprite: {fileID: 5725184139431673129, guid: f0ea32e0ad600324f88c93fc3c2c284d, type: 3}
+  - key: storage
+    sprite: {fileID: -4653105354952314045, guid: 7b41e87b0428bee42885072bbc702f7d, type: 3}
+  - key: suffix_stone
+    sprite: {fileID: 3687772189216435090, guid: d1eb6b17d54e8a54ea4c30b357687404, type: 3}
+  - key: tavern
+    sprite: {fileID: -3719163014518916081, guid: f38e173e54de0ac4ba34654192e1e296, type: 3}
+  - key: void_shard
+    sprite: {fileID: -9105206847726844344, guid: 7bf91c1344588874d8a670d5590bf9e7, type: 3}
+  - key: wood
+    sprite: {fileID: 7440981132975211316, guid: f4af524a5d2dc9342a300d3f704a2f6c, type: 3}
+  - key: bandage
+    sprite: {fileID: 4480434827562053419, guid: aab5be4c24d8f8249aec9ee431f4dec4, type: 3}
+  - key: blood_contract
+    sprite: {fileID: 702298323440863467, guid: 72307c5b021920c498f3ce1eed1ea2a7, type: 3}
+  - key: compass
+    sprite: {fileID: -8942117458661244898, guid: 376ae8983e75e1049853532ef5809a95, type: 3}
+  - key: enhanced_bandage
+    sprite: {fileID: -5318235704619408611, guid: f5c90a5a70817e34fb587aca68af9941, type: 3}
+  - key: enhanced_food
+    sprite: {fileID: -6876933194177269865, guid: 9b4335859bb2dc2478455b40d4a4582d, type: 3}
+  - key: enhanced_holy_water
+    sprite: {fileID: 4856331002087447721, guid: bfbb77505a696a64b95147c710a6405b, type: 3}
+  - key: enhanced_key
+    sprite: {fileID: 7494003161613906830, guid: b12847b28e3e1344e8bdf111a2814f19, type: 3}
+  - key: enhanced_pickaxe
+    sprite: {fileID: -7768883356219223586, guid: 6d796ee18865c5f488625d3b2d64a926, type: 3}
+  - key: enhanced_rift_anchor
+    sprite: {fileID: 4098996128485590384, guid: 355f7ee70dfc28d4cba2342b406a80fd, type: 3}
+  - key: enhanced_torch
+    sprite: {fileID: 5749863999611636545, guid: bb67192df6d1523419481c73e360203f, type: 3}
+  - key: holy_water
+    sprite: {fileID: 4427454291592590300, guid: 014a6014f54a9b04a96c25c353ce7005, type: 3}
+  - key: key
+    sprite: {fileID: 1095141833252711340, guid: 814cd03a66f41ef44a56eaad139bbb2b, type: 3}
+  - key: pickaxe
+    sprite: {fileID: 8959118705387878318, guid: 2a05d099f30b4174cbead21b4d93eb62, type: 3}
+  - key: relic_floor_1
+    sprite: {fileID: 3898112952320514728, guid: b3ec9cf31a2f02b4fb79d8a148f33244, type: 3}
+  - key: relic_floor_10
+    sprite: {fileID: -1951947693873718702, guid: 6ae912926d8df0b4c953d8fb3a382c2b, type: 3}
+  - key: relic_floor_2
+    sprite: {fileID: -1085074510069174470, guid: f784b0abecf3b76449cad8d5d1efa59f, type: 3}
+  - key: relic_floor_3
+    sprite: {fileID: -1690834050025434706, guid: 6bdf8835a09a97a49bc86424167a74cd, type: 3}
+  - key: relic_floor_4
+    sprite: {fileID: 1348576856132522931, guid: 39d070d4172d71442a7cfcafb23e8826, type: 3}
+  - key: relic_floor_5
+    sprite: {fileID: -1080405839256040317, guid: 7ffb21b6784d0c642811755845b0cdb5, type: 3}
+  - key: relic_floor_6
+    sprite: {fileID: -3105419489995416888, guid: 41ab04f0b9a7b1740be99d3306679f23, type: 3}
+  - key: relic_floor_8
+    sprite: {fileID: -1899586364024680393, guid: d2f1fab9817c03d43833303e14d248a2, type: 3}
+  - key: relic_floor_9
+    sprite: {fileID: 7312636117698697549, guid: 76bbcee484309824aaecc103b12a649a, type: 3}
+  - key: shield
+    sprite: {fileID: 2389193319765324094, guid: 67b2c01afbc0ebc46bbf452fc2c4d02f, type: 3}
+  - key: torch
+    sprite: {fileID: 7509860518518112746, guid: cd200e9e7cc59b942a02a34cadb01f9d, type: 3}
+  portraitSprites:
+  - key: portrait_acolyte_female
+    sprite: {fileID: 21300000, guid: 9a08c9fbb8099834797f33e9c3909bfa, type: 3}
+  - key: portrait_apprentice_female
+    sprite: {fileID: 21300000, guid: f9cd6c798281285479638756716af100, type: 3}
+  - key: portrait_assassin
+    sprite: {fileID: 21300000, guid: 237174c805534c841afae43721599b8e, type: 3}
+  - key: portrait_berserker
+    sprite: {fileID: 21300000, guid: 68b18b795c37b0d4aa92661312b21e37, type: 3}
+  - key: portrait_boss_floor_10
+    sprite: {fileID: 21300000, guid: aecaaf0f194cf4c4fba6906d9bd9154b, type: 3}
+  - key: portrait_boss_floor_5
+    sprite: {fileID: 21300000, guid: 8bbbf47d48c39a84f9fbf87e11d55a51, type: 3}
+  - key: portrait_cleric
+    sprite: {fileID: 21300000, guid: c172442daa2d6af46a287f570e2a1abb, type: 3}
+  - key: portrait_elementalist
+    sprite: {fileID: 21300000, guid: fad844812dfe6de40868781459740ddf, type: 3}
+  - key: portrait_gunner
+    sprite: {fileID: 21300000, guid: 98275b40249e1894197279e1d34d9ddd, type: 3}
+  - key: portrait_gunner_male
+    sprite: {fileID: 21300000, guid: 09b087089bd16084eacaa25aff8564e4, type: 3}
+  - key: portrait_paladin
+    sprite: {fileID: 21300000, guid: 7e748e7515f266e4488ec3d9d3262216, type: 3}
+  - key: portrait_rogue
+    sprite: {fileID: 21300000, guid: f4e26e0e78547d940b466362a6a3df08, type: 3}
+  - key: portrait_squire_female
+    sprite: {fileID: 21300000, guid: a26148d8b4c68fe498c95bcbfb8c912b, type: 3}
+  - key: portrait_t1_duelist
+    sprite: {fileID: 21300000, guid: 3b2e7fdc38a7ee84e9e32d026ed8d984, type: 3}
+  - key: portrait_t1_guardian
+    sprite: {fileID: 21300000, guid: 0f9092880609b6d489c94225549bb47f, type: 3}
+  - key: portrait_t1_scholar
+    sprite: {fileID: 21300000, guid: d394dc710f959b94ea8edd8ce4a70830, type: 3}
+  - key: portrait_t1_sharpshooter
+    sprite: {fileID: 21300000, guid: a2ebeb9b117f4a04c8051b77bb831e3f, type: 3}
+  - key: portrait_t1_warlord
+    sprite: {fileID: 21300000, guid: f328cfc3159c2e741bc5e907fcdba3de, type: 3}
+  - key: portrait_t1_war_priest
+    sprite: {fileID: 21300000, guid: c176bd4a081575a4f90fe60ffd7a3266, type: 3}
+  - key: portrait_t2_calamity_mage
+    sprite: {fileID: 21300000, guid: d91192dee1cd6b44293f9fd13665fc2f, type: 3}
+  - key: portrait_t2_calamity_mage_male
+    sprite: {fileID: 21300000, guid: 51d6f77b21e4cff4a8f8acc1fc33b978, type: 3}
+  - key: portrait_t2_gun_meister
+    sprite: {fileID: 21300000, guid: 8862e034244418145a1ddf75cc73cb76, type: 3}
+  - key: portrait_t2_gun_meister_male
+    sprite: {fileID: 21300000, guid: 20699b4ad8e5dba45b29d10896c2c5c3, type: 3}
+  - key: portrait_t2_high_saintess
+    sprite: {fileID: 21300000, guid: 1adf0ae5764f587419398191ae52f96e, type: 3}
+  - key: portrait_t2_high_saintess_male
+    sprite: {fileID: 21300000, guid: 7bff6901dc888a94db4fff4db7ed2346, type: 3}
+  - key: portrait_t2_shadow_phantom
+    sprite: {fileID: 21300000, guid: 2d6edcafdc9447a42acea17f449e10a6, type: 3}
+  - key: portrait_t2_shadow_phantom_male
+    sprite: {fileID: 21300000, guid: 0d07d47754fc2e443bb82369ff7fa384, type: 3}
+  - key: portrait_t2_valhalla_blade
+    sprite: {fileID: 21300000, guid: aec26860730786246ab076399c7ef022, type: 3}
+  - key: portrait_t2_valhalla_blade_male
+    sprite: {fileID: 21300000, guid: 74386c00ef1510f4b877223db194ec5a, type: 3}
+  - key: portrait_t2_valkyrie
+    sprite: {fileID: 21300000, guid: b1ecdd6289092fa44af6cbad63c5d6f1, type: 3}
+  - key: portrait_t2_valkyrie_male
+    sprite: {fileID: 21300000, guid: 090e33377b88fc84d89011e79d733692, type: 3}
+  - key: portrait_t3_bastion
+    sprite: {fileID: 21300000, guid: efb7f8f7018160243bc728fb272545b9, type: 3}
+  - key: portrait_t3_chrono_archon
+    sprite: {fileID: 21300000, guid: d4754de2c642ef846b0d123870c5da0a, type: 3}
+  - key: portrait_t3_omega_deadeye
+    sprite: {fileID: 21300000, guid: 15a7c5dc66b350448865436f7a40b300, type: 3}
+  - key: portrait_t3_seraphic_inquisitor
+    sprite: {fileID: 21300000, guid: 5d6ea4f98d6c86140a36770d6e07e411, type: 3}
+  - key: portrait_t3_valhalla_warlord
+    sprite: {fileID: 21300000, guid: 3283f6d1bfd2d994ebd5963623d602a6, type: 3}
+  - key: portrait_t3_void_strider
+    sprite: {fileID: 21300000, guid: ae590304ec5a97347b13ddf997732af1, type: 3}
+  - key: portrait_vanguard_female
+    sprite: {fileID: 21300000, guid: a3d7368b873123d4b9ffcf54558b2d2c, type: 3}
+  factionWarStarMapSprite: {fileID: -3458335770987869036, guid: 40d8a21aae2928c4abd5757209aaba74, type: 3}

@@ -1,0 +1,811 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5455df4e755cade4faa5a6d3575ce321, type: 3}
+  m_Name: PrototypeDataAsset
+  m_EditorClassIdentifier: LimboTales.Data::LimboTales.Data.PrototypeDataAsset
+  classesJson: {fileID: 4900000, guid: 02b30f896aef9a34aa02b4d8c49e8e49, type: 3}
+  monstersJson: {fileID: 4900000, guid: 98b8545b6c26f474284037c158fa72ef, type: 3}
+  combosJson: {fileID: 4900000, guid: f5c7ee07c626194409ebd3ca787e6add, type: 3}
+  feverJson: {fileID: 4900000, guid: e3bdb948cbf31f649a134ef9c74b5e6e, type: 3}
+  skillBooksJson: {fileID: 4900000, guid: 961fbac7a9a9d1b41a582cb453044a9a, type: 3}
+  ancestralBlessingsJson: {fileID: 4900000, guid: 8d02294360f1cc74bbb7813dc67096c9, type: 3}
+  equipmentJson: {fileID: 4900000, guid: 0ea4631b8f3b68e47959c2aa569c149a, type: 3}
+  synergiesJson: {fileID: 4900000, guid: b106a5e72a0057946aa50686dacf17f4, type: 3}
+  skillRecipesJson: {fileID: 4900000, guid: 95b13ff90cd95d54b8533678eb27e174, type: 3}
+  floorEventsJson: {fileID: 4900000, guid: 0ff76316370a50140bf9c1d9789d4962, type: 3}
+  campBanterJson: {fileID: 4900000, guid: 32ecede867aa98d40932d7881293a7a1, type: 3}
+  questsJson: {fileID: 4900000, guid: c06add50b829a6644aa96c8c6f83a35f, type: 3}
+  codexJson: {fileID: 4900000, guid: bc5aadbf6f1b0c74ab116fc13c6f237d, type: 3}
+  unitVisuals:
+  - unitId: paladin
+    idleFrames:
+    - {fileID: 1872876968, guid: a0432473ee641864782d455dc86de263, type: 3}
+    - {fileID: -1333648649, guid: a0432473ee641864782d455dc86de263, type: 3}
+    attackFrames:
+    - {fileID: -70121368, guid: a0432473ee641864782d455dc86de263, type: 3}
+    - {fileID: -1968442436, guid: a0432473ee641864782d455dc86de263, type: 3}
+    hitFrame: {fileID: 1642632359, guid: a0432473ee641864782d455dc86de263, type: 3}
+    deathFrame: {fileID: -870574743, guid: a0432473ee641864782d455dc86de263, type: 3}
+    portrait: {fileID: 21300000, guid: 7e748e7515f266e4488ec3d9d3262216, type: 3}
+    themeColor: {r: 1, g: 0.8352941, b: 0.30980393, a: 1}
+    isBossSize: 0
+  - unitId: assassin
+    idleFrames:
+    - {fileID: 1231620298, guid: 330483f91f7076b4ab2a84294a74cda0, type: 3}
+    - {fileID: 377348874, guid: 330483f91f7076b4ab2a84294a74cda0, type: 3}
+    attackFrames:
+    - {fileID: -1417064513, guid: 330483f91f7076b4ab2a84294a74cda0, type: 3}
+    - {fileID: -356675486, guid: 330483f91f7076b4ab2a84294a74cda0, type: 3}
+    hitFrame: {fileID: 1385526962, guid: 330483f91f7076b4ab2a84294a74cda0, type: 3}
+    deathFrame: {fileID: 1915382753, guid: 330483f91f7076b4ab2a84294a74cda0, type: 3}
+    portrait: {fileID: 21300000, guid: 237174c805534c841afae43721599b8e, type: 3}
+    themeColor: {r: 0, g: 0.5372549, b: 0.48235294, a: 1}
+    isBossSize: 0
+  - unitId: elementalist
+    idleFrames:
+    - {fileID: -1805155151, guid: 20c881a0d179bc041b6c74dd293a7625, type: 3}
+    - {fileID: 621352855, guid: 20c881a0d179bc041b6c74dd293a7625, type: 3}
+    attackFrames:
+    - {fileID: -1852337755, guid: 20c881a0d179bc041b6c74dd293a7625, type: 3}
+    - {fileID: 794211533, guid: 20c881a0d179bc041b6c74dd293a7625, type: 3}
+    hitFrame: {fileID: 1938612452, guid: 20c881a0d179bc041b6c74dd293a7625, type: 3}
+    deathFrame: {fileID: -432860179, guid: 20c881a0d179bc041b6c74dd293a7625, type: 3}
+    portrait: {fileID: 21300000, guid: fad844812dfe6de40868781459740ddf, type: 3}
+    themeColor: {r: 0.7294118, g: 0.40784314, b: 0.78431374, a: 1}
+    isBossSize: 0
+  - unitId: squire
+    idleFrames:
+    - {fileID: -708372471, guid: eb990b264ec821d43ac00eb2ecdb75a5, type: 3}
+    - {fileID: 497004274, guid: eb990b264ec821d43ac00eb2ecdb75a5, type: 3}
+    attackFrames:
+    - {fileID: -1537889359, guid: eb990b264ec821d43ac00eb2ecdb75a5, type: 3}
+    - {fileID: 1387567982, guid: eb990b264ec821d43ac00eb2ecdb75a5, type: 3}
+    hitFrame: {fileID: 1762829901, guid: eb990b264ec821d43ac00eb2ecdb75a5, type: 3}
+    deathFrame: {fileID: -554829071, guid: eb990b264ec821d43ac00eb2ecdb75a5, type: 3}
+    portrait: {fileID: 21300000, guid: a26148d8b4c68fe498c95bcbfb8c912b, type: 3}
+    themeColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
+    isBossSize: 0
+  - unitId: guardian
+    idleFrames:
+    - {fileID: -1162715151, guid: 6f1a8a9852e0f5e41ab855840679ba26, type: 3}
+    - {fileID: 273146431, guid: 6f1a8a9852e0f5e41ab855840679ba26, type: 3}
+    attackFrames:
+    - {fileID: 1987935846, guid: 6f1a8a9852e0f5e41ab855840679ba26, type: 3}
+    - {fileID: 318388071, guid: 6f1a8a9852e0f5e41ab855840679ba26, type: 3}
+    hitFrame: {fileID: 424127190, guid: 6f1a8a9852e0f5e41ab855840679ba26, type: 3}
+    deathFrame: {fileID: -235494604, guid: 6f1a8a9852e0f5e41ab855840679ba26, type: 3}
+    portrait: {fileID: 21300000, guid: 0f9092880609b6d489c94225549bb47f, type: 3}
+    themeColor: {r: 1, g: 0.8352941, b: 0.30980393, a: 1}
+    isBossSize: 0
+  - unitId: rogue
+    idleFrames:
+    - {fileID: -9464737, guid: 6839b777f9f34424d80d905e447fcc5f, type: 3}
+    - {fileID: -1530506717, guid: 6839b777f9f34424d80d905e447fcc5f, type: 3}
+    attackFrames:
+    - {fileID: 2021623233, guid: 6839b777f9f34424d80d905e447fcc5f, type: 3}
+    - {fileID: -1497853893, guid: 6839b777f9f34424d80d905e447fcc5f, type: 3}
+    hitFrame: {fileID: -649567128, guid: 6839b777f9f34424d80d905e447fcc5f, type: 3}
+    deathFrame: {fileID: -830092903, guid: 6839b777f9f34424d80d905e447fcc5f, type: 3}
+    portrait: {fileID: 21300000, guid: f4e26e0e78547d940b466362a6a3df08, type: 3}
+    themeColor: {r: 0.3019608, g: 0.7137255, b: 0.6745098, a: 1}
+    isBossSize: 0
+  - unitId: duelist
+    idleFrames:
+    - {fileID: -1357453476, guid: c0c8323d2a7a91d48bba91323b4884ad, type: 3}
+    - {fileID: -174522489, guid: c0c8323d2a7a91d48bba91323b4884ad, type: 3}
+    attackFrames:
+    - {fileID: 563194136, guid: c0c8323d2a7a91d48bba91323b4884ad, type: 3}
+    - {fileID: 1065036850, guid: c0c8323d2a7a91d48bba91323b4884ad, type: 3}
+    hitFrame: {fileID: -32250966, guid: c0c8323d2a7a91d48bba91323b4884ad, type: 3}
+    deathFrame: {fileID: 375558726, guid: c0c8323d2a7a91d48bba91323b4884ad, type: 3}
+    portrait: {fileID: 21300000, guid: 3b2e7fdc38a7ee84e9e32d026ed8d984, type: 3}
+    themeColor: {r: 1, g: 0.5019608, b: 0.67058825, a: 1}
+    isBossSize: 0
+  - unitId: apprentice
+    idleFrames:
+    - {fileID: 747490628, guid: 7feeced03b93f86458e3dbf99e2091c1, type: 3}
+    - {fileID: -1305718766, guid: 7feeced03b93f86458e3dbf99e2091c1, type: 3}
+    attackFrames:
+    - {fileID: -1597262875, guid: 7feeced03b93f86458e3dbf99e2091c1, type: 3}
+    - {fileID: -1419407932, guid: 7feeced03b93f86458e3dbf99e2091c1, type: 3}
+    hitFrame: {fileID: -421929810, guid: 7feeced03b93f86458e3dbf99e2091c1, type: 3}
+    deathFrame: {fileID: 280842559, guid: 7feeced03b93f86458e3dbf99e2091c1, type: 3}
+    portrait: {fileID: 21300000, guid: f9cd6c798281285479638756716af100, type: 3}
+    themeColor: {r: 0.30980393, g: 0.7647059, b: 0.96862745, a: 1}
+    isBossSize: 0
+  - unitId: arcane_scholar
+    idleFrames:
+    - {fileID: -506741860, guid: e39953161eed7cd4a89fa488a40d316b, type: 3}
+    - {fileID: 918284803, guid: e39953161eed7cd4a89fa488a40d316b, type: 3}
+    attackFrames:
+    - {fileID: -1690991601, guid: e39953161eed7cd4a89fa488a40d316b, type: 3}
+    - {fileID: -1654435111, guid: e39953161eed7cd4a89fa488a40d316b, type: 3}
+    hitFrame: {fileID: -593039176, guid: e39953161eed7cd4a89fa488a40d316b, type: 3}
+    deathFrame: {fileID: 954623043, guid: e39953161eed7cd4a89fa488a40d316b, type: 3}
+    portrait: {fileID: 21300000, guid: d394dc710f959b94ea8edd8ce4a70830, type: 3}
+    themeColor: {r: 0.80784315, g: 0.5764706, b: 0.84705883, a: 1}
+    isBossSize: 0
+  - unitId: acolyte
+    idleFrames:
+    - {fileID: -1730052579, guid: 2c65088409652f643aca662c96285bef, type: 3}
+    - {fileID: -1536748831, guid: 2c65088409652f643aca662c96285bef, type: 3}
+    attackFrames:
+    - {fileID: 653296890, guid: 2c65088409652f643aca662c96285bef, type: 3}
+    - {fileID: 1517410043, guid: 2c65088409652f643aca662c96285bef, type: 3}
+    hitFrame: {fileID: -1235655420, guid: 2c65088409652f643aca662c96285bef, type: 3}
+    deathFrame: {fileID: -1352924216, guid: 2c65088409652f643aca662c96285bef, type: 3}
+    portrait: {fileID: 21300000, guid: 9a08c9fbb8099834797f33e9c3909bfa, type: 3}
+    themeColor: {r: 1, g: 0.94509804, b: 0.4627451, a: 1}
+    isBossSize: 0
+  - unitId: bishop
+    idleFrames:
+    - {fileID: 1048428017, guid: 3ef6662d8200de645aab171415a1b4ee, type: 3}
+    - {fileID: 1761772609, guid: 3ef6662d8200de645aab171415a1b4ee, type: 3}
+    attackFrames:
+    - {fileID: 804663866, guid: 3ef6662d8200de645aab171415a1b4ee, type: 3}
+    - {fileID: 1473414950, guid: 3ef6662d8200de645aab171415a1b4ee, type: 3}
+    hitFrame: {fileID: 48104039, guid: 3ef6662d8200de645aab171415a1b4ee, type: 3}
+    deathFrame: {fileID: -2133515229, guid: 3ef6662d8200de645aab171415a1b4ee, type: 3}
+    portrait: {fileID: 21300000, guid: c172442daa2d6af46a287f570e2a1abb, type: 3}
+    themeColor: {r: 1, g: 0.9607843, b: 0.6156863, a: 1}
+    isBossSize: 0
+  - unitId: war_priest
+    idleFrames:
+    - {fileID: 659268158, guid: 317c3b42a0c3ab341b8d15d2d07a38e8, type: 3}
+    - {fileID: 1987338047, guid: 317c3b42a0c3ab341b8d15d2d07a38e8, type: 3}
+    attackFrames:
+    - {fileID: 1611191736, guid: 317c3b42a0c3ab341b8d15d2d07a38e8, type: 3}
+    - {fileID: -331069188, guid: 317c3b42a0c3ab341b8d15d2d07a38e8, type: 3}
+    hitFrame: {fileID: 571759967, guid: 317c3b42a0c3ab341b8d15d2d07a38e8, type: 3}
+    deathFrame: {fileID: 1391125211, guid: 317c3b42a0c3ab341b8d15d2d07a38e8, type: 3}
+    portrait: {fileID: 21300000, guid: c176bd4a081575a4f90fe60ffd7a3266, type: 3}
+    themeColor: {r: 0.9372549, g: 0.3254902, b: 0.3137255, a: 1}
+    isBossSize: 0
+  - unitId: vanguard
+    idleFrames:
+    - {fileID: 1968119105, guid: 043b38f82b2066e4195824263afac522, type: 3}
+    - {fileID: 1221672005, guid: 043b38f82b2066e4195824263afac522, type: 3}
+    attackFrames:
+    - {fileID: 165818974, guid: 043b38f82b2066e4195824263afac522, type: 3}
+    - {fileID: 1037848211, guid: 043b38f82b2066e4195824263afac522, type: 3}
+    hitFrame: {fileID: 828511640, guid: 043b38f82b2066e4195824263afac522, type: 3}
+    deathFrame: {fileID: -1769141782, guid: 043b38f82b2066e4195824263afac522, type: 3}
+    portrait: {fileID: 21300000, guid: a3d7368b873123d4b9ffcf54558b2d2c, type: 3}
+    themeColor: {r: 1, g: 0.4392157, b: 0.2627451, a: 1}
+    isBossSize: 0
+  - unitId: berserker
+    idleFrames:
+    - {fileID: 1140471851, guid: 300dd67ba1c21a442a64bf79de611750, type: 3}
+    - {fileID: -1340913835, guid: 300dd67ba1c21a442a64bf79de611750, type: 3}
+    attackFrames:
+    - {fileID: -1734038617, guid: 300dd67ba1c21a442a64bf79de611750, type: 3}
+    - {fileID: -179248826, guid: 300dd67ba1c21a442a64bf79de611750, type: 3}
+    hitFrame: {fileID: 1264985957, guid: 300dd67ba1c21a442a64bf79de611750, type: 3}
+    deathFrame: {fileID: 1826809513, guid: 300dd67ba1c21a442a64bf79de611750, type: 3}
+    portrait: {fileID: 21300000, guid: 68b18b795c37b0d4aa92661312b21e37, type: 3}
+    themeColor: {r: 1, g: 0.32156864, b: 0.32156864, a: 1}
+    isBossSize: 0
+  - unitId: warlord
+    idleFrames:
+    - {fileID: 1413976115, guid: eac19537521cee44489b56eb34bd44a4, type: 3}
+    - {fileID: 575360782, guid: eac19537521cee44489b56eb34bd44a4, type: 3}
+    attackFrames:
+    - {fileID: -805612318, guid: eac19537521cee44489b56eb34bd44a4, type: 3}
+    - {fileID: 316947484, guid: eac19537521cee44489b56eb34bd44a4, type: 3}
+    hitFrame: {fileID: -2011322355, guid: eac19537521cee44489b56eb34bd44a4, type: 3}
+    deathFrame: {fileID: -712637488, guid: eac19537521cee44489b56eb34bd44a4, type: 3}
+    portrait: {fileID: 21300000, guid: f328cfc3159c2e741bc5e907fcdba3de, type: 3}
+    themeColor: {r: 1, g: 0.7019608, b: 0, a: 1}
+    isBossSize: 0
+  - unitId: gunner
+    idleFrames:
+    - {fileID: 1312260295, guid: 3b095ea054c2e594f9441ba9827675e3, type: 3}
+    - {fileID: -717448575, guid: 3b095ea054c2e594f9441ba9827675e3, type: 3}
+    attackFrames:
+    - {fileID: -380151345, guid: 3b095ea054c2e594f9441ba9827675e3, type: 3}
+    - {fileID: -479144329, guid: 3b095ea054c2e594f9441ba9827675e3, type: 3}
+    hitFrame: {fileID: -522053087, guid: 3b095ea054c2e594f9441ba9827675e3, type: 3}
+    deathFrame: {fileID: 780249511, guid: 3b095ea054c2e594f9441ba9827675e3, type: 3}
+    portrait: {fileID: 21300000, guid: 98275b40249e1894197279e1d34d9ddd, type: 3}
+    themeColor: {r: 0.3019608, g: 0.8156863, b: 0.88235295, a: 1}
+    isBossSize: 0
+  - unitId: tactical_gunner
+    idleFrames:
+    - {fileID: 374515594, guid: 2bd43562318f99d488460c993f6c471f, type: 3}
+    - {fileID: -1052426461, guid: 2bd43562318f99d488460c993f6c471f, type: 3}
+    attackFrames:
+    - {fileID: 405609616, guid: 2bd43562318f99d488460c993f6c471f, type: 3}
+    - {fileID: -453280476, guid: 2bd43562318f99d488460c993f6c471f, type: 3}
+    hitFrame: {fileID: 1795924668, guid: 2bd43562318f99d488460c993f6c471f, type: 3}
+    deathFrame: {fileID: -1538319926, guid: 2bd43562318f99d488460c993f6c471f, type: 3}
+    portrait: {fileID: 21300000, guid: 09b087089bd16084eacaa25aff8564e4, type: 3}
+    themeColor: {r: 0.5019608, g: 0.87058824, b: 0.91764706, a: 1}
+    isBossSize: 0
+  - unitId: sharpshooter
+    idleFrames:
+    - {fileID: -260487092, guid: e92ceee3ee62a7847ba2e1faa3a06b33, type: 3}
+    - {fileID: 287509412, guid: e92ceee3ee62a7847ba2e1faa3a06b33, type: 3}
+    attackFrames:
+    - {fileID: -1915754777, guid: e92ceee3ee62a7847ba2e1faa3a06b33, type: 3}
+    - {fileID: 347386423, guid: e92ceee3ee62a7847ba2e1faa3a06b33, type: 3}
+    hitFrame: {fileID: -800849397, guid: e92ceee3ee62a7847ba2e1faa3a06b33, type: 3}
+    deathFrame: {fileID: -102319886, guid: e92ceee3ee62a7847ba2e1faa3a06b33, type: 3}
+    portrait: {fileID: 21300000, guid: a2ebeb9b117f4a04c8051b77bb831e3f, type: 3}
+    themeColor: {r: 1, g: 0.4392157, b: 0.2627451, a: 1}
+    isBossSize: 0
+  - unitId: aegis_valkyrie
+    idleFrames:
+    - {fileID: 796243645, guid: 5b4d5f18156ea694ebb8f8309f9172c5, type: 3}
+    - {fileID: 2005234678, guid: 5b4d5f18156ea694ebb8f8309f9172c5, type: 3}
+    attackFrames:
+    - {fileID: -23162584, guid: 5b4d5f18156ea694ebb8f8309f9172c5, type: 3}
+    - {fileID: 777844906, guid: 5b4d5f18156ea694ebb8f8309f9172c5, type: 3}
+    hitFrame: {fileID: 414371523, guid: 5b4d5f18156ea694ebb8f8309f9172c5, type: 3}
+    deathFrame: {fileID: 1292799413, guid: 5b4d5f18156ea694ebb8f8309f9172c5, type: 3}
+    portrait: {fileID: 21300000, guid: b1ecdd6289092fa44af6cbad63c5d6f1, type: 3}
+    themeColor: {r: 1, g: 0.92156863, b: 0.23137255, a: 1}
+    isBossSize: 0
+  - unitId: fortress
+    idleFrames:
+    - {fileID: 1289208696, guid: 7e2740cbcfd37934faee30c4a7e51624, type: 3}
+    - {fileID: -1693709597, guid: 7e2740cbcfd37934faee30c4a7e51624, type: 3}
+    attackFrames:
+    - {fileID: -507072220, guid: 7e2740cbcfd37934faee30c4a7e51624, type: 3}
+    - {fileID: 1753724709, guid: 7e2740cbcfd37934faee30c4a7e51624, type: 3}
+    hitFrame: {fileID: -314694710, guid: 7e2740cbcfd37934faee30c4a7e51624, type: 3}
+    deathFrame: {fileID: 795399202, guid: 7e2740cbcfd37934faee30c4a7e51624, type: 3}
+    portrait: {fileID: 21300000, guid: 090e33377b88fc84d89011e79d733692, type: 3}
+    themeColor: {r: 0.47058824, g: 0.5647059, b: 0.6117647, a: 1}
+    isBossSize: 0
+  - unitId: shadow_phantom
+    idleFrames:
+    - {fileID: 2026579552, guid: 3cac139b2b9d4b5438b4e38df0ff8891, type: 3}
+    - {fileID: -1999141140, guid: 3cac139b2b9d4b5438b4e38df0ff8891, type: 3}
+    attackFrames:
+    - {fileID: 131151974, guid: 3cac139b2b9d4b5438b4e38df0ff8891, type: 3}
+    - {fileID: 1935476051, guid: 3cac139b2b9d4b5438b4e38df0ff8891, type: 3}
+    hitFrame: {fileID: 399525418, guid: 3cac139b2b9d4b5438b4e38df0ff8891, type: 3}
+    deathFrame: {fileID: 1376562610, guid: 3cac139b2b9d4b5438b4e38df0ff8891, type: 3}
+    portrait: {fileID: 21300000, guid: 2d6edcafdc9447a42acea17f449e10a6, type: 3}
+    themeColor: {r: 0.11372549, g: 0.9137255, b: 0.7137255, a: 1}
+    isBossSize: 0
+  - unitId: blade_dancer
+    idleFrames:
+    - {fileID: -139245433, guid: aa96c401915e7674db840e3cbd0fa1be, type: 3}
+    - {fileID: 36085227, guid: aa96c401915e7674db840e3cbd0fa1be, type: 3}
+    attackFrames:
+    - {fileID: -1202077638, guid: aa96c401915e7674db840e3cbd0fa1be, type: 3}
+    - {fileID: 1975552108, guid: aa96c401915e7674db840e3cbd0fa1be, type: 3}
+    hitFrame: {fileID: -1290596244, guid: aa96c401915e7674db840e3cbd0fa1be, type: 3}
+    deathFrame: {fileID: 508638191, guid: aa96c401915e7674db840e3cbd0fa1be, type: 3}
+    portrait: {fileID: 21300000, guid: 0d07d47754fc2e443bb82369ff7fa384, type: 3}
+    themeColor: {r: 0.14901961, g: 0.6509804, b: 0.6039216, a: 1}
+    isBossSize: 0
+  - unitId: calamity_mage
+    idleFrames:
+    - {fileID: -1755830928, guid: 25da10b602a0f87448e6bdaa96020fb0, type: 3}
+    - {fileID: 1939569486, guid: 25da10b602a0f87448e6bdaa96020fb0, type: 3}
+    attackFrames:
+    - {fileID: 1280961767, guid: 25da10b602a0f87448e6bdaa96020fb0, type: 3}
+    - {fileID: 2122573541, guid: 25da10b602a0f87448e6bdaa96020fb0, type: 3}
+    hitFrame: {fileID: 1886843751, guid: 25da10b602a0f87448e6bdaa96020fb0, type: 3}
+    deathFrame: {fileID: -281143381, guid: 25da10b602a0f87448e6bdaa96020fb0, type: 3}
+    portrait: {fileID: 21300000, guid: d91192dee1cd6b44293f9fd13665fc2f, type: 3}
+    themeColor: {r: 0.4862745, g: 0.3019608, b: 1, a: 1}
+    isBossSize: 0
+  - unitId: chronomancer
+    idleFrames:
+    - {fileID: 1561976925, guid: 93e7139714f012d4db2fcedafef1800c, type: 3}
+    - {fileID: -1399284491, guid: 93e7139714f012d4db2fcedafef1800c, type: 3}
+    attackFrames:
+    - {fileID: -841696335, guid: 93e7139714f012d4db2fcedafef1800c, type: 3}
+    - {fileID: 1644155112, guid: 93e7139714f012d4db2fcedafef1800c, type: 3}
+    hitFrame: {fileID: -608929687, guid: 93e7139714f012d4db2fcedafef1800c, type: 3}
+    deathFrame: {fileID: 704104666, guid: 93e7139714f012d4db2fcedafef1800c, type: 3}
+    portrait: {fileID: 21300000, guid: 51d6f77b21e4cff4a8f8acc1fc33b978, type: 3}
+    themeColor: {r: 0.6117647, g: 0.15294118, b: 0.6901961, a: 1}
+    isBossSize: 0
+  - unitId: high_saintess
+    idleFrames:
+    - {fileID: 1363879726, guid: e1a36e0b1da76ba448341dce493b66b1, type: 3}
+    - {fileID: -959102679, guid: e1a36e0b1da76ba448341dce493b66b1, type: 3}
+    attackFrames:
+    - {fileID: -1005112503, guid: e1a36e0b1da76ba448341dce493b66b1, type: 3}
+    - {fileID: 782011673, guid: e1a36e0b1da76ba448341dce493b66b1, type: 3}
+    hitFrame: {fileID: 57397701, guid: e1a36e0b1da76ba448341dce493b66b1, type: 3}
+    deathFrame: {fileID: -1590682479, guid: e1a36e0b1da76ba448341dce493b66b1, type: 3}
+    portrait: {fileID: 21300000, guid: 1adf0ae5764f587419398191ae52f96e, type: 3}
+    themeColor: {r: 0.16078432, g: 0.7137255, b: 0.9647059, a: 1}
+    isBossSize: 0
+  - unitId: crusader_lord
+    idleFrames:
+    - {fileID: 258266001, guid: 792324fb5d8c23b4b98411607a812afb, type: 3}
+    - {fileID: 1863041580, guid: 792324fb5d8c23b4b98411607a812afb, type: 3}
+    attackFrames:
+    - {fileID: -1704337580, guid: 792324fb5d8c23b4b98411607a812afb, type: 3}
+    - {fileID: -1483011233, guid: 792324fb5d8c23b4b98411607a812afb, type: 3}
+    hitFrame: {fileID: -628580928, guid: 792324fb5d8c23b4b98411607a812afb, type: 3}
+    deathFrame: {fileID: 2068473683, guid: 792324fb5d8c23b4b98411607a812afb, type: 3}
+    portrait: {fileID: 21300000, guid: 7bff6901dc888a94db4fff4db7ed2346, type: 3}
+    themeColor: {r: 1, g: 0.7176471, b: 0.3019608, a: 1}
+    isBossSize: 0
+  - unitId: valhalla_blade
+    idleFrames:
+    - {fileID: 235808602, guid: 71dc31abb1660794d806e7119a0dc842, type: 3}
+    - {fileID: -525274277, guid: 71dc31abb1660794d806e7119a0dc842, type: 3}
+    attackFrames:
+    - {fileID: 720029225, guid: 71dc31abb1660794d806e7119a0dc842, type: 3}
+    - {fileID: -1586595373, guid: 71dc31abb1660794d806e7119a0dc842, type: 3}
+    hitFrame: {fileID: -1699166700, guid: 71dc31abb1660794d806e7119a0dc842, type: 3}
+    deathFrame: {fileID: -1359741887, guid: 71dc31abb1660794d806e7119a0dc842, type: 3}
+    portrait: {fileID: 21300000, guid: aec26860730786246ab076399c7ef022, type: 3}
+    themeColor: {r: 1, g: 0.23921569, b: 0, a: 1}
+    isBossSize: 0
+  - unitId: iron_marshal
+    idleFrames:
+    - {fileID: 1720175710, guid: c2edbf92ef7629641b9dd3d9010c6d23, type: 3}
+    - {fileID: 1018067782, guid: c2edbf92ef7629641b9dd3d9010c6d23, type: 3}
+    attackFrames:
+    - {fileID: -1614443093, guid: c2edbf92ef7629641b9dd3d9010c6d23, type: 3}
+    - {fileID: 961250155, guid: c2edbf92ef7629641b9dd3d9010c6d23, type: 3}
+    hitFrame: {fileID: 1556814208, guid: c2edbf92ef7629641b9dd3d9010c6d23, type: 3}
+    deathFrame: {fileID: -2025416147, guid: c2edbf92ef7629641b9dd3d9010c6d23, type: 3}
+    portrait: {fileID: 21300000, guid: 74386c00ef1510f4b877223db194ec5a, type: 3}
+    themeColor: {r: 0.84705883, g: 0.2627451, b: 0.08235294, a: 1}
+    isBossSize: 0
+  - unitId: aether_gun_meister
+    idleFrames:
+    - {fileID: -1156614026, guid: 632dae8eaedfa974f89b2c301f1836c2, type: 3}
+    - {fileID: -786946394, guid: 632dae8eaedfa974f89b2c301f1836c2, type: 3}
+    attackFrames:
+    - {fileID: -449743529, guid: 632dae8eaedfa974f89b2c301f1836c2, type: 3}
+    - {fileID: 1501635524, guid: 632dae8eaedfa974f89b2c301f1836c2, type: 3}
+    hitFrame: {fileID: 1882135896, guid: 632dae8eaedfa974f89b2c301f1836c2, type: 3}
+    deathFrame: {fileID: -691067346, guid: 632dae8eaedfa974f89b2c301f1836c2, type: 3}
+    portrait: {fileID: 21300000, guid: 8862e034244418145a1ddf75cc73cb76, type: 3}
+    themeColor: {r: 0.78431374, g: 0.6666667, b: 0.43137255, a: 1}
+    isBossSize: 0
+  - unitId: ghost_sniper
+    idleFrames:
+    - {fileID: 840425108, guid: 07ef046379dd2324db1a240b2a1510e6, type: 3}
+    - {fileID: -1776030343, guid: 07ef046379dd2324db1a240b2a1510e6, type: 3}
+    attackFrames:
+    - {fileID: -1637145553, guid: 07ef046379dd2324db1a240b2a1510e6, type: 3}
+    - {fileID: 1404197973, guid: 07ef046379dd2324db1a240b2a1510e6, type: 3}
+    hitFrame: {fileID: -1835790403, guid: 07ef046379dd2324db1a240b2a1510e6, type: 3}
+    deathFrame: {fileID: 1792860974, guid: 07ef046379dd2324db1a240b2a1510e6, type: 3}
+    portrait: {fileID: 21300000, guid: 20699b4ad8e5dba45b29d10896c2c5c3, type: 3}
+    themeColor: {r: 0, g: 0.7372549, b: 0.83137256, a: 1}
+    isBossSize: 0
+  - unitId: aegis_bastion
+    idleFrames:
+    - {fileID: -1932675570, guid: 3de3e844b8b862d4ebbbef4a300132c5, type: 3}
+    - {fileID: -709141795, guid: 3de3e844b8b862d4ebbbef4a300132c5, type: 3}
+    attackFrames:
+    - {fileID: 388727188, guid: 3de3e844b8b862d4ebbbef4a300132c5, type: 3}
+    - {fileID: 160533023, guid: 3de3e844b8b862d4ebbbef4a300132c5, type: 3}
+    hitFrame: {fileID: 2043787754, guid: 3de3e844b8b862d4ebbbef4a300132c5, type: 3}
+    deathFrame: {fileID: -831897562, guid: 3de3e844b8b862d4ebbbef4a300132c5, type: 3}
+    portrait: {fileID: 21300000, guid: efb7f8f7018160243bc728fb272545b9, type: 3}
+    themeColor: {r: 1, g: 0.84313726, b: 0, a: 1}
+    isBossSize: 0
+  - unitId: void_strider
+    idleFrames:
+    - {fileID: 1727726368, guid: d00322d3479b5ef41ae18789015b51cd, type: 3}
+    - {fileID: -310962793, guid: d00322d3479b5ef41ae18789015b51cd, type: 3}
+    attackFrames:
+    - {fileID: 678548273, guid: d00322d3479b5ef41ae18789015b51cd, type: 3}
+    - {fileID: -534864541, guid: d00322d3479b5ef41ae18789015b51cd, type: 3}
+    hitFrame: {fileID: 1902841683, guid: d00322d3479b5ef41ae18789015b51cd, type: 3}
+    deathFrame: {fileID: 691896841, guid: d00322d3479b5ef41ae18789015b51cd, type: 3}
+    portrait: {fileID: 21300000, guid: ae590304ec5a97347b13ddf997732af1, type: 3}
+    themeColor: {r: 0, g: 0.9019608, b: 0.4627451, a: 1}
+    isBossSize: 0
+  - unitId: chrono_archon
+    idleFrames:
+    - {fileID: -1652941238, guid: 0601a75b43f84de41ba1f13dd5db0bec, type: 3}
+    - {fileID: 1936245969, guid: 0601a75b43f84de41ba1f13dd5db0bec, type: 3}
+    attackFrames:
+    - {fileID: 141483570, guid: 0601a75b43f84de41ba1f13dd5db0bec, type: 3}
+    - {fileID: -716561138, guid: 0601a75b43f84de41ba1f13dd5db0bec, type: 3}
+    hitFrame: {fileID: 1758997959, guid: 0601a75b43f84de41ba1f13dd5db0bec, type: 3}
+    deathFrame: {fileID: -563946670, guid: 0601a75b43f84de41ba1f13dd5db0bec, type: 3}
+    portrait: {fileID: 21300000, guid: d4754de2c642ef846b0d123870c5da0a, type: 3}
+    themeColor: {r: 0.7294118, g: 0.40784314, b: 0.78431374, a: 1}
+    isBossSize: 0
+  - unitId: seraphic_inquisitor
+    idleFrames:
+    - {fileID: 885751318, guid: ae3da478a40cae54e80ba3c957a98947, type: 3}
+    - {fileID: 899138856, guid: ae3da478a40cae54e80ba3c957a98947, type: 3}
+    attackFrames:
+    - {fileID: 1371088785, guid: ae3da478a40cae54e80ba3c957a98947, type: 3}
+    - {fileID: -182774257, guid: ae3da478a40cae54e80ba3c957a98947, type: 3}
+    hitFrame: {fileID: -603425523, guid: ae3da478a40cae54e80ba3c957a98947, type: 3}
+    deathFrame: {fileID: 1522072343, guid: ae3da478a40cae54e80ba3c957a98947, type: 3}
+    portrait: {fileID: 21300000, guid: 5d6ea4f98d6c86140a36770d6e07e411, type: 3}
+    themeColor: {r: 1, g: 0.91764706, b: 0, a: 1}
+    isBossSize: 0
+  - unitId: valhalla_warlord
+    idleFrames:
+    - {fileID: 2141563751, guid: 6622a5a9d03c5fd4e8f2511051303c4b, type: 3}
+    - {fileID: -1141914953, guid: 6622a5a9d03c5fd4e8f2511051303c4b, type: 3}
+    attackFrames:
+    - {fileID: -2100066977, guid: 6622a5a9d03c5fd4e8f2511051303c4b, type: 3}
+    - {fileID: 1513276966, guid: 6622a5a9d03c5fd4e8f2511051303c4b, type: 3}
+    hitFrame: {fileID: 1548225029, guid: 6622a5a9d03c5fd4e8f2511051303c4b, type: 3}
+    deathFrame: {fileID: -1200183124, guid: 6622a5a9d03c5fd4e8f2511051303c4b, type: 3}
+    portrait: {fileID: 21300000, guid: 3283f6d1bfd2d994ebd5963623d602a6, type: 3}
+    themeColor: {r: 1, g: 0.09019608, b: 0.26666668, a: 1}
+    isBossSize: 0
+  - unitId: omega_deadeye
+    idleFrames:
+    - {fileID: -1718054153, guid: 34cde3dbfc1054a43957d6c78604f5f4, type: 3}
+    - {fileID: -534434044, guid: 34cde3dbfc1054a43957d6c78604f5f4, type: 3}
+    attackFrames:
+    - {fileID: -1891309682, guid: 34cde3dbfc1054a43957d6c78604f5f4, type: 3}
+    - {fileID: 1844991669, guid: 34cde3dbfc1054a43957d6c78604f5f4, type: 3}
+    hitFrame: {fileID: 1442155517, guid: 34cde3dbfc1054a43957d6c78604f5f4, type: 3}
+    deathFrame: {fileID: -479363282, guid: 34cde3dbfc1054a43957d6c78604f5f4, type: 3}
+    portrait: {fileID: 21300000, guid: 15a7c5dc66b350448865436f7a40b300, type: 3}
+    themeColor: {r: 0.78431374, g: 0.6666667, b: 0.43137255, a: 1}
+    isBossSize: 0
+  - unitId: monster_dread_knight
+    idleFrames:
+    - {fileID: -1050304946, guid: 90bd5c7a80828e14dbf3714ac3a34586, type: 3}
+    - {fileID: -1717027718, guid: 90bd5c7a80828e14dbf3714ac3a34586, type: 3}
+    attackFrames:
+    - {fileID: -1043791115, guid: 90bd5c7a80828e14dbf3714ac3a34586, type: 3}
+    - {fileID: -1779908377, guid: 90bd5c7a80828e14dbf3714ac3a34586, type: 3}
+    hitFrame: {fileID: -648756580, guid: 90bd5c7a80828e14dbf3714ac3a34586, type: 3}
+    deathFrame: {fileID: -751555461, guid: 90bd5c7a80828e14dbf3714ac3a34586, type: 3}
+    portrait: {fileID: 0}
+    themeColor: {r: 0.67058825, g: 0.2784314, b: 0.7372549, a: 1}
+    isBossSize: 0
+  - unitId: monster_stalker
+    idleFrames:
+    - {fileID: -31224279, guid: bfe3a99f5a2e7dd4dac71873639ae924, type: 3}
+    - {fileID: -962753448, guid: bfe3a99f5a2e7dd4dac71873639ae924, type: 3}
+    attackFrames:
+    - {fileID: -799377904, guid: bfe3a99f5a2e7dd4dac71873639ae924, type: 3}
+    - {fileID: -1745988480, guid: bfe3a99f5a2e7dd4dac71873639ae924, type: 3}
+    hitFrame: {fileID: -1489245064, guid: bfe3a99f5a2e7dd4dac71873639ae924, type: 3}
+    deathFrame: {fileID: 1724135709, guid: bfe3a99f5a2e7dd4dac71873639ae924, type: 3}
+    portrait: {fileID: 0}
+    themeColor: {r: 0.9372549, g: 0.3254902, b: 0.3137255, a: 1}
+    isBossSize: 0
+  - unitId: monster_void_overlord
+    idleFrames:
+    - {fileID: -150015513, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    - {fileID: -322602216, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    attackFrames:
+    - {fileID: 1384470536, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    - {fileID: -1237884076, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    hitFrame: {fileID: 1396588870, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    deathFrame: {fileID: 489552070, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    portrait: {fileID: 21300000, guid: 8bbbf47d48c39a84f9fbf87e11d55a51, type: 3}
+    themeColor: {r: 1, g: 0.25490198, b: 0.42352942, a: 1}
+    isBossSize: 1
+  - unitId: boss_floor_10
+    idleFrames:
+    - {fileID: -150015513, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    - {fileID: -322602216, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    attackFrames:
+    - {fileID: 1384470536, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    - {fileID: -1237884076, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    hitFrame: {fileID: 1396588870, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    deathFrame: {fileID: 489552070, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    portrait: {fileID: 21300000, guid: aecaaf0f194cf4c4fba6906d9bd9154b, type: 3}
+    themeColor: {r: 0.8352941, g: 0, b: 0.9764706, a: 1}
+    isBossSize: 1
+  - unitId: boss_avici_final
+    idleFrames:
+    - {fileID: -150015513, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    - {fileID: -322602216, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    attackFrames:
+    - {fileID: 1384470536, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    - {fileID: -1237884076, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    hitFrame: {fileID: 1396588870, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    deathFrame: {fileID: 489552070, guid: 07973d0334a35b34492665467d45b715, type: 3}
+    portrait: {fileID: 21300000, guid: aecaaf0f194cf4c4fba6906d9bd9154b, type: 3}
+    themeColor: {r: 1, g: 0.09019608, b: 0.26666668, a: 1}
+    isBossSize: 1
+  skillIcons:
+  - skillId: basic
+    icon: {fileID: 21300000, guid: 181c4787903702145b505eccc15cb121, type: 3}
+  - skillId: paladin_judgment
+    icon: {fileID: 21300000, guid: 5e4acadb62013894889e6c8eca5f9d19, type: 3}
+  - skillId: paladin_aegis
+    icon: {fileID: 21300000, guid: 904213507809f5841b0519d909b1f5e4, type: 3}
+  - skillId: paladin_sanctuary
+    icon: {fileID: 21300000, guid: 736f0bbeb4e5b3b4d8ed894b6661dfc0, type: 3}
+  - skillId: assassin_strike
+    icon: {fileID: 21300000, guid: 01ecf89499c17bc4d9e4fb352952d74c, type: 3}
+  - skillId: assassin_poison
+    icon: {fileID: 21300000, guid: b8903c79327598746bef5bbb1db940d2, type: 3}
+  - skillId: assassin_execution
+    icon: {fileID: 21300000, guid: 77e78fefb28c7de4992e2dd217750066, type: 3}
+  - skillId: elem_chain_lightning
+    icon: {fileID: 21300000, guid: d96af9f3d4d3b4146a05ce693c9d79e5, type: 3}
+  - skillId: elem_blizzard
+    icon: {fileID: 21300000, guid: f99caadb2c81ba246a4346f5add9cde4, type: 3}
+  - skillId: elem_supernova
+    icon: {fileID: 21300000, guid: c0ca0cbf4e6fbfc4fb631695b5a09dbb, type: 3}
+  hitFlashMaterial: {fileID: 2100000, guid: b0c99d33e7bcc854cab1b936ab2c8552, type: 2}
+  whitePixelSprite: {fileID: 21300000, guid: 5d692cbec133e6c4594ef99c24742a05, type: 3}
+  shadowSprite: {fileID: 21300000, guid: d0745d36d6150fc418fcad3c4a01dcc1, type: 3}
+  turnRingSprite: {fileID: 21300000, guid: 7dd6219c55bd7c545be11a63abe05899, type: 3}
+  chargePipSprite: {fileID: 21300000, guid: cfd9f7f83e080a84782fd87ecbb72775, type: 3}
+  slashVfxFrames:
+  - {fileID: 1751947284, guid: 534d6909ac9a95c40b358820b791961c, type: 3}
+  - {fileID: 2027924486, guid: 534d6909ac9a95c40b358820b791961c, type: 3}
+  - {fileID: 1203571814, guid: 534d6909ac9a95c40b358820b791961c, type: 3}
+  - {fileID: -565523752, guid: 534d6909ac9a95c40b358820b791961c, type: 3}
+  cutinSpeedlinesSprite: {fileID: 21300000, guid: d3dcf1e0334340e4bb35320f8cb39653, type: 3}
+  comboVfxList:
+  - comboId: shatter
+    frames:
+    - {fileID: 1822959269, guid: 14984a8bad751b14480a3371e356e451, type: 3}
+    - {fileID: -765473478, guid: 14984a8bad751b14480a3371e356e451, type: 3}
+    - {fileID: 1034011827, guid: 14984a8bad751b14480a3371e356e451, type: 3}
+    - {fileID: 813690051, guid: 14984a8bad751b14480a3371e356e451, type: 3}
+    - {fileID: 926968638, guid: 14984a8bad751b14480a3371e356e451, type: 3}
+  - comboId: hemorrhage
+    frames:
+    - {fileID: -911047182, guid: 88e987c5ea432934ea9eb67374fd1932, type: 3}
+    - {fileID: -2021118448, guid: 88e987c5ea432934ea9eb67374fd1932, type: 3}
+    - {fileID: -1049215928, guid: 88e987c5ea432934ea9eb67374fd1932, type: 3}
+    - {fileID: -1514438566, guid: 88e987c5ea432934ea9eb67374fd1932, type: 3}
+    - {fileID: -2049969115, guid: 88e987c5ea432934ea9eb67374fd1932, type: 3}
+  - comboId: catalytic_venom
+    frames:
+    - {fileID: 374508265, guid: 99b7660dc52178e40b03f817b994ad8b, type: 3}
+    - {fileID: -1788148941, guid: 99b7660dc52178e40b03f817b994ad8b, type: 3}
+    - {fileID: 2054282102, guid: 99b7660dc52178e40b03f817b994ad8b, type: 3}
+    - {fileID: -50189169, guid: 99b7660dc52178e40b03f817b994ad8b, type: 3}
+    - {fileID: 1183194481, guid: 99b7660dc52178e40b03f817b994ad8b, type: 3}
+  - comboId: stance_collapse
+    frames:
+    - {fileID: 1992944599, guid: e7434617bbcd6144faae98e26b9014cd, type: 3}
+    - {fileID: 1417008485, guid: e7434617bbcd6144faae98e26b9014cd, type: 3}
+    - {fileID: 1982592899, guid: e7434617bbcd6144faae98e26b9014cd, type: 3}
+    - {fileID: -766715677, guid: e7434617bbcd6144faae98e26b9014cd, type: 3}
+    - {fileID: -1652130015, guid: e7434617bbcd6144faae98e26b9014cd, type: 3}
+  skillVfxList:
+  - vfxKey: divine_smite
+    frames:
+    - {fileID: -1626565541, guid: 55f1b466057881f46a939380e2666a4f, type: 3}
+    - {fileID: 277844520, guid: 55f1b466057881f46a939380e2666a4f, type: 3}
+    - {fileID: 898233982, guid: 55f1b466057881f46a939380e2666a4f, type: 3}
+    - {fileID: -525313306, guid: 55f1b466057881f46a939380e2666a4f, type: 3}
+    - {fileID: -619927979, guid: 55f1b466057881f46a939380e2666a4f, type: 3}
+  - vfxKey: holy_shield
+    frames:
+    - {fileID: -1205509010, guid: 5159859de56374946af7412810dc500b, type: 3}
+    - {fileID: -1804601725, guid: 5159859de56374946af7412810dc500b, type: 3}
+    - {fileID: 132473242, guid: 5159859de56374946af7412810dc500b, type: 3}
+    - {fileID: 1942628097, guid: 5159859de56374946af7412810dc500b, type: 3}
+    - {fileID: 2145063322, guid: 5159859de56374946af7412810dc500b, type: 3}
+  - vfxKey: holy_heal
+    frames:
+    - {fileID: -1902310934, guid: 07258289aff9a3344a8e4bb116b5f101, type: 3}
+    - {fileID: -1615316559, guid: 07258289aff9a3344a8e4bb116b5f101, type: 3}
+    - {fileID: 154881761, guid: 07258289aff9a3344a8e4bb116b5f101, type: 3}
+    - {fileID: -636936638, guid: 07258289aff9a3344a8e4bb116b5f101, type: 3}
+    - {fileID: 1861142269, guid: 07258289aff9a3344a8e4bb116b5f101, type: 3}
+  - vfxKey: dark_slash
+    frames:
+    - {fileID: 117230595, guid: ad8d67d11348fa148a583451a5d41a37, type: 3}
+    - {fileID: 1701461618, guid: ad8d67d11348fa148a583451a5d41a37, type: 3}
+    - {fileID: 853886413, guid: ad8d67d11348fa148a583451a5d41a37, type: 3}
+    - {fileID: 1417385441, guid: ad8d67d11348fa148a583451a5d41a37, type: 3}
+    - {fileID: 130299918, guid: ad8d67d11348fa148a583451a5d41a37, type: 3}
+  - vfxKey: lightning
+    frames:
+    - {fileID: 132960271, guid: 0b5646cf3c25631479efab569b20b45d, type: 3}
+    - {fileID: -1996948066, guid: 0b5646cf3c25631479efab569b20b45d, type: 3}
+    - {fileID: 1927517209, guid: 0b5646cf3c25631479efab569b20b45d, type: 3}
+    - {fileID: -911000537, guid: 0b5646cf3c25631479efab569b20b45d, type: 3}
+    - {fileID: 1796688671, guid: 0b5646cf3c25631479efab569b20b45d, type: 3}
+  - vfxKey: blizzard
+    frames:
+    - {fileID: -153958808, guid: c5e3b203585e3c5429550726d1898789, type: 3}
+    - {fileID: 474735913, guid: c5e3b203585e3c5429550726d1898789, type: 3}
+    - {fileID: 540738633, guid: c5e3b203585e3c5429550726d1898789, type: 3}
+    - {fileID: 1957509029, guid: c5e3b203585e3c5429550726d1898789, type: 3}
+    - {fileID: -1976651702, guid: c5e3b203585e3c5429550726d1898789, type: 3}
+  - vfxKey: blood_claw
+    frames:
+    - {fileID: 1104530047, guid: 117c16408f4c87745b06aede905bece4, type: 3}
+    - {fileID: -805162049, guid: 117c16408f4c87745b06aede905bece4, type: 3}
+    - {fileID: -348769175, guid: 117c16408f4c87745b06aede905bece4, type: 3}
+    - {fileID: 175034694, guid: 117c16408f4c87745b06aede905bece4, type: 3}
+    - {fileID: 1977257853, guid: 117c16408f4c87745b06aede905bece4, type: 3}
+  - vfxKey: meteor_orb
+    frames:
+    - {fileID: -430365304, guid: 4b1cd9d19f319cd4e8c47a15cfaddcaa, type: 3}
+    - {fileID: 62107413, guid: 4b1cd9d19f319cd4e8c47a15cfaddcaa, type: 3}
+    - {fileID: 357770137, guid: 4b1cd9d19f319cd4e8c47a15cfaddcaa, type: 3}
+    - {fileID: -50899299, guid: 4b1cd9d19f319cd4e8c47a15cfaddcaa, type: 3}
+    - {fileID: 240712447, guid: 4b1cd9d19f319cd4e8c47a15cfaddcaa, type: 3}
+  battleBgm: {fileID: 8300000, guid: 495e229afc250ad49a896c1863f967a5, type: 3}
+  bossEnrageBgm: {fileID: 8300000, guid: 5afcd6e6fd6079642b13235fb81009bd, type: 3}
+  explorationBgm: {fileID: 8300000, guid: e78c6647cae5e164b9676c0bce2112f6, type: 3}
+  sfxClips:
+  - sfxKey: slash
+    clip: {fileID: 8300000, guid: 57219ebbb2d44ed49a52ad67f1737df8, type: 3}
+  - sfxKey: crit
+    clip: {fileID: 8300000, guid: 4ac7eb525a6adf94c863facd104fcfe3, type: 3}
+  - sfxKey: holy_spell
+    clip: {fileID: 8300000, guid: 9aab912d3186da2459ca987a58082e6f, type: 3}
+  - sfxKey: dark_magic
+    clip: {fileID: 8300000, guid: 4177a5ebf378cc042b01addfd9008402, type: 3}
+  - sfxKey: lightning
+    clip: {fileID: 8300000, guid: acf483bd2a7f1d04391923c3a54be20b, type: 3}
+  - sfxKey: ice
+    clip: {fileID: 8300000, guid: 7fd188f601de075459f1d0a934c8398d, type: 3}
+  - sfxKey: fire
+    clip: {fileID: 8300000, guid: 2c589cb153efedf48bbae48df3f80808, type: 3}
+  - sfxKey: poison
+    clip: {fileID: 8300000, guid: 232ff7887fb730b4691e1c89a131f9f2, type: 3}
+  - sfxKey: heal
+    clip: {fileID: 8300000, guid: 7208dd2063a5af447b45e058ecbfae84, type: 3}
+  - sfxKey: shield
+    clip: {fileID: 8300000, guid: 992182be95d42f14381de2bfdb667540, type: 3}
+  - sfxKey: shield_break
+    clip: {fileID: 8300000, guid: 34e99fb5658fd7a4d9efa61516ad71db, type: 3}
+  - sfxKey: charge
+    clip: {fileID: 8300000, guid: 8a0584f3e376b6a41b158775f63fdbb1, type: 3}
+  - sfxKey: fever_burst
+    clip: {fileID: 8300000, guid: 133ff54ba2a5fb24e9fc70ce6b8e1141, type: 3}
+  - sfxKey: fever_badge
+    clip: {fileID: 8300000, guid: 9ed25d98f99debf4fb8916e87d0f4465, type: 3}
+  - sfxKey: victory
+    clip: {fileID: 8300000, guid: 556b99ce471885048b83bc31cb7e5d1f, type: 3}
+  - sfxKey: defeat
+    clip: {fileID: 8300000, guid: 63a920e800b980c47952422903f5640a, type: 3}
+  - sfxKey: click
+    clip: {fileID: 8300000, guid: 2f063e77138794c4bae94a91e92b0d5b, type: 3}
+  floorBackgrounds:
+  - {fileID: 21300000, guid: 6a856abe30aaa9f4c845b89031af0b5f, type: 3}
+  - {fileID: 21300000, guid: d6f6ca0913e8fb24caaf68b4f31a1592, type: 3}
+  - {fileID: 21300000, guid: 93a7622f84a6f3c4ca03451fb74b2392, type: 3}
+  - {fileID: 21300000, guid: 7a57e6cbbd4ebf5409ac47e99c98e5d7, type: 3}
+  - {fileID: 21300000, guid: de3c546507cf10548845590cd36aa4d1, type: 3}
+  - {fileID: 21300000, guid: 6776b26aafa4d9e438fa4ccf842a217c, type: 3}
+  - {fileID: 21300000, guid: f67f33d64eb8e4b4cb7f542344af0330, type: 3}
+  - {fileID: 21300000, guid: b185265d3b221344e875073f2dbf67a1, type: 3}
+  - {fileID: 21300000, guid: aa284e6fed6b12e4eaf9060f838abed9, type: 3}
+  - {fileID: 21300000, guid: 2afa56f9ab5f4f14f9ea83a131847d6f, type: 3}
+  corridorFloorSprite: {fileID: 21300000, guid: 77e9b9da344b294438699a8dadc2e3d9, type: 3}
+  corridorAltarSprite: {fileID: 21300000, guid: 0770fdaead64f6f48bcd3e36dc2c0d18, type: 3}
+  corridorChestSprite: {fileID: 21300000, guid: 2c3e53ac67f90cb4ab7b306f80d46453, type: 3}
+  corridorBossPortalSprite: {fileID: 21300000, guid: af4a00c83438b2946995bd549dc61f53, type: 3}
+  corridorDarkEyesSprite: {fileID: 21300000, guid: 2e6d4f00215d6a44d9eb4361dc756b64, type: 3}
+  citadelBackgroundSprite: {fileID: 21300000, guid: faa82965b2f6d774eaa87979cf517153, type: 3}
+  citadelBgm: {fileID: 8300000, guid: 774c48cc617244741a784aa2b5285bcf, type: 3}
+  citadelPlazaFloorSprite: {fileID: 21300000, guid: d8a3bed9b700bff4cab08affd4668b7c, type: 3}
+  citadelBonfireFrames:
+  - {fileID: -1317728670, guid: aeba945c5161d4942ba7520bdf820127, type: 3}
+  - {fileID: 1108270663, guid: aeba945c5161d4942ba7520bdf820127, type: 3}
+  citadelBuildingProdSprite: {fileID: 21300000, guid: ba752e78efc14dd4ebd7a039c156fe2c, type: 3}
+  citadelBuildingMilitarySprite: {fileID: 21300000, guid: a40c75b372895784d8b5685fe2d57d07, type: 3}
+  citadelBuildingOuterSprite: {fileID: 21300000, guid: 61eff44fbaf4db24f82f8a348e3a7f62, type: 3}
+  citadelRuinLockedSprite: {fileID: 21300000, guid: 782abc543bb39f243b4449a64cd01e8d, type: 3}
+  statusIcons:
+  - {fileID: -1149021631, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: 819972573, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: 1247479859, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: 173769331, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: -1962182746, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: -2113355071, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: -1083473235, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  - {fileID: 552670756, guid: 51a4c4d6b4044f345abf80ec63eeab8c, type: 3}
+  gothicPanelSprite: {fileID: 21300000, guid: fc78c249659e27f41abd1f55c66dc1a2, type: 3}
+  gothicCardSprite: {fileID: 21300000, guid: 46c342cc8cd0d904fbdc99c89ab41ffa, type: 3}
+  gothicButtonSprite: {fileID: 21300000, guid: 784efc6932d294d428696eb508ea6887, type: 3}
+  gothicModalSprite: {fileID: 21300000, guid: 5dcfcc39a4354fc46af4ef6cf0c8f64b, type: 3}
+  livePortraitMaterial: {fileID: 2100000, guid: 82b3ed1230277834d81a5dfd2d970659, type: 2}
+  postProcessProfile: {fileID: 11400000, guid: 61be03b701e37ae409271b0fca0c4ee0, type: 2}
+  reactivePentagramMaterial: {fileID: 2100000, guid: 8d350e681303f29419924689bcde0adb, type: 2}
+  vfxShockwaveRingSprite: {fileID: 21300000, guid: cd0266619c16ec549aabee0c73746256, type: 3}
+  vfxScorchDecalSprite: {fileID: 21300000, guid: eb36d730b9d326f448f8e155552ec6f5, type: 3}
+  vfxPixelShardSprite: {fileID: 21300000, guid: 0237972a20cce494bb396d7d96011263, type: 3}
+  corridorFogSprite: {fileID: 21300000, guid: c2ac57e452efea64290a9e3208273b3e, type: 3}
+  citadelProdTierSprites:
+  - {fileID: 21300000, guid: b1f12a2a90c896743ac5eb0fa409e571, type: 3}
+  - {fileID: 21300000, guid: 2334bd0f4e89fba4aa521ade58f473d6, type: 3}
+  - {fileID: 21300000, guid: ed72219a92de51b48a782ea7c90cbcbc, type: 3}
+  citadelMilitaryTierSprites:
+  - {fileID: 21300000, guid: 8e27afb1e07441e48a607ab2e2889a58, type: 3}
+  - {fileID: 21300000, guid: 2eeea789ee7b7be42aeef3cbcfcfb74e, type: 3}
+  - {fileID: 21300000, guid: e267835123f34fe49a0950d846d7acf8, type: 3}
+  citadelOuterTierSprites:
+  - {fileID: 21300000, guid: 6f42675609f706949843aea4c2971ad9, type: 3}
+  - {fileID: 21300000, guid: 399cbc219345ecb478068c86f30c0571, type: 3}
+  - {fileID: 21300000, guid: 3125df60c4d10fc42af8bf5441d40cb1, type: 3}
+  uiCtaGoldSprite: {fileID: 21300000, guid: 06e353e860ac45645b313cf9009b9904, type: 3}
+  uiCtaCrimsonSprite: {fileID: 21300000, guid: 607402857b91f3d4ab76e7be5794aa74, type: 3}
+  uiStoneBtnSprite: {fileID: 21300000, guid: 62d07bf811ef9a14a833b3d09abf458a, type: 3}
+  uiPillCapsuleSprite: {fileID: 21300000, guid: 0e2f073306d01574a9bf9dfba0115404, type: 3}
+  uiArchCardSprite: {fileID: 21300000, guid: 25888c98b8f1f764eb2da425445acfde, type: 3}
+  uiGemSocketSprite: {fileID: 21300000, guid: 4c2dba7f2369dfe4baf4c62a13b1f305, type: 3}
+  uiPortraitRingSprite: {fileID: 21300000, guid: 07cb48af786ff594584cd1eb41e7898b, type: 3}
+  uiGlassBarSprite: {fileID: 21300000, guid: 3f31949f0c16fd946b70093490ffd744, type: 3}
+  uiTorchGaugeFrameSprite: {fileID: 21300000, guid: 1e9cb299eb09fe34fb5aed9e6c24db88, type: 3}
+  uiIcons:
+  - key: wood
+    icon: {fileID: 21300000, guid: 98e72a592da93fa4fb4c4fa689510680, type: 3}
+  - key: stone
+    icon: {fileID: 21300000, guid: 3a86ad193a87e964383e97f643df80dc, type: 3}
+  - key: iron
+    icon: {fileID: 21300000, guid: dccf9012437e36b4e9cb3766f74e2ad1, type: 3}
+  - key: gold
+    icon: {fileID: 21300000, guid: 2d96752022e6f7b42be86276706e2a47, type: 3}
+  - key: ether
+    icon: {fileID: 21300000, guid: 43c04cd60ddec93448028ed123aec32a, type: 3}
+  - key: bonfire
+    icon: {fileID: 21300000, guid: 0bb7b41da883265429e12ae093e2dde7, type: 3}
+  - key: food
+    icon: {fileID: 21300000, guid: a8d5be75269f48c4ebd42fd4577dc1de, type: 3}
+  - key: torch
+    icon: {fileID: 21300000, guid: a522cd316ace7304c861318aeec237ad, type: 3}
+  - key: danger
+    icon: {fileID: 21300000, guid: 33150362beb7f1d428d86eda4d29b103, type: 3}
+  - key: camp
+    icon: {fileID: 21300000, guid: 200948221f1613d48a6d4a1c4ee33c38, type: 3}
+  - key: potion
+    icon: {fileID: 21300000, guid: 474968d0ba97148449d36149588b1b71, type: 3}
+  - key: boss_skull
+    icon: {fileID: 21300000, guid: 59a5b850c5cb41b43bf8b8a689b99c8a, type: 3}
+  - key: nav_citadel
+    icon: {fileID: 21300000, guid: 45104bfaf07bdda4288f41c80d0183c4, type: 3}
+  - key: nav_squad
+    icon: {fileID: 21300000, guid: a884d83655fbe474fa3b42c64d0de4fc, type: 3}
+  - key: nav_equip
+    icon: {fileID: 21300000, guid: 5532093181e715441b3f7729fc1cb211, type: 3}
+  - key: nav_gate
+    icon: {fileID: 21300000, guid: e0da5a26624f9ac40a164ce93a0cbbbb, type: 3}
+  - key: nav_grimoire
+    icon: {fileID: 21300000, guid: f217bd7def552464aa0cbb8f57a41d11, type: 3}
+  - key: badge_extra
+    icon: {fileID: 21300000, guid: 4706e4eda32346e41a97fdf398950633, type: 3}
+  - key: badge_crit
+    icon: {fileID: 21300000, guid: ef6ca0c5475ef3c4bba160a4372f13e8, type: 3}
+  - key: badge_guard
+    icon: {fileID: 21300000, guid: b2ff2d5124444cb4aab6fddc97bf7cc1, type: 3}
+  - key: badge_heal
+    icon: {fileID: 21300000, guid: 745b8746b3c41004d89ae32d71e82e50, type: 3}
+  - key: badge_break
+    icon: {fileID: 21300000, guid: 680689161ec97644a9900b3e8a526df9, type: 3}
+  - key: badge_evade
+    icon: {fileID: 21300000, guid: 0a37d890e24cd1746833b19c3d4b4def, type: 3}
+  bossIntroVideos:
+  - {fileID: 32900000, guid: 4f146c0158813004c8a639350d83ad0a, type: 3}
+  - {fileID: 32900000, guid: 2a074e138f47a9545aa074c77bf8d435, type: 3}
+  - {fileID: 32900000, guid: 0cf3301958257d74ea325b5e60b9fcef, type: 3}
+  - {fileID: 32900000, guid: ba2495f41f04da1438ea95a4c1e3eecc, type: 3}
+  - {fileID: 32900000, guid: 51d417b9976925340b7066f989305dd2, type: 3}
+  - {fileID: 32900000, guid: 7567ce7c7ecd7954e889ae4f935ccae4, type: 3}
+  - {fileID: 32900000, guid: f7c66307187b3ed4b9cc366d66c1c0d8, type: 3}
+  - {fileID: 32900000, guid: 6bbcad991f412ec4b81757f807faebcc, type: 3}
+  - {fileID: 32900000, guid: 806a978c6f323b24086648a78ee1db8a, type: 3}
+  bossPosterSprites:
+  - {fileID: -3195025027036443042, guid: b1e38d91bdc3a964a94f00a9227b155d, type: 3}
+  - {fileID: 8421030241005463712, guid: 0f7f42c15d5aef24897d77922aa22a1b, type: 3}
+  - {fileID: -2908394325612674201, guid: 247f5b5771d33ca42837a1207014b45c, type: 3}
+  - {fileID: 1024864790835108461, guid: e10dc997f9544fc469b87aa5091b6e27, type: 3}
+  - {fileID: 1523339352203201270, guid: f508e77f5057e244389da17bfffce0a8, type: 3}
+  - {fileID: 880770195640975263, guid: 149d38501c0db7543a5603df10f0620b, type: 3}
+  - {fileID: -7920017714066496918, guid: 6349c3859ceadc74fbcb622f863ec78e, type: 3}
+  - {fileID: 4905312629240115431, guid: a80dfee71abe2bc479d1aebdd7256478, type: 3}
+  - {fileID: 1479579688154358615, guid: a0274c61e80adbe43814ae8b380200a3, type: 3}
+  - {fileID: -6155868271843527314, guid: 191fa377575ecec4ba32cb660c376b14, type: 3}

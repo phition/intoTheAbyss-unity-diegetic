@@ -1,0 +1,4175 @@
+fileFormatVersion: 2
+guid: e375ff95ec0b4a942bfbc07b5d54a32a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9209129039748434483
+    second: blizzard_storm_0
+  - first:
+      213: -8869743752425554357
+    second: blizzard_storm_1
+  - first:
+      213: -5950958344540494912
+    second: blizzard_storm_2
+  - first:
+      213: 1483298306741394906
+    second: blizzard_storm_3
+  - first:
+      213: -9200163686365496434
+    second: blizzard_storm_4
+  - first:
+      213: 6955860323685760989
+    second: blizzard_storm_5
+  - first:
+      213: -1306217026342255499
+    second: blizzard_storm_6
+  - first:
+      213: 4573859766632193410
+    second: blizzard_storm_7
+  - first:
+      213: -5839488061104112468
+    second: blizzard_storm_8
+  - first:
+      213: 2494818386074176057
+    second: blizzard_storm_9
+  - first:
+      213: 1010795129793451446
+    second: blizzard_storm_10
+  - first:
+      213: 6803311976830804982
+    second: blizzard_storm_11
+  - first:
+      213: 53462188232680449
+    second: blizzard_storm_12
+  - first:
+      213: -1900571317881105688
+    second: blizzard_storm_13
+  - first:
+      213: 2604837522671839277
+    second: blizzard_storm_14
+  - first:
+      213: -9094146895365756799
+    second: blizzard_storm_15
+  - first:
+      213: -1967429713014570802
+    second: blizzard_storm_16
+  - first:
+      213: -3724130573237188074
+    second: blizzard_storm_17
+  - first:
+      213: 1825928675054811865
+    second: blizzard_storm_18
+  - first:
+      213: -8249521034362291240
+    second: blizzard_storm_19
+  - first:
+      213: -6952140662461386524
+    second: blizzard_storm_20
+  - first:
+      213: 6364430358858210759
+    second: blizzard_storm_21
+  - first:
+      213: -1393033959837151862
+    second: blizzard_storm_22
+  - first:
+      213: -2823062317586039409
+    second: blizzard_storm_23
+  - first:
+      213: 9053795403409123339
+    second: blizzard_storm_24
+  - first:
+      213: 2619562458614982951
+    second: blizzard_storm_25
+  - first:
+      213: 4302183341396332290
+    second: blizzard_storm_26
+  - first:
+      213: -8139466755399851596
+    second: blizzard_storm_27
+  - first:
+      213: -8390761198725810439
+    second: blizzard_storm_28
+  - first:
+      213: -644437264823450908
+    second: blizzard_storm_29
+  - first:
+      213: -3176573708584322426
+    second: blizzard_storm_30
+  - first:
+      213: 1795083148601109170
+    second: blizzard_storm_31
+  - first:
+      213: 3903042953968216426
+    second: blizzard_storm_32
+  - first:
+      213: 8167967170804833353
+    second: blizzard_storm_33
+  - first:
+      213: -7092836022288426971
+    second: blizzard_storm_34
+  - first:
+      213: -1743741983756944442
+    second: blizzard_storm_35
+  - first:
+      213: 8037151974698184576
+    second: blizzard_storm_36
+  - first:
+      213: -6524798531391895137
+    second: blizzard_storm_37
+  - first:
+      213: -5085266086874852127
+    second: blizzard_storm_38
+  - first:
+      213: -366483676673854357
+    second: blizzard_storm_39
+  - first:
+      213: 4413700579226383777
+    second: blizzard_storm_40
+  - first:
+      213: -3049938672576565754
+    second: blizzard_storm_41
+  - first:
+      213: -5544866362058158616
+    second: blizzard_storm_42
+  - first:
+      213: -2061211045161606394
+    second: blizzard_storm_43
+  - first:
+      213: 398923895594281901
+    second: blizzard_storm_44
+  - first:
+      213: -3923297426989994310
+    second: blizzard_storm_45
+  - first:
+      213: -37960046209188866
+    second: blizzard_storm_46
+  - first:
+      213: -481438941722963556
+    second: blizzard_storm_47
+  - first:
+      213: 5239681316161642335
+    second: blizzard_storm_48
+  - first:
+      213: 5882095516516537935
+    second: blizzard_storm_49
+  - first:
+      213: -7361420196664208545
+    second: blizzard_storm_50
+  - first:
+      213: 6207313015902178457
+    second: blizzard_storm_51
+  - first:
+      213: -6342340321622455111
+    second: blizzard_storm_52
+  - first:
+      213: -2698843552219323187
+    second: blizzard_storm_53
+  - first:
+      213: 166481905428540463
+    second: blizzard_storm_54
+  - first:
+      213: 7878959676104009695
+    second: blizzard_storm_55
+  - first:
+      213: -3449785029730617802
+    second: blizzard_storm_56
+  - first:
+      213: -3948902710268069151
+    second: blizzard_storm_57
+  - first:
+      213: 461996601466896924
+    second: blizzard_storm_58
+  - first:
+      213: 3965272343115290056
+    second: blizzard_storm_59
+  - first:
+      213: 4562210099698446562
+    second: blizzard_storm_60
+  - first:
+      213: 8065456006836618398
+    second: blizzard_storm_61
+  - first:
+      213: -5919257598523913015
+    second: blizzard_storm_62
+  - first:
+      213: -1370044844489976660
+    second: blizzard_storm_63
+  - first:
+      213: -8000134797229265476
+    second: blizzard_storm_64
+  - first:
+      213: 8630801765064311563
+    second: blizzard_storm_65
+  - first:
+      213: -540298342440717783
+    second: blizzard_storm_66
+  - first:
+      213: -8326419096731328848
+    second: blizzard_storm_67
+  - first:
+      213: -3791165335845399433
+    second: blizzard_storm_68
+  - first:
+      213: 2665225878545137448
+    second: blizzard_storm_69
+  - first:
+      213: -5458606661663667080
+    second: blizzard_storm_70
+  - first:
+      213: 3316533948385623458
+    second: blizzard_storm_71
+  - first:
+      213: -6109421938710267778
+    second: blizzard_storm_72
+  - first:
+      213: 7028007113126251244
+    second: blizzard_storm_73
+  - first:
+      213: 5203276584217025435
+    second: blizzard_storm_74
+  - first:
+      213: -9026032227445826105
+    second: blizzard_storm_75
+  - first:
+      213: 7575636209980760533
+    second: blizzard_storm_76
+  - first:
+      213: -7560142790728653592
+    second: blizzard_storm_77
+  - first:
+      213: 1827074501525586666
+    second: blizzard_storm_78
+  - first:
+      213: 2076799650081142742
+    second: blizzard_storm_79
+  - first:
+      213: 4217530376865811862
+    second: blizzard_storm_80
+  - first:
+      213: -3442842357451184694
+    second: blizzard_storm_81
+  - first:
+      213: 2693637100237332419
+    second: blizzard_storm_82
+  - first:
+      213: 290399761391182144
+    second: blizzard_storm_83
+  - first:
+      213: 2397035213972000074
+    second: blizzard_storm_84
+  - first:
+      213: 6752157395714824225
+    second: blizzard_storm_85
+  - first:
+      213: 2355896269424906848
+    second: blizzard_storm_86
+  - first:
+      213: 2895593040238809779
+    second: blizzard_storm_87
+  - first:
+      213: -8681811572323045488
+    second: blizzard_storm_88
+  - first:
+      213: 5397827342670875706
+    second: blizzard_storm_89
+  - first:
+      213: -3644354744439679256
+    second: blizzard_storm_90
+  - first:
+      213: -8867250482375556607
+    second: blizzard_storm_91
+  - first:
+      213: 366154024326077098
+    second: blizzard_storm_92
+  - first:
+      213: -1037714548545686317
+    second: blizzard_storm_93
+  - first:
+      213: 6227889996676531251
+    second: blizzard_storm_94
+  - first:
+      213: 5559255552614549515
+    second: blizzard_storm_95
+  - first:
+      213: -5085953448329779850
+    second: blizzard_storm_96
+  - first:
+      213: 2142066793139799979
+    second: blizzard_storm_97
+  - first:
+      213: 5915068264902816453
+    second: blizzard_storm_98
+  - first:
+      213: -5015407634122591686
+    second: blizzard_storm_99
+  - first:
+      213: -72431425829872569
+    second: blizzard_storm_100
+  - first:
+      213: -1227004881994276007
+    second: blizzard_storm_101
+  - first:
+      213: -3357098470911497982
+    second: blizzard_storm_102
+  - first:
+      213: -8670255328369804337
+    second: blizzard_storm_103
+  - first:
+      213: -3043080390796702504
+    second: blizzard_storm_104
+  - first:
+      213: -3883348586234656734
+    second: blizzard_storm_105
+  - first:
+      213: -7991492934831838749
+    second: blizzard_storm_106
+  - first:
+      213: -7948101052487640399
+    second: blizzard_storm_107
+  - first:
+      213: -6087699262078751628
+    second: blizzard_storm_108
+  - first:
+      213: 2865983199232721970
+    second: blizzard_storm_109
+  - first:
+      213: 1053524909231582474
+    second: blizzard_storm_110
+  - first:
+      213: 977992712996057477
+    second: blizzard_storm_111
+  - first:
+      213: 8460866035417214012
+    second: blizzard_storm_112
+  - first:
+      213: 2878502515557257459
+    second: blizzard_storm_113
+  - first:
+      213: -3142712124968692354
+    second: blizzard_storm_114
+  - first:
+      213: -3737623657312960928
+    second: blizzard_storm_115
+  - first:
+      213: -2345521508002942616
+    second: blizzard_storm_116
+  - first:
+      213: -8458009288376196535
+    second: blizzard_storm_117
+  - first:
+      213: 3599862828216599827
+    second: blizzard_storm_118
+  - first:
+      213: 8457832496472112255
+    second: blizzard_storm_119
+  - first:
+      213: -2433205193656022698
+    second: blizzard_storm_120
+  - first:
+      213: 3305202980441903441
+    second: blizzard_storm_121
+  - first:
+      213: -3887518966362633710
+    second: blizzard_storm_122
+  - first:
+      213: -1259762147238464249
+    second: blizzard_storm_123
+  - first:
+      213: 3218876363295508141
+    second: blizzard_storm_124
+  - first:
+      213: -1648042382745350707
+    second: blizzard_storm_125
+  - first:
+      213: -1554270369007801546
+    second: blizzard_storm_126
+  - first:
+      213: 662171684289558892
+    second: blizzard_storm_127
+  - first:
+      213: -5621927494389567947
+    second: blizzard_storm_128
+  - first:
+      213: -6004397595883644772
+    second: blizzard_storm_129
+  - first:
+      213: -1089658906547093660
+    second: blizzard_storm_130
+  - first:
+      213: -6126492429630369943
+    second: blizzard_storm_131
+  - first:
+      213: -3299780366639438446
+    second: blizzard_storm_132
+  - first:
+      213: 5678448663442885316
+    second: blizzard_storm_133
+  - first:
+      213: 4614735018631375332
+    second: blizzard_storm_134
+  - first:
+      213: -817349268983953824
+    second: blizzard_storm_135
+  - first:
+      213: -7701709097462625554
+    second: blizzard_storm_136
+  - first:
+      213: -7639905665507776844
+    second: blizzard_storm_137
+  - first:
+      213: -2466136770753141013
+    second: blizzard_storm_138
+  - first:
+      213: 4782838822839459188
+    second: blizzard_storm_139
+  - first:
+      213: -527858373178031290
+    second: blizzard_storm_140
+  - first:
+      213: -1429622670167555676
+    second: blizzard_storm_141
+  - first:
+      213: 3731452421024768277
+    second: blizzard_storm_142
+  - first:
+      213: -2868920853695580874
+    second: blizzard_storm_143
+  - first:
+      213: -8904308260877531218
+    second: blizzard_storm_144
+  - first:
+      213: 2951002256589115517
+    second: blizzard_storm_145
+  - first:
+      213: 1916318247936283624
+    second: blizzard_storm_146
+  - first:
+      213: -8191097915187342967
+    second: blizzard_storm_147
+  - first:
+      213: -749656728556676369
+    second: blizzard_storm_148
+  - first:
+      213: 8531086648787551909
+    second: blizzard_storm_149
+  - first:
+      213: 5245224429382664749
+    second: blizzard_storm_150
+  - first:
+      213: 4979064824413888267
+    second: blizzard_storm_151
+  - first:
+      213: -5378124399527871200
+    second: blizzard_storm_152
+  - first:
+      213: -8178978290187537165
+    second: blizzard_storm_153
+  - first:
+      213: 3405571553163684584
+    second: blizzard_storm_154
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blizzard_storm_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 906
+        width: 77
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc57f0f2ee9923080800000000000000
+      internalID: -9209129039748434483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 906
+        width: 77
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e3fe31d0758e480800000000000000
+      internalID: -8869743752425554357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 906
+        width: 77
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c364884ae2f96da0800000000000000
+      internalID: -5950958344540494912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_3
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 907
+        width: 77
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add524d73fbb59410800000000000000
+      internalID: 1483298306741394906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_4
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 908
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b7cbe2fd3725080800000000000000
+      internalID: -9200163686365496434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_5
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 907
+        width: 77
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddff5845c1e288060800000000000000
+      internalID: 6955860323685760989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 907
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5748d4109826fdde0800000000000000
+      internalID: -1306217026342255499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_7
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 907
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d1092793d997f30800000000000000
+      internalID: 4573859766632193410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_8
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 907
+        width: 78
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac31cf1c88f5fea0800000000000000
+      internalID: -5839488061104112468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_9
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 907
+        width: 78
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a8011aa106f9220800000000000000
+      internalID: 2494818386074176057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_10
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 962
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5980ca0d0170e00800000000000000
+      internalID: 1010795129793451446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_11
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 807
+        width: 78
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3292b82383a6e50800000000000000
+      internalID: 6803311976830804982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_12
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 807
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1042682b39fedb000800000000000000
+      internalID: 53462188232680449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_13
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 806
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2966fb470df95e0800000000000000
+      internalID: -1900571317881105688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_14
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 806
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28a6740ded362420800000000000000
+      internalID: 2604837522671839277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_15
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 806
+        width: 80
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188a08ed4991bc180800000000000000
+      internalID: -9094146895365756799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_16
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 806
+        width: 80
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0c733991942b4e0800000000000000
+      internalID: -1967429713014570802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_17
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 812
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a860599fa315cc0800000000000000
+      internalID: -3724130573237188074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_18
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 809
+        width: 40
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da77dda470075910800000000000000
+      internalID: 1825928675054811865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_19
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 812
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbf8bbb350d38d80800000000000000
+      internalID: -8249521034362291240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_20
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 859
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0b079c6e8058f90800000000000000
+      internalID: -6952140662461386524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_21
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 809
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd9471f0bff25850800000000000000
+      internalID: 6364430358858210759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_22
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 812
+        width: 37
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dc9df7ef2faace0800000000000000
+      internalID: -1393033959837151862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_23
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 859
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d3e7587c772d8d0800000000000000
+      internalID: -2823062317586039409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_24
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 809
+        width: 44
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08e34943fa85ad70800000000000000
+      internalID: 9053795403409123339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_25
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 859
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729e1b45d2e8a5420800000000000000
+      internalID: 2619562458614982951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_26
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 809
+        width: 43
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f088e74fc64bb30800000000000000
+      internalID: 4302183341396332290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_27
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 812
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b16a475c1eca0f80800000000000000
+      internalID: -8139466755399851596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_28
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 760
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f631da55270e8b80800000000000000
+      internalID: -8390761198725810439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_29
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 709
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e28c26d8bf7e07f0800000000000000
+      internalID: -644437264823450908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_30
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 760
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a7cf0da0b8ae3d0800000000000000
+      internalID: -3176573708584322426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_31
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 709
+        width: 43
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2baa8a6ec9a69e810800000000000000
+      internalID: 1795083148601109170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_32
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 761
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69ed5e23e46a2630800000000000000
+      internalID: 3903042953968216426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_33
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 709
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cdfd8bdd27a5170800000000000000
+      internalID: 8167967170804833353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_34
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 756
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5285769973f219d90800000000000000
+      internalID: -7092836022288426971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_35
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 709
+        width: 45
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb7b3e87ebfcc7e0800000000000000
+      internalID: -1743741983756944442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_36
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 759
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fe6b96323b98f60800000000000000
+      internalID: 8037151974698184576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_37
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 709
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9945693e424375a0800000000000000
+      internalID: -6524798531391895137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_38
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 756
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4db77df618d69b0800000000000000
+      internalID: -5085266086874852127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_39
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 710
+        width: 44
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6430eba90df9eaf0800000000000000
+      internalID: -366483676673854357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_40
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 711
+        width: 35
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a579b1ca4d904d30800000000000000
+      internalID: 4413700579226383777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_41
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 710
+        width: 46
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ee852cfe07ca5d0800000000000000
+      internalID: -3049938672576565754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_42
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 711
+        width: 33
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edc282fb6dac03b0800000000000000
+      internalID: -5544866362058158616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_43
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 763
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603e706a97b1563e0800000000000000
+      internalID: -2061211045161606394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_44
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 710
+        width: 45
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabef416b23498500800000000000000
+      internalID: 398923895594281901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_45
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 711
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeae04d6c5ad89c0800000000000000
+      internalID: -3923297426989994310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_46
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 763
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb3b020a83297ff0800000000000000
+      internalID: -37960046209188866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_47
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 711
+        width: 46
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91109155d59159f0800000000000000
+      internalID: -481438941722963556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_48
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 711
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fd012656617b840800000000000000
+      internalID: 5239681316161642335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_49
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 763
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46d2e425b661a150800000000000000
+      internalID: 5882095516516537935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_50
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 711
+        width: 44
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f539177655bf6d990800000000000000
+      internalID: -7361420196664208545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_51
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 711
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c028adc4ec42650800000000000000
+      internalID: 6207313015902178457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_52
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 711
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc8e05a41b7bf7a0800000000000000
+      internalID: -6342340321622455111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_53
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 712
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc42d9d9618cb8ad0800000000000000
+      internalID: -2698843552219323187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_54
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 712
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c299239667f4200800000000000000
+      internalID: 166481905428540463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_55
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 749
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd76ec5b410b75d60800000000000000
+      internalID: 7878959676104009695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_56
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 711
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636327f0bc6ef10d0800000000000000
+      internalID: -3449785029730617802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_57
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 747
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eaf4ed38eda239c0800000000000000
+      internalID: -3948902710268069151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_58
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 751
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c124fd51677596600800000000000000
+      internalID: 461996601466896924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_59
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 711
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c55119ef2a770730800000000000000
+      internalID: 3965272343115290056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_60
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 751
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0b93ff9e9305f30800000000000000
+      internalID: 4562210099698446562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_61
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 748
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94890f61814eef60800000000000000
+      internalID: 8065456006836618398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_62
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 749
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc43f163929adda0800000000000000
+      internalID: -5919257598523913015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_63
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 750
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4d1d5097f9cfce0800000000000000
+      internalID: -1370044844489976660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_64
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 737
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd68e7d9cfc9f090800000000000000
+      internalID: -8000134797229265476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_65
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 731
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0309753a74c6c770800000000000000
+      internalID: 8630801765064311563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_66
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 718
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922b61a25897088f0800000000000000
+      internalID: -540298342440717783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_67
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 611
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bedc4062fd927c80800000000000000
+      internalID: -8326419096731328848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_68
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 663
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7741928a633136bc0800000000000000
+      internalID: -3791165335845399433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_69
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 611
+        width: 45
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f7cd8c0d8ccf420800000000000000
+      internalID: 2665225878545137448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_70
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 610
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cc4f289222f34b0800000000000000
+      internalID: -5458606661663667080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_71
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 663
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad7c07ed02b60e20800000000000000
+      internalID: 3316533948385623458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_72
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 610
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e783238ad19f63ba0800000000000000
+      internalID: -6109421938710267778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_73
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 662
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea0fc0cb3f788160800000000000000
+      internalID: 7028007113126251244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_74
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 611
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b1d563c70c53840800000000000000
+      internalID: 5203276584217025435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_75
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 610
+        width: 77
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd1dd7d2871db280800000000000000
+      internalID: -9026032227445826105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_76
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 611
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d16d7bdef0122960800000000000000
+      internalID: 7575636209980760533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_77
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 611
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4636bef2af41790800000000000000
+      internalID: -7560142790728653592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_78
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 614
+        width: 76
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae24b9134921b5910800000000000000
+      internalID: 1827074501525586666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_79
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 611
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7fdb4474642dc10800000000000000
+      internalID: 2076799650081142742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_80
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 616
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d8186488da78a30800000000000000
+      internalID: 4217530376865811862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_81
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 611
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5247aed119830d0800000000000000
+      internalID: -3442842357451184694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_82
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 546
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf9571dba8b16520800000000000000
+      internalID: 2693637100237332419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_83
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 555
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041649c5b05b70400800000000000000
+      internalID: 290399761391182144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_84
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 518
+        width: 39
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d47eab3daf34120800000000000000
+      internalID: 2397035213972000074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_85
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 515
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128db1f706b74bd50800000000000000
+      internalID: 6752157395714824225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_86
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 546
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0625dbacc23d1b020800000000000000
+      internalID: 2355896269424906848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_87
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 514
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2178157863f2820800000000000000
+      internalID: 2895593040238809779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_88
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 547
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f2fc88f52048780800000000000000
+      internalID: -8681811572323045488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_89
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 513
+        width: 75
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cc9c68e5fe8ea40800000000000000
+      internalID: 5397827342670875706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_90
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 513
+        width: 75
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6d9262ba6ac6dc0800000000000000
+      internalID: -3644354744439679256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_91
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 558
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102089fbaa231f480800000000000000
+      internalID: -8867250482375556607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_92
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 512
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa19092527d41500800000000000000
+      internalID: 366154024326077098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_93
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 558
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4fdabbd1c4991f0800000000000000
+      internalID: -1037714548545686317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_94
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 512
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3340d1884f8ed6650800000000000000
+      internalID: 6227889996676531251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_95
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 559
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08453d8871762d40800000000000000
+      internalID: 5559255552614549515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_96
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 511
+        width: 75
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675612809401b69b0800000000000000
+      internalID: -5085953448329779850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_97
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 559
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7024236662abd10800000000000000
+      internalID: 2142066793139799979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_98
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 511
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2f7bf5f3b861250800000000000000
+      internalID: 5915068264902816453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_99
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 560
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32375c5451b56ab0800000000000000
+      internalID: -5015407634122591686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_100
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 514
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cd5d0800caefef0800000000000000
+      internalID: -72431425829872569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_101
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 515
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953af0f8f8dc8fee0800000000000000
+      internalID: -1227004881994276007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_102
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 414
+        width: 74
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20920553ab03961d0800000000000000
+      internalID: -3357098470911497982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_103
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 461
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb749047b01da780800000000000000
+      internalID: -8670255328369804337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_104
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 413
+        width: 74
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc0b9be18ec4c5d0800000000000000
+      internalID: -3043080390796702504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_105
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 461
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228c77229039b1ac0800000000000000
+      internalID: -3883348586234656734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_106
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 413
+        width: 73
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9ed4a3483881190800000000000000
+      internalID: -7991492934831838749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_107
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 462
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bad09f143ca2b190800000000000000
+      internalID: -7948101052487640399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_108
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 413
+        width: 75
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c636076c5248ba0800000000000000
+      internalID: -6087699262078751628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_109
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 462
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234018af88406c720800000000000000
+      internalID: 2865983199232721970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_110
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 463
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d26c8b25fde9e00800000000000000
+      internalID: 1053524909231582474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_111
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 418
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581fc0bd037829d00800000000000000
+      internalID: 977992712996057477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_112
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 412
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ce535e4d80b6570800000000000000
+      internalID: 8460866035417214012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_113
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 463
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0dbd479ce72f720800000000000000
+      internalID: 2878502515557257459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_114
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 418
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e759def19f7d264d0800000000000000
+      internalID: -3142712124968692354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_115
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 412
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06eb3c1261b412cc0800000000000000
+      internalID: -3737623657312960928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_116
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 463
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86132769d98037fd0800000000000000
+      internalID: -2345521508002942616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_117
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 418
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942e16b5d5d1f9a80800000000000000
+      internalID: -8458009288376196535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_118
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 412
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315cbfb5b2845f130800000000000000
+      internalID: 3599862828216599827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_119
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 412
+        width: 76
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cb9f118d1406570800000000000000
+      internalID: 8457832496472112255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_120
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 412
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6594f7e94c48b3ed0800000000000000
+      internalID: -2433205193656022698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_121
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 412
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1515dc759907edd20800000000000000
+      internalID: 3305202980441903441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_122
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 448
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a8c58d812cc0ac0800000000000000
+      internalID: -3887518966362633710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_123
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 438
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7053e58600d648ee0800000000000000
+      internalID: -1259762147238464249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_124
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 425
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da641228ffebbac20800000000000000
+      internalID: 3218876363295508141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_125
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 425
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdcca14f2af029e0800000000000000
+      internalID: -1648042382745350707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_126
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 311
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bef52955f1e6ae0800000000000000
+      internalID: -1554270369007801546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_127
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 311
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69b66673a1803900800000000000000
+      internalID: 662171684289558892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_128
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 312
+        width: 76
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e68e7eab6eaf1b0800000000000000
+      internalID: -5621927494389567947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_129
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 312
+        width: 76
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98552ff2381caca0800000000000000
+      internalID: -6004397595883644772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_130
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 359
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f7bec6ff0c0e0f0800000000000000
+      internalID: -1089658906547093660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_131
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 311
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f03c448935afaa0800000000000000
+      internalID: -6126492429630369943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_132
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 310
+        width: 78
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295e5a15d33d432d0800000000000000
+      internalID: -3299780366639438446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_133
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 311
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca0ec349f6edce40800000000000000
+      internalID: 5678448663442885316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_134
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 310
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9241eac05da0040800000000000000
+      internalID: 4614735018631375332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_135
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 310
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06649cc9b2138a4f0800000000000000
+      internalID: -817349268983953824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_136
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 309
+        width: 79
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea885a91680e1590800000000000000
+      internalID: -7701709097462625554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_137
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 311
+        width: 32
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b62ae1764a99f590800000000000000
+      internalID: -7639905665507776844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_138
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 309
+        width: 58
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6eab35ca586cdd0800000000000000
+      internalID: -2466136770753141013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_139
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 209
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d1b4d919e006240800000000000000
+      internalID: 4782838822839459188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_140
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 208
+        width: 79
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64302073b9baca8f0800000000000000
+      internalID: -527858373178031290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 208
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a141d581c5f82ce0800000000000000
+      internalID: -1429622670167555676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_142
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 208
+        width: 79
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511e373f438c8c330800000000000000
+      internalID: 3731452421024768277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_143
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 208
+        width: 79
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635b3ca0fab8f28d0800000000000000
+      internalID: -2868920853695580874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_144
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 207
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea781d350da8d6480800000000000000
+      internalID: -8904308260877531218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_145
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 208
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70de53dae014f820800000000000000
+      internalID: 2951002256589115517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_146
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 207
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e357dc1b41289a10800000000000000
+      internalID: 1916318247936283624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_147
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 207
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981d0dc28df535e80800000000000000
+      internalID: -8191097915187342967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_148
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 207
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fead5ee5d2fa895f0800000000000000
+      internalID: -749656728556676369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_149
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 107
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a64f018b12846670800000000000000
+      internalID: 8531086648787551909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_150
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 107
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d220e8004d7cac840800000000000000
+      internalID: 5245224429382664749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_151
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 107
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f15dcd311391540800000000000000
+      internalID: 4979064824413888267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_152
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 107
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02db7486a501d55b0800000000000000
+      internalID: -5378124399527871200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_153
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 106
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f47db3449e6e7e80800000000000000
+      internalID: -8178978290187537165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_storm_154
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 106
+        width: 77
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2f7bb845034f20800000000000000
+      internalID: 3405571553163684584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blizzard_storm_0: -9209129039748434483
+      blizzard_storm_1: -8869743752425554357
+      blizzard_storm_10: 1010795129793451446
+      blizzard_storm_100: -72431425829872569
+      blizzard_storm_101: -1227004881994276007
+      blizzard_storm_102: -3357098470911497982
+      blizzard_storm_103: -8670255328369804337
+      blizzard_storm_104: -3043080390796702504
+      blizzard_storm_105: -3883348586234656734
+      blizzard_storm_106: -7991492934831838749
+      blizzard_storm_107: -7948101052487640399
+      blizzard_storm_108: -6087699262078751628
+      blizzard_storm_109: 2865983199232721970
+      blizzard_storm_11: 6803311976830804982
+      blizzard_storm_110: 1053524909231582474
+      blizzard_storm_111: 977992712996057477
+      blizzard_storm_112: 8460866035417214012
+      blizzard_storm_113: 2878502515557257459
+      blizzard_storm_114: -3142712124968692354
+      blizzard_storm_115: -3737623657312960928
+      blizzard_storm_116: -2345521508002942616
+      blizzard_storm_117: -8458009288376196535
+      blizzard_storm_118: 3599862828216599827
+      blizzard_storm_119: 8457832496472112255
+      blizzard_storm_12: 53462188232680449
+      blizzard_storm_120: -2433205193656022698
+      blizzard_storm_121: 3305202980441903441
+      blizzard_storm_122: -3887518966362633710
+      blizzard_storm_123: -1259762147238464249
+      blizzard_storm_124: 3218876363295508141
+      blizzard_storm_125: -1648042382745350707
+      blizzard_storm_126: -1554270369007801546
+      blizzard_storm_127: 662171684289558892
+      blizzard_storm_128: -5621927494389567947
+      blizzard_storm_129: -6004397595883644772
+      blizzard_storm_13: -1900571317881105688
+      blizzard_storm_130: -1089658906547093660
+      blizzard_storm_131: -6126492429630369943
+      blizzard_storm_132: -3299780366639438446
+      blizzard_storm_133: 5678448663442885316
+      blizzard_storm_134: 4614735018631375332
+      blizzard_storm_135: -817349268983953824
+      blizzard_storm_136: -7701709097462625554
+      blizzard_storm_137: -7639905665507776844
+      blizzard_storm_138: -2466136770753141013
+      blizzard_storm_139: 4782838822839459188
+      blizzard_storm_14: 2604837522671839277
+      blizzard_storm_140: -527858373178031290
+      blizzard_storm_141: -1429622670167555676
+      blizzard_storm_142: 3731452421024768277
+      blizzard_storm_143: -2868920853695580874
+      blizzard_storm_144: -8904308260877531218
+      blizzard_storm_145: 2951002256589115517
+      blizzard_storm_146: 1916318247936283624
+      blizzard_storm_147: -8191097915187342967
+      blizzard_storm_148: -749656728556676369
+      blizzard_storm_149: 8531086648787551909
+      blizzard_storm_15: -9094146895365756799
+      blizzard_storm_150: 5245224429382664749
+      blizzard_storm_151: 4979064824413888267
+      blizzard_storm_152: -5378124399527871200
+      blizzard_storm_153: -8178978290187537165
+      blizzard_storm_154: 3405571553163684584
+      blizzard_storm_16: -1967429713014570802
+      blizzard_storm_17: -3724130573237188074
+      blizzard_storm_18: 1825928675054811865
+      blizzard_storm_19: -8249521034362291240
+      blizzard_storm_2: -5950958344540494912
+      blizzard_storm_20: -6952140662461386524
+      blizzard_storm_21: 6364430358858210759
+      blizzard_storm_22: -1393033959837151862
+      blizzard_storm_23: -2823062317586039409
+      blizzard_storm_24: 9053795403409123339
+      blizzard_storm_25: 2619562458614982951
+      blizzard_storm_26: 4302183341396332290
+      blizzard_storm_27: -8139466755399851596
+      blizzard_storm_28: -8390761198725810439
+      blizzard_storm_29: -644437264823450908
+      blizzard_storm_3: 1483298306741394906
+      blizzard_storm_30: -3176573708584322426
+      blizzard_storm_31: 1795083148601109170
+      blizzard_storm_32: 3903042953968216426
+      blizzard_storm_33: 8167967170804833353
+      blizzard_storm_34: -7092836022288426971
+      blizzard_storm_35: -1743741983756944442
+      blizzard_storm_36: 8037151974698184576
+      blizzard_storm_37: -6524798531391895137
+      blizzard_storm_38: -5085266086874852127
+      blizzard_storm_39: -366483676673854357
+      blizzard_storm_4: -9200163686365496434
+      blizzard_storm_40: 4413700579226383777
+      blizzard_storm_41: -3049938672576565754
+      blizzard_storm_42: -5544866362058158616
+      blizzard_storm_43: -2061211045161606394
+      blizzard_storm_44: 398923895594281901
+      blizzard_storm_45: -3923297426989994310
+      blizzard_storm_46: -37960046209188866
+      blizzard_storm_47: -481438941722963556
+      blizzard_storm_48: 5239681316161642335
+      blizzard_storm_49: 5882095516516537935
+      blizzard_storm_5: 6955860323685760989
+      blizzard_storm_50: -7361420196664208545
+      blizzard_storm_51: 6207313015902178457
+      blizzard_storm_52: -6342340321622455111
+      blizzard_storm_53: -2698843552219323187
+      blizzard_storm_54: 166481905428540463
+      blizzard_storm_55: 7878959676104009695
+      blizzard_storm_56: -3449785029730617802
+      blizzard_storm_57: -3948902710268069151
+      blizzard_storm_58: 461996601466896924
+      blizzard_storm_59: 3965272343115290056
+      blizzard_storm_6: -1306217026342255499
+      blizzard_storm_60: 4562210099698446562
+      blizzard_storm_61: 8065456006836618398
+      blizzard_storm_62: -5919257598523913015
+      blizzard_storm_63: -1370044844489976660
+      blizzard_storm_64: -8000134797229265476
+      blizzard_storm_65: 8630801765064311563
+      blizzard_storm_66: -540298342440717783
+      blizzard_storm_67: -8326419096731328848
+      blizzard_storm_68: -3791165335845399433
+      blizzard_storm_69: 2665225878545137448
+      blizzard_storm_7: 4573859766632193410
+      blizzard_storm_70: -5458606661663667080
+      blizzard_storm_71: 3316533948385623458
+      blizzard_storm_72: -6109421938710267778
+      blizzard_storm_73: 7028007113126251244
+      blizzard_storm_74: 5203276584217025435
+      blizzard_storm_75: -9026032227445826105
+      blizzard_storm_76: 7575636209980760533
+      blizzard_storm_77: -7560142790728653592
+      blizzard_storm_78: 1827074501525586666
+      blizzard_storm_79: 2076799650081142742
+      blizzard_storm_8: -5839488061104112468
+      blizzard_storm_80: 4217530376865811862
+      blizzard_storm_81: -3442842357451184694
+      blizzard_storm_82: 2693637100237332419
+      blizzard_storm_83: 290399761391182144
+      blizzard_storm_84: 2397035213972000074
+      blizzard_storm_85: 6752157395714824225
+      blizzard_storm_86: 2355896269424906848
+      blizzard_storm_87: 2895593040238809779
+      blizzard_storm_88: -8681811572323045488
+      blizzard_storm_89: 5397827342670875706
+      blizzard_storm_9: 2494818386074176057
+      blizzard_storm_90: -3644354744439679256
+      blizzard_storm_91: -8867250482375556607
+      blizzard_storm_92: 366154024326077098
+      blizzard_storm_93: -1037714548545686317
+      blizzard_storm_94: 6227889996676531251
+      blizzard_storm_95: 5559255552614549515
+      blizzard_storm_96: -5085953448329779850
+      blizzard_storm_97: 2142066793139799979
+      blizzard_storm_98: 5915068264902816453
+      blizzard_storm_99: -5015407634122591686
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

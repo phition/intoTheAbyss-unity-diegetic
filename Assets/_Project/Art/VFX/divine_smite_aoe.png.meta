@@ -1,0 +1,3161 @@
+fileFormatVersion: 2
+guid: 901539b9d4478624e8aafb7aca133b47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9029021695981104184
+    second: divine_smite_aoe_0
+  - first:
+      213: 437092153021132359
+    second: divine_smite_aoe_1
+  - first:
+      213: -8187017378735117471
+    second: divine_smite_aoe_2
+  - first:
+      213: 3828929960758573242
+    second: divine_smite_aoe_3
+  - first:
+      213: -97663257234913182
+    second: divine_smite_aoe_4
+  - first:
+      213: 2331528086094372713
+    second: divine_smite_aoe_5
+  - first:
+      213: -2566915111316253639
+    second: divine_smite_aoe_6
+  - first:
+      213: 1379523416444448126
+    second: divine_smite_aoe_7
+  - first:
+      213: -5022203668805877506
+    second: divine_smite_aoe_8
+  - first:
+      213: -7182856442157381231
+    second: divine_smite_aoe_9
+  - first:
+      213: -3225229858933038092
+    second: divine_smite_aoe_10
+  - first:
+      213: -8083595152213941479
+    second: divine_smite_aoe_11
+  - first:
+      213: -2625077399211573845
+    second: divine_smite_aoe_12
+  - first:
+      213: 5146094895781636794
+    second: divine_smite_aoe_13
+  - first:
+      213: -1362945762189073645
+    second: divine_smite_aoe_14
+  - first:
+      213: -2198702109528676346
+    second: divine_smite_aoe_15
+  - first:
+      213: -5323758799093639664
+    second: divine_smite_aoe_16
+  - first:
+      213: 3798156060346329937
+    second: divine_smite_aoe_17
+  - first:
+      213: 3026487347280719642
+    second: divine_smite_aoe_18
+  - first:
+      213: 8415063641393573522
+    second: divine_smite_aoe_19
+  - first:
+      213: 9126705117678414479
+    second: divine_smite_aoe_20
+  - first:
+      213: 5044789268139735162
+    second: divine_smite_aoe_21
+  - first:
+      213: 5687364479316426183
+    second: divine_smite_aoe_22
+  - first:
+      213: 1410301319134290192
+    second: divine_smite_aoe_23
+  - first:
+      213: -8098494446411080838
+    second: divine_smite_aoe_24
+  - first:
+      213: 2882027666643126786
+    second: divine_smite_aoe_25
+  - first:
+      213: -5853994521309555448
+    second: divine_smite_aoe_26
+  - first:
+      213: -7033924654541936853
+    second: divine_smite_aoe_27
+  - first:
+      213: -4291249602209724056
+    second: divine_smite_aoe_28
+  - first:
+      213: 264668010844962594
+    second: divine_smite_aoe_29
+  - first:
+      213: -1674815809783892207
+    second: divine_smite_aoe_30
+  - first:
+      213: 43271369871423791
+    second: divine_smite_aoe_31
+  - first:
+      213: 747436080666930609
+    second: divine_smite_aoe_32
+  - first:
+      213: 3787453952892131001
+    second: divine_smite_aoe_33
+  - first:
+      213: -6825872931505073402
+    second: divine_smite_aoe_34
+  - first:
+      213: -1944348960290552773
+    second: divine_smite_aoe_35
+  - first:
+      213: 1295267426974369706
+    second: divine_smite_aoe_36
+  - first:
+      213: -4263611537205592438
+    second: divine_smite_aoe_37
+  - first:
+      213: 568914281093409298
+    second: divine_smite_aoe_38
+  - first:
+      213: -6894839339151348632
+    second: divine_smite_aoe_39
+  - first:
+      213: -325082563051876131
+    second: divine_smite_aoe_40
+  - first:
+      213: 7350569831418125330
+    second: divine_smite_aoe_41
+  - first:
+      213: 9121741741616879023
+    second: divine_smite_aoe_42
+  - first:
+      213: -7733502590153386159
+    second: divine_smite_aoe_43
+  - first:
+      213: 7077739021267532695
+    second: divine_smite_aoe_44
+  - first:
+      213: -2120137151653101402
+    second: divine_smite_aoe_45
+  - first:
+      213: -8285644187648218750
+    second: divine_smite_aoe_46
+  - first:
+      213: -1017464581054487735
+    second: divine_smite_aoe_47
+  - first:
+      213: -6754890219297559415
+    second: divine_smite_aoe_48
+  - first:
+      213: -5580002920817181919
+    second: divine_smite_aoe_49
+  - first:
+      213: 3177535003887157579
+    second: divine_smite_aoe_50
+  - first:
+      213: -3528971408384291716
+    second: divine_smite_aoe_51
+  - first:
+      213: 3040987610493698714
+    second: divine_smite_aoe_52
+  - first:
+      213: 4675839482114293525
+    second: divine_smite_aoe_53
+  - first:
+      213: 7691225788102109455
+    second: divine_smite_aoe_54
+  - first:
+      213: 8265452001800852629
+    second: divine_smite_aoe_55
+  - first:
+      213: -206042131992250223
+    second: divine_smite_aoe_56
+  - first:
+      213: -3739550353487712664
+    second: divine_smite_aoe_57
+  - first:
+      213: 2102490367732423025
+    second: divine_smite_aoe_58
+  - first:
+      213: -8276956154980013356
+    second: divine_smite_aoe_59
+  - first:
+      213: 6231365796577241582
+    second: divine_smite_aoe_60
+  - first:
+      213: -478398911739393470
+    second: divine_smite_aoe_61
+  - first:
+      213: -7674501077638101734
+    second: divine_smite_aoe_62
+  - first:
+      213: -8604935861672808503
+    second: divine_smite_aoe_63
+  - first:
+      213: 8694557232971346992
+    second: divine_smite_aoe_64
+  - first:
+      213: 2370116325294863472
+    second: divine_smite_aoe_65
+  - first:
+      213: 2919686051080974646
+    second: divine_smite_aoe_66
+  - first:
+      213: 2333708586400868961
+    second: divine_smite_aoe_67
+  - first:
+      213: -8406299131858790188
+    second: divine_smite_aoe_68
+  - first:
+      213: 7638971883311896863
+    second: divine_smite_aoe_69
+  - first:
+      213: 7278094675956959933
+    second: divine_smite_aoe_70
+  - first:
+      213: -5420344346115040886
+    second: divine_smite_aoe_71
+  - first:
+      213: 4727260822356763105
+    second: divine_smite_aoe_72
+  - first:
+      213: -1053072232747615334
+    second: divine_smite_aoe_73
+  - first:
+      213: -705241903134885212
+    second: divine_smite_aoe_74
+  - first:
+      213: -4662955467293667181
+    second: divine_smite_aoe_75
+  - first:
+      213: 1990564759003498869
+    second: divine_smite_aoe_76
+  - first:
+      213: 4033508119102078949
+    second: divine_smite_aoe_77
+  - first:
+      213: -527675017416811342
+    second: divine_smite_aoe_78
+  - first:
+      213: 3020458715646709799
+    second: divine_smite_aoe_79
+  - first:
+      213: 1303897480535156258
+    second: divine_smite_aoe_80
+  - first:
+      213: 1765976848309440257
+    second: divine_smite_aoe_81
+  - first:
+      213: -2330621171044124158
+    second: divine_smite_aoe_82
+  - first:
+      213: -8413920950468073149
+    second: divine_smite_aoe_83
+  - first:
+      213: -6718683705148008333
+    second: divine_smite_aoe_84
+  - first:
+      213: 2517509541236359324
+    second: divine_smite_aoe_85
+  - first:
+      213: 8866703735893836856
+    second: divine_smite_aoe_86
+  - first:
+      213: -7497157919797100912
+    second: divine_smite_aoe_87
+  - first:
+      213: 1970255940830836446
+    second: divine_smite_aoe_88
+  - first:
+      213: -3395240303584060092
+    second: divine_smite_aoe_89
+  - first:
+      213: -2530164987718762947
+    second: divine_smite_aoe_90
+  - first:
+      213: -1012323106257781705
+    second: divine_smite_aoe_91
+  - first:
+      213: 5688948063684025668
+    second: divine_smite_aoe_92
+  - first:
+      213: -4361806970678040754
+    second: divine_smite_aoe_93
+  - first:
+      213: 446437491099750048
+    second: divine_smite_aoe_94
+  - first:
+      213: -1403637344603575998
+    second: divine_smite_aoe_95
+  - first:
+      213: -5556021155798331309
+    second: divine_smite_aoe_96
+  - first:
+      213: -7595870933621221783
+    second: divine_smite_aoe_97
+  - first:
+      213: -5882003282274901690
+    second: divine_smite_aoe_98
+  - first:
+      213: -543689526300161921
+    second: divine_smite_aoe_99
+  - first:
+      213: -4844258957204066367
+    second: divine_smite_aoe_100
+  - first:
+      213: 1795981447949252060
+    second: divine_smite_aoe_101
+  - first:
+      213: -6412479363525841942
+    second: divine_smite_aoe_102
+  - first:
+      213: 3742236447037753695
+    second: divine_smite_aoe_103
+  - first:
+      213: 5508577110532674847
+    second: divine_smite_aoe_104
+  - first:
+      213: 4579920491246132301
+    second: divine_smite_aoe_105
+  - first:
+      213: 568489124099258974
+    second: divine_smite_aoe_106
+  - first:
+      213: -2328044616891188074
+    second: divine_smite_aoe_107
+  - first:
+      213: -1743086960879569523
+    second: divine_smite_aoe_108
+  - first:
+      213: 9089908257124152541
+    second: divine_smite_aoe_109
+  - first:
+      213: 1296752999571768595
+    second: divine_smite_aoe_110
+  - first:
+      213: -620566873025303026
+    second: divine_smite_aoe_111
+  - first:
+      213: 7246282209676392970
+    second: divine_smite_aoe_112
+  - first:
+      213: 8605204884880873815
+    second: divine_smite_aoe_113
+  - first:
+      213: 4231255393446125589
+    second: divine_smite_aoe_114
+  - first:
+      213: -3294387882684636539
+    second: divine_smite_aoe_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: divine_smite_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 102
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83caf3a05678d4d70800000000000000
+      internalID: 9029021695981104184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 91
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e6fe25ffcd01600800000000000000
+      internalID: 437092153021132359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 61
+        width: 16
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b2b8a121fd16e80800000000000000
+      internalID: -8187017378735117471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 19
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab87dd44387132530800000000000000
+      internalID: 3828929960758573242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 89
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268c7e4f8c705aef0800000000000000
+      internalID: -97663257234913182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 89
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f508bf0704b5020800000000000000
+      internalID: 2331528086094372713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 88
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934996d6e4c706cd0800000000000000
+      internalID: -2566915111316253639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 88
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d218cfc3d052310800000000000000
+      internalID: 1379523416444448126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 19
+        width: 64
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0892b3f5c8d4ab0800000000000000
+      internalID: -5022203668805877506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 25
+        width: 16
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199459c4f1e515c90800000000000000
+      internalID: -7182856442157381231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 6
+        width: 110
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f32053088ead33d0800000000000000
+      internalID: -3225229858933038092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 78
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913e73ca90d41df80800000000000000
+      internalID: -8083595152213941479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 78
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad7610830ad19bd0800000000000000
+      internalID: -2625077399211573845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 77
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abae383ea0a9a6740800000000000000
+      internalID: 5146094895781636794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 77
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313a89cec08d51de0800000000000000
+      internalID: -1362945762189073645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 85
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60824a2a414ac71e0800000000000000
+      internalID: -2198702109528676346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 74
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016d92624953e16b0800000000000000
+      internalID: -5323758799093639664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 74
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ba07a30d2c5b430800000000000000
+      internalID: 3798156060346329937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 85
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fa1e3153e300a20800000000000000
+      internalID: 3026487347280719642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 11
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ea1930ccf48c470800000000000000
+      internalID: 8415063641393573522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 66
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a26fcf2f198ae70800000000000000
+      internalID: 9126705117678414479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 66
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78fb266c11b20640800000000000000
+      internalID: 5044789268139735162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 54
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd74d96cd39dee40800000000000000
+      internalID: 5687364479316426183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 68
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011a341e395629310800000000000000
+      internalID: 1410301319134290192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 72
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b913a653e5c9f80800000000000000
+      internalID: -8098494446411080838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 72
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a8c17a4e40ff720800000000000000
+      internalID: 2882027666643126786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 68
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805d248affe62cea0800000000000000
+      internalID: -5853994521309555448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 54
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b276a254bca726e90800000000000000
+      internalID: -7033924654541936853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 5
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869c0c9093b6274c0800000000000000
+      internalID: -4291249602209724056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 68
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fb2d1572a4ca300800000000000000
+      internalID: 264668010844962594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1177f9105ebd1c8e0800000000000000
+      internalID: -1674815809783892207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 5
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f297126e41bb99000800000000000000
+      internalID: 43271369871423791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd6670c72d6f5a00800000000000000
+      internalID: 747436080666930609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 68
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6d849ad4dbf8430800000000000000
+      internalID: 3787453952892131001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 64
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6039fabdbb0a541a0800000000000000
+      internalID: -6825872931505073402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 64
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b344b761ce84405e0800000000000000
+      internalID: -1944348960290552773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 7
+        width: 106
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa701f9bcd6b9f110800000000000000
+      internalID: 1295267426974369706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 54
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e7a9085eb94d4c0800000000000000
+      internalID: -4263611537205592438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 60
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a2830468035e700800000000000000
+      internalID: 568914281093409298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 50
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cae76c62c9050a0800000000000000
+      internalID: -6894839339151348632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 50
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd09e9a91231d7bf0800000000000000
+      internalID: -325082563051876131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 60
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c51621158720660800000000000000
+      internalID: 7350569831418125330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 54
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa55de1f8cfe69e70800000000000000
+      internalID: 9121741741616879023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 55
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157185c3e541da490800000000000000
+      internalID: -7733502590153386159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 55
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b729fe32e293260800000000000000
+      internalID: 7077739021267532695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0cb985e72c392e0800000000000000
+      internalID: -2120137151653101402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 57
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289a2f3b28a730d80800000000000000
+      internalID: -8285644187648218750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 57
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943a4b2ba5d31e1f0800000000000000
+      internalID: -1017464581054487735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c220e622fc142a0800000000000000
+      internalID: -6754890219297559415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bbc0b58e8df82b0800000000000000
+      internalID: -5580002920817181919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 58
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b414010304fd81c20800000000000000
+      internalID: 3177535003887157579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 48
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c8ebc8333960fc0800000000000000
+      internalID: -3528971408384291716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_52
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 48
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9247d1be12c33a20800000000000000
+      internalID: 3040987610493698714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_53
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 58
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f3b2e3c3be3e040800000000000000
+      internalID: 4675839482114293525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_54
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09662bba19bcba60800000000000000
+      internalID: 7691225788102109455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_55
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 52
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594916badc8c4b270800000000000000
+      internalID: 8265452001800852629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_56
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 52
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19876d9c5cdf32df0800000000000000
+      internalID: -206042131992250223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_57
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 42
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eada834c27a1cc0800000000000000
+      internalID: -3739550353487712664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_58
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1791f5899db8d2d10800000000000000
+      internalID: 2102490367732423025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_59
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daeee0fa38522d80800000000000000
+      internalID: -8276956154980013356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_60
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 42
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee961824d224a7650800000000000000
+      internalID: 6231365796577241582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_61
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 44
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a07d479b26c59f0800000000000000
+      internalID: -478398911739393470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_62
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 49
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15470f5ee1be7590800000000000000
+      internalID: -7674501077638101734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_63
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 43
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfe8f9bc60259880800000000000000
+      internalID: -8604935861672808503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_64
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 43
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0347f86dcb549a870800000000000000
+      internalID: 8694557232971346992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_65
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 49
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074fd8d8d3854e020800000000000000
+      internalID: 2370116325294863472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_66
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 44
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631385a8efec48820800000000000000
+      internalID: 2919686051080974646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_67
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 29
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ae3b5489ff26020800000000000000
+      internalID: 2333708586400868961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_68
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 50
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8d1e16a73d65b80800000000000000
+      internalID: -8406299131858790188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_69
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 50
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1990027474130a60800000000000000
+      internalID: 7638971883311896863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_70
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 30
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba831afb8cf00560800000000000000
+      internalID: 7278094675956959933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_71
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 7
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a891481198117c4b0800000000000000
+      internalID: -5420344346115040886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_72
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1223dfbaa9a9140800000000000000
+      internalID: 4727260822356763105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_73
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 38
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b304c326cb261f0800000000000000
+      internalID: -1053072232747615334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_74
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 38
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aabce2c93a7636f0800000000000000
+      internalID: -705241903134885212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_75
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 7
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390de7835bad94fb0800000000000000
+      internalID: -4662955467293667181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_76
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57980d21a18ef9b10800000000000000
+      internalID: 1990564759003498869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_77
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 17
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efbbbd8346e9f730800000000000000
+      internalID: 4033508119102078949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_78
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 40
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcd50e0e525da8f0800000000000000
+      internalID: -527675017416811342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_79
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 29
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720dad4e233dae920800000000000000
+      internalID: 3020458715646709799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_80
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22623d6a9df581210800000000000000
+      internalID: 1303897480535156258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_81
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 25
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f4c054692028810800000000000000
+      internalID: 1765976848309440257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_82
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20af8e1a468f7afd0800000000000000
+      internalID: -2330621171044124158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_83
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 17
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3492223797fbb3b80800000000000000
+      internalID: -8413920950468073149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_84
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 40
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378927c64c072c2a0800000000000000
+      internalID: -6718683705148008333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_85
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 38
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90cc04e69dffe220800000000000000
+      internalID: 2517509541236359324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_86
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834c49ae11cdc0b70800000000000000
+      internalID: 8866703735893836856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_87
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 30
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ebc75f79eb4f790800000000000000
+      internalID: -7497157919797100912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_88
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 30
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed633ddd651c75b10800000000000000
+      internalID: 1970255940830836446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_89
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d58c1ceeea1e0d0800000000000000
+      internalID: -3395240303584060092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_90
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 38
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e74eb595c03ecd0800000000000000
+      internalID: -2530164987718762947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_91
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 30
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cb5959f7183f1f0800000000000000
+      internalID: -1012323106257781705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_92
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 19
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d58816f1433fe40800000000000000
+      internalID: 5688948063684025668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_93
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 30
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a9e58bafb773c0800000000000000
+      internalID: -4361806970678040754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_94
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 19
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aeca676880123600800000000000000
+      internalID: 446437491099750048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_95
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2496e699547458ce0800000000000000
+      internalID: -1403637344603575998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_96
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 20
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350d514223c05e2b0800000000000000
+      internalID: -5556021155798331309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_97
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 20
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966dac961ab069690800000000000000
+      internalID: -7595870933621221783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_98
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641a250dd2dee5ea0800000000000000
+      internalID: -5882003282274901690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_99
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7847c4a14d6478f0800000000000000
+      internalID: -543689526300161921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_100
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 24
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfe8d7f42cb5ccb0800000000000000
+      internalID: -4844258957204066367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_101
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 24
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5f4348c9b9ce810800000000000000
+      internalID: 1795981447949252060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_102
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 9
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebe48f5efb4207a0800000000000000
+      internalID: -6412479363525841942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_103
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 18
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59843ba8381fe330800000000000000
+      internalID: 3742236447037753695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_104
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 6
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15d52342b5627c40800000000000000
+      internalID: 5508577110532674847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_105
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 18
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c124cdb652f8f30800000000000000
+      internalID: 4579920491246132301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_106
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 9
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5afb9ca8dda3e700800000000000000
+      internalID: 568489124099258974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_107
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 5
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cb0f461cf11bfd0800000000000000
+      internalID: -2328044616891188074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_108
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d857824f4af4fc7e0800000000000000
+      internalID: -1743086960879569523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_109
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 13
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd476c24667d52e70800000000000000
+      internalID: 9089908257124152541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_110
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315c5ec8bfdfef110800000000000000
+      internalID: 1296752999571768595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_111
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 10
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea3f587bd4367f0800000000000000
+      internalID: -620566873025303026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_112
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 5
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a7ef9f647ff8460800000000000000
+      internalID: 7246282209676392970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_113
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759d7ce1044db6770800000000000000
+      internalID: 8605204884880873815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_114
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 13
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510ef48bc5078ba30800000000000000
+      internalID: 4231255393446125589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: divine_smite_aoe_115
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5822b34dcabf742d0800000000000000
+      internalID: -3294387882684636539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      divine_smite_aoe_0: 9029021695981104184
+      divine_smite_aoe_1: 437092153021132359
+      divine_smite_aoe_10: -3225229858933038092
+      divine_smite_aoe_100: -4844258957204066367
+      divine_smite_aoe_101: 1795981447949252060
+      divine_smite_aoe_102: -6412479363525841942
+      divine_smite_aoe_103: 3742236447037753695
+      divine_smite_aoe_104: 5508577110532674847
+      divine_smite_aoe_105: 4579920491246132301
+      divine_smite_aoe_106: 568489124099258974
+      divine_smite_aoe_107: -2328044616891188074
+      divine_smite_aoe_108: -1743086960879569523
+      divine_smite_aoe_109: 9089908257124152541
+      divine_smite_aoe_11: -8083595152213941479
+      divine_smite_aoe_110: 1296752999571768595
+      divine_smite_aoe_111: -620566873025303026
+      divine_smite_aoe_112: 7246282209676392970
+      divine_smite_aoe_113: 8605204884880873815
+      divine_smite_aoe_114: 4231255393446125589
+      divine_smite_aoe_115: -3294387882684636539
+      divine_smite_aoe_12: -2625077399211573845
+      divine_smite_aoe_13: 5146094895781636794
+      divine_smite_aoe_14: -1362945762189073645
+      divine_smite_aoe_15: -2198702109528676346
+      divine_smite_aoe_16: -5323758799093639664
+      divine_smite_aoe_17: 3798156060346329937
+      divine_smite_aoe_18: 3026487347280719642
+      divine_smite_aoe_19: 8415063641393573522
+      divine_smite_aoe_2: -8187017378735117471
+      divine_smite_aoe_20: 9126705117678414479
+      divine_smite_aoe_21: 5044789268139735162
+      divine_smite_aoe_22: 5687364479316426183
+      divine_smite_aoe_23: 1410301319134290192
+      divine_smite_aoe_24: -8098494446411080838
+      divine_smite_aoe_25: 2882027666643126786
+      divine_smite_aoe_26: -5853994521309555448
+      divine_smite_aoe_27: -7033924654541936853
+      divine_smite_aoe_28: -4291249602209724056
+      divine_smite_aoe_29: 264668010844962594
+      divine_smite_aoe_3: 3828929960758573242
+      divine_smite_aoe_30: -1674815809783892207
+      divine_smite_aoe_31: 43271369871423791
+      divine_smite_aoe_32: 747436080666930609
+      divine_smite_aoe_33: 3787453952892131001
+      divine_smite_aoe_34: -6825872931505073402
+      divine_smite_aoe_35: -1944348960290552773
+      divine_smite_aoe_36: 1295267426974369706
+      divine_smite_aoe_37: -4263611537205592438
+      divine_smite_aoe_38: 568914281093409298
+      divine_smite_aoe_39: -6894839339151348632
+      divine_smite_aoe_4: -97663257234913182
+      divine_smite_aoe_40: -325082563051876131
+      divine_smite_aoe_41: 7350569831418125330
+      divine_smite_aoe_42: 9121741741616879023
+      divine_smite_aoe_43: -7733502590153386159
+      divine_smite_aoe_44: 7077739021267532695
+      divine_smite_aoe_45: -2120137151653101402
+      divine_smite_aoe_46: -8285644187648218750
+      divine_smite_aoe_47: -1017464581054487735
+      divine_smite_aoe_48: -6754890219297559415
+      divine_smite_aoe_49: -5580002920817181919
+      divine_smite_aoe_5: 2331528086094372713
+      divine_smite_aoe_50: 3177535003887157579
+      divine_smite_aoe_51: -3528971408384291716
+      divine_smite_aoe_52: 3040987610493698714
+      divine_smite_aoe_53: 4675839482114293525
+      divine_smite_aoe_54: 7691225788102109455
+      divine_smite_aoe_55: 8265452001800852629
+      divine_smite_aoe_56: -206042131992250223
+      divine_smite_aoe_57: -3739550353487712664
+      divine_smite_aoe_58: 2102490367732423025
+      divine_smite_aoe_59: -8276956154980013356
+      divine_smite_aoe_6: -2566915111316253639
+      divine_smite_aoe_60: 6231365796577241582
+      divine_smite_aoe_61: -478398911739393470
+      divine_smite_aoe_62: -7674501077638101734
+      divine_smite_aoe_63: -8604935861672808503
+      divine_smite_aoe_64: 8694557232971346992
+      divine_smite_aoe_65: 2370116325294863472
+      divine_smite_aoe_66: 2919686051080974646
+      divine_smite_aoe_67: 2333708586400868961
+      divine_smite_aoe_68: -8406299131858790188
+      divine_smite_aoe_69: 7638971883311896863
+      divine_smite_aoe_7: 1379523416444448126
+      divine_smite_aoe_70: 7278094675956959933
+      divine_smite_aoe_71: -5420344346115040886
+      divine_smite_aoe_72: 4727260822356763105
+      divine_smite_aoe_73: -1053072232747615334
+      divine_smite_aoe_74: -705241903134885212
+      divine_smite_aoe_75: -4662955467293667181
+      divine_smite_aoe_76: 1990564759003498869
+      divine_smite_aoe_77: 4033508119102078949
+      divine_smite_aoe_78: -527675017416811342
+      divine_smite_aoe_79: 3020458715646709799
+      divine_smite_aoe_8: -5022203668805877506
+      divine_smite_aoe_80: 1303897480535156258
+      divine_smite_aoe_81: 1765976848309440257
+      divine_smite_aoe_82: -2330621171044124158
+      divine_smite_aoe_83: -8413920950468073149
+      divine_smite_aoe_84: -6718683705148008333
+      divine_smite_aoe_85: 2517509541236359324
+      divine_smite_aoe_86: 8866703735893836856
+      divine_smite_aoe_87: -7497157919797100912
+      divine_smite_aoe_88: 1970255940830836446
+      divine_smite_aoe_89: -3395240303584060092
+      divine_smite_aoe_9: -7182856442157381231
+      divine_smite_aoe_90: -2530164987718762947
+      divine_smite_aoe_91: -1012323106257781705
+      divine_smite_aoe_92: 5688948063684025668
+      divine_smite_aoe_93: -4361806970678040754
+      divine_smite_aoe_94: 446437491099750048
+      divine_smite_aoe_95: -1403637344603575998
+      divine_smite_aoe_96: -5556021155798331309
+      divine_smite_aoe_97: -7595870933621221783
+      divine_smite_aoe_98: -5882003282274901690
+      divine_smite_aoe_99: -543689526300161921
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

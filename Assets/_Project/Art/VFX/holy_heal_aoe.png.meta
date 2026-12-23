@@ -1,0 +1,1705 @@
+fileFormatVersion: 2
+guid: ca93e94f86001194dba31d8b31bfaff4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7970626185567459697
+    second: holy_heal_aoe_0
+  - first:
+      213: 719965383955650351
+    second: holy_heal_aoe_1
+  - first:
+      213: 7365792365662028386
+    second: holy_heal_aoe_2
+  - first:
+      213: -9031687276780916735
+    second: holy_heal_aoe_3
+  - first:
+      213: -5626843766202917221
+    second: holy_heal_aoe_4
+  - first:
+      213: -1832325262657867382
+    second: holy_heal_aoe_5
+  - first:
+      213: -1959541522908011142
+    second: holy_heal_aoe_6
+  - first:
+      213: -6427948166075070484
+    second: holy_heal_aoe_7
+  - first:
+      213: 1251332912116228244
+    second: holy_heal_aoe_8
+  - first:
+      213: 9088635712267558981
+    second: holy_heal_aoe_9
+  - first:
+      213: -6264916955449374466
+    second: holy_heal_aoe_10
+  - first:
+      213: 8043533207537724632
+    second: holy_heal_aoe_11
+  - first:
+      213: -1795791427032403491
+    second: holy_heal_aoe_12
+  - first:
+      213: 2597610763212810006
+    second: holy_heal_aoe_13
+  - first:
+      213: -8369728242069251321
+    second: holy_heal_aoe_14
+  - first:
+      213: 4344747580719575728
+    second: holy_heal_aoe_15
+  - first:
+      213: -3601375697463930311
+    second: holy_heal_aoe_16
+  - first:
+      213: 3272068719322894239
+    second: holy_heal_aoe_17
+  - first:
+      213: -5660866209538881522
+    second: holy_heal_aoe_18
+  - first:
+      213: -1696084347072004762
+    second: holy_heal_aoe_19
+  - first:
+      213: -8429791449121699793
+    second: holy_heal_aoe_20
+  - first:
+      213: -8727298352716218460
+    second: holy_heal_aoe_21
+  - first:
+      213: -3405109819589498516
+    second: holy_heal_aoe_22
+  - first:
+      213: 1266149855211797363
+    second: holy_heal_aoe_23
+  - first:
+      213: -466074340998822945
+    second: holy_heal_aoe_24
+  - first:
+      213: -5737294762269567131
+    second: holy_heal_aoe_25
+  - first:
+      213: -320994012193591662
+    second: holy_heal_aoe_26
+  - first:
+      213: 4084284699724301178
+    second: holy_heal_aoe_27
+  - first:
+      213: -4897005560257496901
+    second: holy_heal_aoe_28
+  - first:
+      213: 4696337910986545637
+    second: holy_heal_aoe_29
+  - first:
+      213: -1571033186617506082
+    second: holy_heal_aoe_30
+  - first:
+      213: -7808050608094941618
+    second: holy_heal_aoe_31
+  - first:
+      213: -7803146420138818321
+    second: holy_heal_aoe_32
+  - first:
+      213: -7524283196033365086
+    second: holy_heal_aoe_33
+  - first:
+      213: 3452715831668825642
+    second: holy_heal_aoe_34
+  - first:
+      213: -4234711076894280859
+    second: holy_heal_aoe_35
+  - first:
+      213: 715229144264091738
+    second: holy_heal_aoe_36
+  - first:
+      213: 431640914781669591
+    second: holy_heal_aoe_37
+  - first:
+      213: 1905256223724378941
+    second: holy_heal_aoe_38
+  - first:
+      213: 9059042966263608943
+    second: holy_heal_aoe_39
+  - first:
+      213: 7633027493558990943
+    second: holy_heal_aoe_40
+  - first:
+      213: -2345468125321911875
+    second: holy_heal_aoe_41
+  - first:
+      213: 5730096227843688580
+    second: holy_heal_aoe_42
+  - first:
+      213: 3484684717138939130
+    second: holy_heal_aoe_43
+  - first:
+      213: 200803051014563559
+    second: holy_heal_aoe_44
+  - first:
+      213: -7934362087405892764
+    second: holy_heal_aoe_45
+  - first:
+      213: -749794831677025870
+    second: holy_heal_aoe_46
+  - first:
+      213: -4196198804223029446
+    second: holy_heal_aoe_47
+  - first:
+      213: 1252851017207519171
+    second: holy_heal_aoe_48
+  - first:
+      213: -4863053027575454996
+    second: holy_heal_aoe_49
+  - first:
+      213: 7500329100884055442
+    second: holy_heal_aoe_50
+  - first:
+      213: 6965073651316300237
+    second: holy_heal_aoe_51
+  - first:
+      213: 8183224224610151387
+    second: holy_heal_aoe_52
+  - first:
+      213: -3833875110176846276
+    second: holy_heal_aoe_53
+  - first:
+      213: 8122708730724590164
+    second: holy_heal_aoe_54
+  - first:
+      213: -3823917044045369607
+    second: holy_heal_aoe_55
+  - first:
+      213: 3685484317358979400
+    second: holy_heal_aoe_56
+  - first:
+      213: 603048749550777068
+    second: holy_heal_aoe_57
+  - first:
+      213: -5039261877505531545
+    second: holy_heal_aoe_58
+  - first:
+      213: 7505906060743120222
+    second: holy_heal_aoe_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: holy_heal_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 222
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179dc2c194a5d9e60800000000000000
+      internalID: 7970626185567459697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 221
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f271141c3b4ddf900800000000000000
+      internalID: 719965383955650351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 210
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262c194812d883660800000000000000
+      internalID: 7365792365662028386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 220
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100fe01164009a280800000000000000
+      internalID: -9031687276780916735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 229
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e9adc286f69e1b0800000000000000
+      internalID: -5626843766202917221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 205
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81bd46b1e54296e0800000000000000
+      internalID: -1832325262657867382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 204
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75a074fd5f4ec4e0800000000000000
+      internalID: -1959541522908011142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 203
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7c87e13375bc6a0800000000000000
+      internalID: -6427948166075070484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 213
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490617a57a0ad5110800000000000000
+      internalID: 1251332912116228244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 202
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54023a2d602512e70800000000000000
+      internalID: 9088635712267558981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 212
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef84e13d83b8e09a0800000000000000
+      internalID: -6264916955449374466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 200
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc2856f5de50af60800000000000000
+      internalID: 8043533207537724632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 211
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1ba0d26311417e0800000000000000
+      internalID: -1795791427032403491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 197
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617e706f9319c0420800000000000000
+      internalID: 2597610763212810006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 195
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b58e03280c8db80800000000000000
+      internalID: -8369728242069251321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 164
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2378bb7e4ab4c30800000000000000
+      internalID: 4344747580719575728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 121
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93210f152e7550ec0800000000000000
+      internalID: -3601375697463930311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 173
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f88eff929b86d20800000000000000
+      internalID: 3272068719322894239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 148
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e084c6bcc209071b0800000000000000
+      internalID: -5660866209538881522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 139
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d3ca7c54c4678e0800000000000000
+      internalID: -1696084347072004762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 140
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28c978075d530b80800000000000000
+      internalID: -8429791449121699793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 110
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af7f7d236862e680800000000000000
+      internalID: -8727298352716218460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 164
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c696c2ef8ae9eb0d0800000000000000
+      internalID: -3405109819589498516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 111
+        width: 44
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bbf40c594429110800000000000000
+      internalID: 1266149855211797363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 150
+        width: 51
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd347d13bdb2889f0800000000000000
+      internalID: -466074340998822945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 151
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567963bafc80160b0800000000000000
+      internalID: -5737294762269567131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 171
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6c2885a99b8bf0800000000000000
+      internalID: -320994012193591662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 131
+        width: 50
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7341a08b4b4ea830800000000000000
+      internalID: 4084284699724301178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 153
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb83dbd63675a0cb0800000000000000
+      internalID: -4897005560257496901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 103
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e99d81a27ebc2140800000000000000
+      internalID: 4696337910986545637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 155
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed64055f3a1923ae0800000000000000
+      internalID: -1571033186617506082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 146
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e6a3c375b34a390800000000000000
+      internalID: -7808050608094941618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 156
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4c3497ca7a5b390800000000000000
+      internalID: -7803146420138818321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 147
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab8dfe6c40649790800000000000000
+      internalID: -7524283196033365086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 157
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2edcf071c28aef20800000000000000
+      internalID: 3452715831668825642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 150
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563fd4746b84b35c0800000000000000
+      internalID: -4234711076894280859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 160
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a582ed40e110de900800000000000000
+      internalID: 715229144264091738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 147
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d80614002f7df500800000000000000
+      internalID: 431640914781669591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 140
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b9135e074d07a10800000000000000
+      internalID: 1905256223724378941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 146
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66b429b49f28bd70800000000000000
+      internalID: 9059042966263608943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 144
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58bf5a5016fde960800000000000000
+      internalID: 7633027493558990943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1af26ba29337fd0800000000000000
+      internalID: -2345468125321911875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 147
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488cd6de824658f40800000000000000
+      internalID: 5730096227843688580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 136
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc8c4f99461c5030800000000000000
+      internalID: 3484684717138939130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 139
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6a98d9f4569c200800000000000000
+      internalID: 200803051014563559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b48d438bb73e190800000000000000
+      internalID: -7934362087405892764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1977bb2913895f0800000000000000
+      internalID: -749794831677025870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 95
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f0e538b6b14c5c0800000000000000
+      internalID: -4196198804223029446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7142dbc55036110800000000000000
+      internalID: 1252851017207519171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 96
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce22a777907f28cb0800000000000000
+      internalID: -4863053027575454996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29518bc2495861860800000000000000
+      internalID: 7500329100884055442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc914255599e8a060800000000000000
+      internalID: 6965073651316300237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_52
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 114
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb62416317a09170800000000000000
+      internalID: 8183224224610151387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_53
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 100
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e82b866e65bcac0800000000000000
+      internalID: -3833875110176846276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_54
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 101
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452adccfd88a9b070800000000000000
+      internalID: 8122708730724590164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_55
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 100
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe2d1b55b7beeac0800000000000000
+      internalID: -3823917044045369607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_56
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 98
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8497479c578752330800000000000000
+      internalID: 3685484317358979400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_57
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 108
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2b73384a57e5800800000000000000
+      internalID: 603048749550777068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_58
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 107
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7616d158502f01ab0800000000000000
+      internalID: -5039261877505531545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: holy_heal_aoe_59
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 102
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e559b045bc55a2860800000000000000
+      internalID: 7505906060743120222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      holy_heal_aoe_0: 7970626185567459697
+      holy_heal_aoe_1: 719965383955650351
+      holy_heal_aoe_10: -6264916955449374466
+      holy_heal_aoe_11: 8043533207537724632
+      holy_heal_aoe_12: -1795791427032403491
+      holy_heal_aoe_13: 2597610763212810006
+      holy_heal_aoe_14: -8369728242069251321
+      holy_heal_aoe_15: 4344747580719575728
+      holy_heal_aoe_16: -3601375697463930311
+      holy_heal_aoe_17: 3272068719322894239
+      holy_heal_aoe_18: -5660866209538881522
+      holy_heal_aoe_19: -1696084347072004762
+      holy_heal_aoe_2: 7365792365662028386
+      holy_heal_aoe_20: -8429791449121699793
+      holy_heal_aoe_21: -8727298352716218460
+      holy_heal_aoe_22: -3405109819589498516
+      holy_heal_aoe_23: 1266149855211797363
+      holy_heal_aoe_24: -466074340998822945
+      holy_heal_aoe_25: -5737294762269567131
+      holy_heal_aoe_26: -320994012193591662
+      holy_heal_aoe_27: 4084284699724301178
+      holy_heal_aoe_28: -4897005560257496901
+      holy_heal_aoe_29: 4696337910986545637
+      holy_heal_aoe_3: -9031687276780916735
+      holy_heal_aoe_30: -1571033186617506082
+      holy_heal_aoe_31: -7808050608094941618
+      holy_heal_aoe_32: -7803146420138818321
+      holy_heal_aoe_33: -7524283196033365086
+      holy_heal_aoe_34: 3452715831668825642
+      holy_heal_aoe_35: -4234711076894280859
+      holy_heal_aoe_36: 715229144264091738
+      holy_heal_aoe_37: 431640914781669591
+      holy_heal_aoe_38: 1905256223724378941
+      holy_heal_aoe_39: 9059042966263608943
+      holy_heal_aoe_4: -5626843766202917221
+      holy_heal_aoe_40: 7633027493558990943
+      holy_heal_aoe_41: -2345468125321911875
+      holy_heal_aoe_42: 5730096227843688580
+      holy_heal_aoe_43: 3484684717138939130
+      holy_heal_aoe_44: 200803051014563559
+      holy_heal_aoe_45: -7934362087405892764
+      holy_heal_aoe_46: -749794831677025870
+      holy_heal_aoe_47: -4196198804223029446
+      holy_heal_aoe_48: 1252851017207519171
+      holy_heal_aoe_49: -4863053027575454996
+      holy_heal_aoe_5: -1832325262657867382
+      holy_heal_aoe_50: 7500329100884055442
+      holy_heal_aoe_51: 6965073651316300237
+      holy_heal_aoe_52: 8183224224610151387
+      holy_heal_aoe_53: -3833875110176846276
+      holy_heal_aoe_54: 8122708730724590164
+      holy_heal_aoe_55: -3823917044045369607
+      holy_heal_aoe_56: 3685484317358979400
+      holy_heal_aoe_57: 603048749550777068
+      holy_heal_aoe_58: -5039261877505531545
+      holy_heal_aoe_59: 7505906060743120222
+      holy_heal_aoe_6: -1959541522908011142
+      holy_heal_aoe_7: -6427948166075070484
+      holy_heal_aoe_8: 1251332912116228244
+      holy_heal_aoe_9: 9088635712267558981
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

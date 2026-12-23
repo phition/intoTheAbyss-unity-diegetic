@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: fb133097c07a7484d997130b30854b11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5584521211019224553
+    second: claw_aoe_0
+  - first:
+      213: 6482418339607325780
+    second: claw_aoe_1
+  - first:
+      213: 1112033611574440130
+    second: claw_aoe_2
+  - first:
+      213: 3122515825497080342
+    second: claw_aoe_3
+  - first:
+      213: 8410925408281454399
+    second: claw_aoe_4
+  - first:
+      213: 6719708375697028643
+    second: claw_aoe_5
+  - first:
+      213: 9129428009250713631
+    second: claw_aoe_6
+  - first:
+      213: 1876602535721482092
+    second: claw_aoe_7
+  - first:
+      213: 2342691151941467505
+    second: claw_aoe_8
+  - first:
+      213: -3847363151390645621
+    second: claw_aoe_9
+  - first:
+      213: 3392168767588775712
+    second: claw_aoe_10
+  - first:
+      213: -1291352682025666681
+    second: claw_aoe_11
+  - first:
+      213: -7926955206903710503
+    second: claw_aoe_12
+  - first:
+      213: -7975029011846808044
+    second: claw_aoe_13
+  - first:
+      213: -8042653625451841172
+    second: claw_aoe_14
+  - first:
+      213: -3132593457906696365
+    second: claw_aoe_15
+  - first:
+      213: -2033994875253901968
+    second: claw_aoe_16
+  - first:
+      213: -8049327391744277308
+    second: claw_aoe_17
+  - first:
+      213: -9011422069243888220
+    second: claw_aoe_18
+  - first:
+      213: 9086490505231198005
+    second: claw_aoe_19
+  - first:
+      213: -4125008529971412117
+    second: claw_aoe_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: claw_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 871
+        width: 65
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e56f6f0474308d40800000000000000
+      internalID: 5584521211019224553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 816
+        width: 142
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ca5c1722d26f950800000000000000
+      internalID: 6482418339607325780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 804
+        width: 530
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0703c8dacbe6f00800000000000000
+      internalID: 1112033611574440130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 604
+        width: 960
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6120a487997655b20800000000000000
+      internalID: 3122515825497080342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 412
+        width: 568
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f376ce8881c99b470800000000000000
+      internalID: 8410925408281454399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 412
+        width: 185
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32673a74a23314d50800000000000000
+      internalID: 6719708375697028643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 412
+        width: 180
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10f3e5976e32be70800000000000000
+      internalID: 9129428009250713631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 178
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67b64640180b0a10800000000000000
+      internalID: 1876602535721482092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 220
+        width: 177
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dfbe9c039e28020800000000000000
+      internalID: 2342691151941467505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 232
+        width: 141
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82ee67199b6b9ac0800000000000000
+      internalID: -3847363151390645621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 220
+        width: 121
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027bd4a8587631f20800000000000000
+      internalID: 3392168767588775712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 232
+        width: 138
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787bc1cd391341ee0800000000000000
+      internalID: -1291352682025666681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 228
+        width: 119
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc3216fc3ccdf190800000000000000
+      internalID: -7926955206903710503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 232
+        width: 136
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ebf630e51035190800000000000000
+      internalID: -7975029011846808044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 228
+        width: 112
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c697f63b321c26090800000000000000
+      internalID: -8042653625451841172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 236
+        width: 111
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f32c3e8dac684d0800000000000000
+      internalID: -3132593457906696365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 40
+        width: 132
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075b681007cc5c3e0800000000000000
+      internalID: -2033994875253901968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 40
+        width: 125
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4c246626b0b4090800000000000000
+      internalID: -8049327391744277308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 48
+        width: 117
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad3a916f5ff0f280800000000000000
+      internalID: -9011422069243888220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 41
+        width: 124
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537e343e8f2b91e70800000000000000
+      internalID: 9086490505231198005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: claw_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 48
+        width: 117
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b630993e89601c6c0800000000000000
+      internalID: -4125008529971412117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      claw_aoe_0: 5584521211019224553
+      claw_aoe_1: 6482418339607325780
+      claw_aoe_10: 3392168767588775712
+      claw_aoe_11: -1291352682025666681
+      claw_aoe_12: -7926955206903710503
+      claw_aoe_13: -7975029011846808044
+      claw_aoe_14: -8042653625451841172
+      claw_aoe_15: -3132593457906696365
+      claw_aoe_16: -2033994875253901968
+      claw_aoe_17: -8049327391744277308
+      claw_aoe_18: -9011422069243888220
+      claw_aoe_19: 9086490505231198005
+      claw_aoe_2: 1112033611574440130
+      claw_aoe_20: -4125008529971412117
+      claw_aoe_3: 3122515825497080342
+      claw_aoe_4: 8410925408281454399
+      claw_aoe_5: 6719708375697028643
+      claw_aoe_6: 9129428009250713631
+      claw_aoe_7: 1876602535721482092
+      claw_aoe_8: 2342691151941467505
+      claw_aoe_9: -3847363151390645621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

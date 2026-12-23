@@ -1,0 +1,731 @@
+{
+  "schemaVersion": "1.0.0",
+  "scope": "full",
+  "sourceFile": "src/utils/skillComboUtils.ts",
+  "coreComboIds": [
+    "shatter",
+    "hemorrhage",
+    "catalytic_venom",
+    "stance_collapse"
+  ],
+  "totalSourceRuleCount": 16,
+  "count": 16,
+  "combos": [
+    {
+      "id": "shatter",
+      "index": 0,
+      "comboName": "빙결 분쇄",
+      "icon": "❄️💥",
+      "triggerStatus": "빙결/기절",
+      "triggerStatusTypes": [
+        "freeze",
+        "stun"
+      ],
+      "requiredTagIds": [
+        "crush",
+        "slash"
+      ],
+      "summary": "광역 얼음 파편 폭풍 피해 (45%)",
+      "fullDesc": "빙결/기절 상태의 적을 강타/베기로 타격 시 외피가 산산조각나며 주변 적들에게 45% 파편 피해",
+      "bannerColor": "#c8aa6e",
+      "isPrototypeCore": true,
+      "effectSpec": {
+        "effectType": "splash_shatter",
+        "primaryBonusDamageRatio": 0.45,
+        "splashDamageRatio": 0.45,
+        "consumesTriggerStatus": true,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "hemorrhage",
+      "index": 1,
+      "comboName": "과출혈 기폭",
+      "icon": "🩸💥",
+      "triggerStatus": "출혈",
+      "triggerStatusTypes": [
+        "bleed"
+      ],
+      "requiredTagIds": [
+        "slash",
+        "pierce",
+        "snipe"
+      ],
+      "summary": "누적 출혈 즉시 폭발 & 공격력 25% 약화",
+      "fullDesc": "출혈 상태의 적을 베기/관통으로 타격 시 상처가 일제히 터져나가며 대량 즉발 폭발 및 2턴간 공격력 25% 감소",
+      "bannerColor": "#ff1744",
+      "isPrototypeCore": true,
+      "effectSpec": {
+        "effectType": "bleed_detonation",
+        "primaryBonusDamageRatio": 0,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 1.5,
+        "bonusStatusType": "debuff_atk",
+        "bonusStatusTurns": 2,
+        "bonusStatusMagnitude": 0.25,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "catalytic_venom",
+      "index": 2,
+      "comboName": "독성 기화 폭발",
+      "icon": "☣️💥",
+      "triggerStatus": "중독",
+      "triggerStatusTypes": [
+        "poison"
+      ],
+      "requiredTagIds": [
+        "magic",
+        "elemental"
+      ],
+      "summary": "마법 폭발 & 적 전체 맹독 전이",
+      "fullDesc": "중독 상태의 적을 마법/원소로 타격 시 독소가 마력과 반응하여 최대 HP 12% 폭발 및 적 전체 맹독 전이",
+      "bannerColor": "#00e676",
+      "isPrototypeCore": true,
+      "effectSpec": {
+        "effectType": "venom_detonation",
+        "primaryBonusDamageRatio": 0,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0.12,
+        "bossDamageCap": 1000,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "poison",
+        "spreadStatusTurns": 2,
+        "spreadDefaultMagnitude": 0.05,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "stance_collapse",
+      "index": 3,
+      "comboName": "자세 붕괴",
+      "icon": "🛡️💔",
+      "triggerStatus": "방어 약화",
+      "triggerStatusTypes": [
+        "debuff_def"
+      ],
+      "requiredTagIds": [
+        "crush",
+        "shield_break"
+      ],
+      "summary": "1턴 기절 & 차징 브레이크 150 파쇄",
+      "fullDesc": "방어 약화 상태의 적을 강타로 강타 시 무너진 방어선을 분쇄하여 1턴간 기절 및 차징 브레이크 150 파쇄",
+      "bannerColor": "#ff9100",
+      "isPrototypeCore": true,
+      "effectSpec": {
+        "effectType": "stance_break",
+        "primaryBonusDamageRatio": 0.4,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "stun",
+        "bonusStatusTurns": 1,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 150
+      }
+    },
+    {
+      "id": "divine_retribution",
+      "index": 4,
+      "comboName": "신성 정벌",
+      "icon": "✨⚖️",
+      "triggerStatus": "공격 약화",
+      "triggerStatusTypes": [
+        "debuff_atk"
+      ],
+      "requiredTagIds": [
+        "holy"
+      ],
+      "summary": "단죄 35% 추가 피해 & 아군 전체 치유/마나",
+      "fullDesc": "공격 약화 상태의 적에게 신성 일격 적중 시 35% 신성 추가 피해 및 아군 전원 HP(시전자 공격력의 25%) 치유 + MP 10 회복",
+      "bannerColor": "#ffd54f",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "holy_heal_mp",
+        "primaryBonusDamageRatio": 0.35,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "inferno_burst",
+      "index": 5,
+      "comboName": "화염 폭풍",
+      "icon": "🔥🌪️",
+      "triggerStatus": "화상",
+      "triggerStatusTypes": [
+        "burn"
+      ],
+      "requiredTagIds": [
+        "storm"
+      ],
+      "summary": "40% 화염 소용돌이 폭발 & 적 전체 화상 확산",
+      "fullDesc": "화상 상태의 적을 거센 폭풍/바람 공격으로 강타 시 거센 불길 소용돌이가 일어나며 40% 추가 폭발 및 적 전체 화상 전염",
+      "bannerColor": "#ff6d00",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "burn_spread",
+        "primaryBonusDamageRatio": 0.45,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "burn",
+        "spreadStatusTurns": 2,
+        "spreadDefaultMagnitude": 0.08,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "superconduct",
+      "index": 6,
+      "comboName": "초전도 감전",
+      "icon": "⚡❄️",
+      "triggerStatus": "빙결/기절",
+      "triggerStatusTypes": [
+        "freeze",
+        "stun"
+      ],
+      "requiredTagIds": [
+        "lightning",
+        "magic"
+      ],
+      "summary": "마법 저항 50% 분쇄 & 연쇄 전격 40% 폭발",
+      "fullDesc": "얼어붙은 적에게 벼락/마법을 내리꽂아 초전도 상태를 유발하고 2턴간 방어/마법 저항을 50% 분쇄하며 연쇄 전격 피해",
+      "bannerColor": "#4fc3f7",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "def_shred",
+        "primaryBonusDamageRatio": 0.4,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "debuff_def",
+        "bonusStatusTurns": 2,
+        "bonusStatusMagnitude": 0.5,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "marked_execution",
+      "index": 7,
+      "comboName": "급소 처형 낙인",
+      "icon": "🎯🩸",
+      "triggerStatus": "실명/표적/출혈/방어약화",
+      "triggerStatusTypes": [
+        "blind",
+        "bleed",
+        "debuff_def"
+      ],
+      "requiredTagIds": [
+        "snipe",
+        "pierce"
+      ],
+      "summary": "약점 저격 +60% 추가 처형 피해",
+      "fullDesc": "실명·표적 또는 출혈·방어 약화 상태의 적을 저격/관통으로 타격 시 노출된 급소를 꿰뚫어 +60% 추가 처형 피해를 입힙니다.",
+      "bannerColor": "#e040fb",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "execute_bonus",
+        "primaryBonusDamageRatio": 0.6,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "blood_feast",
+      "index": 8,
+      "comboName": "암흑 피의 섭취",
+      "icon": "🔮🩸",
+      "triggerStatus": "출혈",
+      "triggerStatusTypes": [
+        "bleed"
+      ],
+      "requiredTagIds": [
+        "dark",
+        "drain"
+      ],
+      "summary": "+35% 암흑 피해 & 아군 전체 체력 즉시 치유",
+      "fullDesc": "출혈 중인 적의 상처에서 피의 마력을 강탈하여 35% 암흑 추가 피해를 입히고 추가 피해의 30%만큼 아군 전원 HP를 즉시 치유(흡혈 공명)합니다.",
+      "bannerColor": "#880e4f",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "dark_lifesteal",
+        "primaryBonusDamageRatio": 0.35,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "holy_conflagration",
+      "index": 9,
+      "comboName": "성염 융화",
+      "icon": "✨🔥",
+      "triggerStatus": "화상",
+      "triggerStatusTypes": [
+        "burn"
+      ],
+      "requiredTagIds": [
+        "holy"
+      ],
+      "summary": "신성 정화의 불꽃 폭발 & 적 버프 해제",
+      "fullDesc": "화상 상태의 적에게 신성 마법을 융합시켜 정화의 불꽃 폭발(45% 추가 피해)을 일으키고 적의 모든 강화 효과를 일제 해제",
+      "bannerColor": "#ffb300",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "holy_burn",
+        "primaryBonusDamageRatio": 0.45,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "debuff_atk",
+        "bonusStatusTurns": 2,
+        "bonusStatusMagnitude": 0.3,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "neuro_paralysis",
+      "index": 10,
+      "comboName": "신경 마비 충격",
+      "icon": "🔨☣️",
+      "triggerStatus": "중독",
+      "triggerStatusTypes": [
+        "poison"
+      ],
+      "requiredTagIds": [
+        "crush"
+      ],
+      "summary": "1턴 확정 기절 & 신경 마비 행동 저지",
+      "fullDesc": "체내에 독이 퍼진 적을 강타로 충격하면 신경계가 붕괴하여 1턴간 완전히 기절하며 차징 행동을 취소시킵니다.",
+      "bannerColor": "#76ff03",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "poison_stun",
+        "primaryBonusDamageRatio": 0.35,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "stun",
+        "bonusStatusTurns": 1,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "thunder_tempest",
+      "index": 11,
+      "comboName": "뇌폭 폭풍",
+      "icon": "⚡🌪️",
+      "triggerStatus": "빙결/기절",
+      "triggerStatusTypes": [
+        "freeze",
+        "stun"
+      ],
+      "requiredTagIds": [
+        "storm"
+      ],
+      "summary": "적 전체를 휩쓰는 벼락 폭풍 35% 연쇄 타격",
+      "fullDesc": "행동 불능 상태의 적에게 폭풍을 일으켜 전장에 거대한 뇌운을 소환하고 모든 적에게 35% 전격 폭풍 광역 피해",
+      "bannerColor": "#c8aa6e",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "storm_splash",
+        "primaryBonusDamageRatio": 0.35,
+        "splashDamageRatio": 0.35,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "acidic_meltdown",
+      "index": 12,
+      "comboName": "산성 외골격 융해",
+      "icon": "🛡️💥",
+      "triggerStatus": "중독",
+      "triggerStatusTypes": [
+        "poison"
+      ],
+      "requiredTagIds": [
+        "shield_break"
+      ],
+      "summary": "방패/외피 완전 부식 & 방어력 50% 영구 분쇄",
+      "fullDesc": "중독 독액에 방패 파쇄 공격을 가해 산성 반응을 극대화하여 3턴간 방어력을 50% 격하하고 30% 산성 파열 피해",
+      "bannerColor": "#cddc39",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "acid_shred",
+        "primaryBonusDamageRatio": 0.35,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "debuff_def",
+        "bonusStatusTurns": 3,
+        "bonusStatusMagnitude": 0.5,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "shadow_cull",
+      "index": 13,
+      "comboName": "그림자 처형 기습",
+      "icon": "💫🗡️",
+      "triggerStatus": "공격 약화/기절",
+      "triggerStatusTypes": [
+        "debuff_atk",
+        "stun"
+      ],
+      "requiredTagIds": [
+        "slash",
+        "snipe"
+      ],
+      "summary": "약점 베기 50% 추가 피해 & 시전자 1턴 은신",
+      "fullDesc": "기절하거나 무력화된 적의 목을 베어 50%의 치명적 처형 피해를 입히고 시전자는 1턴간 회피율 60% 은신 상태 진입",
+      "bannerColor": "#673ab7",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "shadow_stealth",
+        "primaryBonusDamageRatio": 0.5,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "soul_harvest",
+      "index": 14,
+      "comboName": "영혼 분리 흡수",
+      "icon": "💀⚖️",
+      "triggerStatus": "공격 약화",
+      "triggerStatusTypes": [
+        "debuff_atk"
+      ],
+      "requiredTagIds": [
+        "dark",
+        "drain"
+      ],
+      "summary": "30% 암흑 피해 & 시전자 MP 25 즉시 충전",
+      "fullDesc": "공격력이 약화된 적의 영혼 정수를 갈고리로 낚아채 30% 암흑 피해를 입히고 시전자의 마나를 25 즉시 충전합니다.",
+      "bannerColor": "#311b92",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "mp_drain",
+        "primaryBonusDamageRatio": 0.3,
+        "splashDamageRatio": 0,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    },
+    {
+      "id": "thermal_compression",
+      "index": 15,
+      "comboName": "열압력 열폭",
+      "icon": "🔥💥",
+      "triggerStatus": "화상",
+      "triggerStatusTypes": [
+        "burn"
+      ],
+      "requiredTagIds": [
+        "crush",
+        "shield_break"
+      ],
+      "summary": "고열 압축 폭발 & 인접 적 35% 파편 피해",
+      "fullDesc": "불타는 적을 둔기로 짓이겨 고열을 순간 압축 폭발시킵니다. 타겟에게 40% 추가 화염 피해 및 주변 적들에게 35% 파편 피해",
+      "bannerColor": "#ff3d00",
+      "isPrototypeCore": false,
+      "effectSpec": {
+        "effectType": "burn_splash",
+        "primaryBonusDamageRatio": 0.4,
+        "splashDamageRatio": 0.35,
+        "consumesTriggerStatus": false,
+        "targetMaxHpRatio": 0,
+        "bossDamageCap": 0,
+        "bleedDetonationMult": 0,
+        "bonusStatusType": "",
+        "bonusStatusTurns": 0,
+        "bonusStatusMagnitude": 0,
+        "spreadStatusType": "",
+        "spreadStatusTurns": 0,
+        "spreadDefaultMagnitude": 0,
+        "breakGaugeReduction": 0
+      }
+    }
+  ],
+  "skillTagCount": 21,
+  "skillTags": [
+    {
+      "id": "holy",
+      "label": "신성",
+      "icon": "✨",
+      "textColor": "#ffd54f",
+      "bgColor": "#ffd54f1a",
+      "borderColor": "#ffd54f44"
+    },
+    {
+      "id": "crush",
+      "label": "강타",
+      "icon": "🔨",
+      "textColor": "#ff9100",
+      "bgColor": "#ff91001a",
+      "borderColor": "#ff910044"
+    },
+    {
+      "id": "storm",
+      "label": "폭풍",
+      "icon": "🌪️",
+      "textColor": "#c8aa6e",
+      "bgColor": "#c8aa6e1a",
+      "borderColor": "#c8aa6e44"
+    },
+    {
+      "id": "lightning",
+      "label": "뇌격",
+      "icon": "⚡",
+      "textColor": "#ffee58",
+      "bgColor": "#ffeb3b1a",
+      "borderColor": "#ffeb3b44"
+    },
+    {
+      "id": "snipe",
+      "label": "저격",
+      "icon": "🎯",
+      "textColor": "#29b6f6",
+      "bgColor": "#29b6f61a",
+      "borderColor": "#29b6f644"
+    },
+    {
+      "id": "pierce",
+      "label": "관통",
+      "icon": "🏹",
+      "textColor": "#42a5f5",
+      "bgColor": "#42a5f51a",
+      "borderColor": "#42a5f544"
+    },
+    {
+      "id": "slash",
+      "label": "베기",
+      "icon": "🗡️",
+      "textColor": "#ef5350",
+      "bgColor": "#ef53501a",
+      "borderColor": "#ef535044"
+    },
+    {
+      "id": "dark",
+      "label": "암흑",
+      "icon": "🔮",
+      "textColor": "#b39ddb",
+      "bgColor": "#7e57c21a",
+      "borderColor": "#7e57c244"
+    },
+    {
+      "id": "magic",
+      "label": "마법",
+      "icon": "✨",
+      "textColor": "#b388ff",
+      "bgColor": "#7c4dff1a",
+      "borderColor": "#7c4dff44"
+    },
+    {
+      "id": "elemental",
+      "label": "원소",
+      "icon": "🔮",
+      "textColor": "#b388ff",
+      "bgColor": "#7c4dff1a",
+      "borderColor": "#7c4dff44"
+    },
+    {
+      "id": "shield_break",
+      "label": "방패 파쇄",
+      "icon": "🛡️💥",
+      "textColor": "#ab47bc",
+      "bgColor": "#ab47bc1a",
+      "borderColor": "#ab47bc44"
+    },
+    {
+      "id": "heal",
+      "label": "치유",
+      "icon": "💚",
+      "textColor": "#66bb6a",
+      "bgColor": "#66bb6a1a",
+      "borderColor": "#66bb6a44"
+    },
+    {
+      "id": "regen",
+      "label": "재생",
+      "icon": "🌱",
+      "textColor": "#26a69a",
+      "bgColor": "#26a69a1a",
+      "borderColor": "#26a69a44"
+    },
+    {
+      "id": "drain",
+      "label": "흡혈",
+      "icon": "🩸",
+      "textColor": "#e91e63",
+      "bgColor": "#e91e631a",
+      "borderColor": "#e91e6344"
+    },
+    {
+      "id": "shield",
+      "label": "보호막",
+      "icon": "🛡️",
+      "textColor": "#c8aa6e",
+      "bgColor": "#c8aa6e1a",
+      "borderColor": "#c8aa6e44"
+    },
+    {
+      "id": "stun",
+      "label": "기절",
+      "icon": "💫",
+      "textColor": "#ffea00",
+      "bgColor": "#ffea001a",
+      "borderColor": "#ffea0044"
+    },
+    {
+      "id": "bleed",
+      "label": "출혈",
+      "icon": "🩸",
+      "textColor": "#ff1744",
+      "bgColor": "#ff17441a",
+      "borderColor": "#ff174444"
+    },
+    {
+      "id": "poison",
+      "label": "중독",
+      "icon": "☣️",
+      "textColor": "#00e676",
+      "bgColor": "#00e6761a",
+      "borderColor": "#00e67644"
+    },
+    {
+      "id": "freeze",
+      "label": "빙결",
+      "icon": "❄️",
+      "textColor": "#80d8ff",
+      "bgColor": "#80d8ff1a",
+      "borderColor": "#80d8ff44"
+    },
+    {
+      "id": "burn",
+      "label": "화상",
+      "icon": "🔥",
+      "textColor": "#ff6d00",
+      "bgColor": "#ff6d001a",
+      "borderColor": "#ff6d0044"
+    },
+    {
+      "id": "attack",
+      "label": "공격",
+      "icon": "⚔️",
+      "textColor": "#8b9bb4",
+      "bgColor": "#8b9bb41a",
+      "borderColor": "#8b9bb444"
+    }
+  ]
+}

@@ -1,0 +1,4565 @@
+fileFormatVersion: 2
+guid: 7381f61001602184a89b622680cc50f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 284754565307572106
+    second: fire_aoe_0
+  - first:
+      213: 51695332519472896
+    second: fire_aoe_1
+  - first:
+      213: 1208786954844241624
+    second: fire_aoe_2
+  - first:
+      213: 2544807322607046384
+    second: fire_aoe_3
+  - first:
+      213: 5306726242265315534
+    second: fire_aoe_4
+  - first:
+      213: 6581851336743270640
+    second: fire_aoe_5
+  - first:
+      213: 5634327655627686506
+    second: fire_aoe_6
+  - first:
+      213: -3251536953290095434
+    second: fire_aoe_7
+  - first:
+      213: 1359940481332513964
+    second: fire_aoe_8
+  - first:
+      213: -7899098532152394670
+    second: fire_aoe_9
+  - first:
+      213: 5636876424398692135
+    second: fire_aoe_10
+  - first:
+      213: -801313851772413757
+    second: fire_aoe_11
+  - first:
+      213: -3703512610224652833
+    second: fire_aoe_12
+  - first:
+      213: -4543480843477658157
+    second: fire_aoe_13
+  - first:
+      213: -2336970843922270879
+    second: fire_aoe_14
+  - first:
+      213: 8371654601278699340
+    second: fire_aoe_15
+  - first:
+      213: 36065051113136418
+    second: fire_aoe_16
+  - first:
+      213: 8748727329191707838
+    second: fire_aoe_17
+  - first:
+      213: -7587746653805369099
+    second: fire_aoe_18
+  - first:
+      213: 1033124605082090593
+    second: fire_aoe_19
+  - first:
+      213: 1208368077678281338
+    second: fire_aoe_20
+  - first:
+      213: -699782118673770457
+    second: fire_aoe_21
+  - first:
+      213: 8984232846728548295
+    second: fire_aoe_22
+  - first:
+      213: -7924111633422070256
+    second: fire_aoe_23
+  - first:
+      213: -7646860104991678053
+    second: fire_aoe_24
+  - first:
+      213: 2430512466867193608
+    second: fire_aoe_25
+  - first:
+      213: 4366944926500615134
+    second: fire_aoe_26
+  - first:
+      213: 6851488820189293821
+    second: fire_aoe_27
+  - first:
+      213: 4344859562591305662
+    second: fire_aoe_28
+  - first:
+      213: -4638895225559694529
+    second: fire_aoe_29
+  - first:
+      213: 5371822058469561087
+    second: fire_aoe_30
+  - first:
+      213: -4873286277810152057
+    second: fire_aoe_31
+  - first:
+      213: 8726852405961964897
+    second: fire_aoe_32
+  - first:
+      213: 7017670451510353868
+    second: fire_aoe_33
+  - first:
+      213: 2999439201717329087
+    second: fire_aoe_34
+  - first:
+      213: 9171640366772448107
+    second: fire_aoe_35
+  - first:
+      213: 7007304363597049311
+    second: fire_aoe_36
+  - first:
+      213: -7771993567385391221
+    second: fire_aoe_37
+  - first:
+      213: -419805876311293719
+    second: fire_aoe_38
+  - first:
+      213: -3142109725160397169
+    second: fire_aoe_39
+  - first:
+      213: -7210091108146397985
+    second: fire_aoe_40
+  - first:
+      213: 6732182066514428168
+    second: fire_aoe_41
+  - first:
+      213: -5792493557322506911
+    second: fire_aoe_42
+  - first:
+      213: 4988233189698027231
+    second: fire_aoe_43
+  - first:
+      213: 1651459285125284426
+    second: fire_aoe_44
+  - first:
+      213: -2295572254616396051
+    second: fire_aoe_45
+  - first:
+      213: -7050255100846502448
+    second: fire_aoe_46
+  - first:
+      213: -4910737150390355113
+    second: fire_aoe_47
+  - first:
+      213: 779496812903539910
+    second: fire_aoe_48
+  - first:
+      213: 104022669621631991
+    second: fire_aoe_49
+  - first:
+      213: 7938171265535278477
+    second: fire_aoe_50
+  - first:
+      213: 7760461344832272525
+    second: fire_aoe_51
+  - first:
+      213: 571251664171779000
+    second: fire_aoe_52
+  - first:
+      213: 8430296938296568589
+    second: fire_aoe_53
+  - first:
+      213: -998624558142880448
+    second: fire_aoe_54
+  - first:
+      213: 2846661985865390932
+    second: fire_aoe_55
+  - first:
+      213: -5389817535376091939
+    second: fire_aoe_56
+  - first:
+      213: 1456144411512678546
+    second: fire_aoe_57
+  - first:
+      213: 1393239839248071027
+    second: fire_aoe_58
+  - first:
+      213: 1481699285277302966
+    second: fire_aoe_59
+  - first:
+      213: 2486738895148875459
+    second: fire_aoe_60
+  - first:
+      213: 7095849290689316162
+    second: fire_aoe_61
+  - first:
+      213: 8577095469898651600
+    second: fire_aoe_62
+  - first:
+      213: -7758458726155923757
+    second: fire_aoe_63
+  - first:
+      213: 6616108923017340751
+    second: fire_aoe_64
+  - first:
+      213: 5509576335104720293
+    second: fire_aoe_65
+  - first:
+      213: -4258149523528301370
+    second: fire_aoe_66
+  - first:
+      213: -4891056074035904004
+    second: fire_aoe_67
+  - first:
+      213: 8067542159131935212
+    second: fire_aoe_68
+  - first:
+      213: -4538256925419625207
+    second: fire_aoe_69
+  - first:
+      213: -2386780748288659647
+    second: fire_aoe_70
+  - first:
+      213: -804392971484496464
+    second: fire_aoe_71
+  - first:
+      213: -9054366304505337504
+    second: fire_aoe_72
+  - first:
+      213: 7251520851614131948
+    second: fire_aoe_73
+  - first:
+      213: -1847021516026845848
+    second: fire_aoe_74
+  - first:
+      213: -6846624627914489721
+    second: fire_aoe_75
+  - first:
+      213: 7542655560334260561
+    second: fire_aoe_76
+  - first:
+      213: -6420510102884004079
+    second: fire_aoe_77
+  - first:
+      213: -1633031846383330247
+    second: fire_aoe_78
+  - first:
+      213: 1575228241290769967
+    second: fire_aoe_79
+  - first:
+      213: -3885202737024739512
+    second: fire_aoe_80
+  - first:
+      213: -4269241414905829719
+    second: fire_aoe_81
+  - first:
+      213: 2234829190810054744
+    second: fire_aoe_82
+  - first:
+      213: 2819083247619433160
+    second: fire_aoe_83
+  - first:
+      213: -3204533627706748638
+    second: fire_aoe_84
+  - first:
+      213: -6446060540045581197
+    second: fire_aoe_85
+  - first:
+      213: 6560027023587226893
+    second: fire_aoe_86
+  - first:
+      213: 5609878806108376138
+    second: fire_aoe_87
+  - first:
+      213: -5262580486241593515
+    second: fire_aoe_88
+  - first:
+      213: 5768546033292855351
+    second: fire_aoe_89
+  - first:
+      213: 4739130734956103133
+    second: fire_aoe_90
+  - first:
+      213: -8202960908422684116
+    second: fire_aoe_91
+  - first:
+      213: -5534724446820827139
+    second: fire_aoe_92
+  - first:
+      213: 4937831247241532283
+    second: fire_aoe_93
+  - first:
+      213: 7800619090259702370
+    second: fire_aoe_94
+  - first:
+      213: 5633881633714071325
+    second: fire_aoe_95
+  - first:
+      213: -8055656924896396304
+    second: fire_aoe_96
+  - first:
+      213: 6992591569322117581
+    second: fire_aoe_97
+  - first:
+      213: 8646589171031572375
+    second: fire_aoe_98
+  - first:
+      213: 3653106381470246706
+    second: fire_aoe_99
+  - first:
+      213: 1926685600121886461
+    second: fire_aoe_100
+  - first:
+      213: 5696819788894038982
+    second: fire_aoe_101
+  - first:
+      213: 766633237017197499
+    second: fire_aoe_102
+  - first:
+      213: 7322718459710584657
+    second: fire_aoe_103
+  - first:
+      213: 490993572226388050
+    second: fire_aoe_104
+  - first:
+      213: 8571954811560478244
+    second: fire_aoe_105
+  - first:
+      213: -520557774257206440
+    second: fire_aoe_106
+  - first:
+      213: -4656599795859052425
+    second: fire_aoe_107
+  - first:
+      213: 2140281123974541196
+    second: fire_aoe_108
+  - first:
+      213: 5089233954919847519
+    second: fire_aoe_109
+  - first:
+      213: 2285981362555907823
+    second: fire_aoe_110
+  - first:
+      213: -4049998803788433682
+    second: fire_aoe_111
+  - first:
+      213: -6205202111764520319
+    second: fire_aoe_112
+  - first:
+      213: -2161232729405673238
+    second: fire_aoe_113
+  - first:
+      213: -7325946625583590592
+    second: fire_aoe_114
+  - first:
+      213: 8113713837503236317
+    second: fire_aoe_115
+  - first:
+      213: 8916898775914630882
+    second: fire_aoe_116
+  - first:
+      213: 6386322959185077071
+    second: fire_aoe_117
+  - first:
+      213: 5230479852976384489
+    second: fire_aoe_118
+  - first:
+      213: 2601622721344824575
+    second: fire_aoe_119
+  - first:
+      213: 2726129426767531546
+    second: fire_aoe_120
+  - first:
+      213: -8301779489843287124
+    second: fire_aoe_121
+  - first:
+      213: -3987092400619523273
+    second: fire_aoe_122
+  - first:
+      213: -2118564874232557578
+    second: fire_aoe_123
+  - first:
+      213: 444494326851891626
+    second: fire_aoe_124
+  - first:
+      213: -9181888603382654696
+    second: fire_aoe_125
+  - first:
+      213: 5807231783449574809
+    second: fire_aoe_126
+  - first:
+      213: -6156218093866880340
+    second: fire_aoe_127
+  - first:
+      213: 7810254970880456012
+    second: fire_aoe_128
+  - first:
+      213: -6037204723449565550
+    second: fire_aoe_129
+  - first:
+      213: 7468369765005174550
+    second: fire_aoe_130
+  - first:
+      213: 8166416657084398731
+    second: fire_aoe_131
+  - first:
+      213: -8937504331254268358
+    second: fire_aoe_132
+  - first:
+      213: 7561231891262577080
+    second: fire_aoe_133
+  - first:
+      213: 7470124230458972696
+    second: fire_aoe_134
+  - first:
+      213: 1982151812427292188
+    second: fire_aoe_135
+  - first:
+      213: 5570167570355087224
+    second: fire_aoe_136
+  - first:
+      213: 6844987273106999323
+    second: fire_aoe_137
+  - first:
+      213: -3875265750362561771
+    second: fire_aoe_138
+  - first:
+      213: 7090720553998210680
+    second: fire_aoe_139
+  - first:
+      213: 5443108663461219900
+    second: fire_aoe_140
+  - first:
+      213: 2373846166103126685
+    second: fire_aoe_141
+  - first:
+      213: -6968556748045013930
+    second: fire_aoe_142
+  - first:
+      213: -1477850759199328042
+    second: fire_aoe_143
+  - first:
+      213: -1141515374791720086
+    second: fire_aoe_144
+  - first:
+      213: 7574250606175850119
+    second: fire_aoe_145
+  - first:
+      213: -6668623359887399653
+    second: fire_aoe_146
+  - first:
+      213: 5276273560372090432
+    second: fire_aoe_147
+  - first:
+      213: -342142977115786526
+    second: fire_aoe_148
+  - first:
+      213: 2974541303225546962
+    second: fire_aoe_149
+  - first:
+      213: -4609308787415595691
+    second: fire_aoe_150
+  - first:
+      213: -7514856234782405411
+    second: fire_aoe_151
+  - first:
+      213: -8038803030973192690
+    second: fire_aoe_152
+  - first:
+      213: 6014392100316679046
+    second: fire_aoe_153
+  - first:
+      213: -4307067412848676681
+    second: fire_aoe_154
+  - first:
+      213: 8505566392373992375
+    second: fire_aoe_155
+  - first:
+      213: 6960994184936628952
+    second: fire_aoe_156
+  - first:
+      213: -1646318852499938819
+    second: fire_aoe_157
+  - first:
+      213: 6948458413787552605
+    second: fire_aoe_158
+  - first:
+      213: 1487029828863494554
+    second: fire_aoe_159
+  - first:
+      213: -2725055978078901670
+    second: fire_aoe_160
+  - first:
+      213: -7912293949838419678
+    second: fire_aoe_161
+  - first:
+      213: 6939085299380394994
+    second: fire_aoe_162
+  - first:
+      213: -8782287794104685704
+    second: fire_aoe_163
+  - first:
+      213: 1262860863578122148
+    second: fire_aoe_164
+  - first:
+      213: 6920668970478030329
+    second: fire_aoe_165
+  - first:
+      213: 6480672346342143871
+    second: fire_aoe_166
+  - first:
+      213: -6658492750737358122
+    second: fire_aoe_167
+  - first:
+      213: 6440403828932590532
+    second: fire_aoe_168
+  - first:
+      213: 5756297820861761297
+    second: fire_aoe_169
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 726
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f1459b4c6a3f300800000000000000
+      internalID: 284754565307572106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 760
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f6e5b81a8a7b000800000000000000
+      internalID: 51695332519472896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 769
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8defd9cb45976c010800000000000000
+      internalID: 1208786954844241624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 725
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe4ec5e6c8f05320800000000000000
+      internalID: 2544807322607046384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 761
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8b77ea66745a940800000000000000
+      internalID: 5306726242265315534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 770
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8330b2bee675b50800000000000000
+      internalID: 6581851336743270640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 724
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6209dd9627213e40800000000000000
+      internalID: 5634327655627686506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 724
+        width: 52
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4861d4e5830e2d0800000000000000
+      internalID: -3251536953290095434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 723
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac8f7999aa7fd210800000000000000
+      internalID: 1359940481332513964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 724
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c3f397cb3c06290800000000000000
+      internalID: -7899098532152394670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 723
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fde071e353a3e40800000000000000
+      internalID: 5636876424398692135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 722
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8518f1c4921e4f0800000000000000
+      internalID: -801313851772413757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 762
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd316e27ea7a9cc0800000000000000
+      internalID: -3703512610224652833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 755
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5d8b8ce3052f0c0800000000000000
+      internalID: -4543480843477658157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 756
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16571953669619fd0800000000000000
+      internalID: -2336970843922270879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 757
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c473b7341871e2470800000000000000
+      internalID: 8371654601278699340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 757
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221a76019f0208000800000000000000
+      internalID: 36065051113136418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 738
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb449353729b96970800000000000000
+      internalID: 8748727329191707838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 740
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8a546be98e2b690800000000000000
+      internalID: -7587746653805369099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 740
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c32a6ca55665e00800000000000000
+      internalID: 1033124605082090593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 730
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a728feb4d5cf4c010800000000000000
+      internalID: 1208368077678281338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 730
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7289744eedfd946f0800000000000000
+      internalID: -699782118673770457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 723
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfc6a07c286eac70800000000000000
+      internalID: 8984232846728548295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 622
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e46510476e70290800000000000000
+      internalID: -7924111633422070256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 665
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b916dd2df35e0e590800000000000000
+      internalID: -7646860104991678053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 622
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80707c1163aeab120800000000000000
+      internalID: 2430512466867193608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 666
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed373c906418a9c30800000000000000
+      internalID: 4366944926500615134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 622
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc61fdf7c0651f50800000000000000
+      internalID: 6851488820189293821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 667
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfb63b80ca0c4c30800000000000000
+      internalID: 4344859562591305662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 660
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33424ace555f9fb0800000000000000
+      internalID: -4638895225559694529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 621
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff29fa773bb8c8a40800000000000000
+      internalID: 5371822058469561087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 631
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d175a33fb9e5cb0800000000000000
+      internalID: -4873286277810152057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 665
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d30a0c6020c1970800000000000000
+      internalID: 8726852405961964897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 626
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf970d2816c36160800000000000000
+      internalID: 7017670451510353868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 666
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc1ebfef0620a920800000000000000
+      internalID: 2999439201717329087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 621
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bea15f156384f70800000000000000
+      internalID: 9171640366772448107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 667
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd2f314132fe3160800000000000000
+      internalID: 7007304363597049311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 624
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f6f5b3705542490800000000000000
+      internalID: -7771993567385391221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 652
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e008db97cc8c2af0800000000000000
+      internalID: -419805876311293719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 659
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86a3824adbf464d0800000000000000
+      internalID: -3142109725160397169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 651
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc3bbc765c90fb90800000000000000
+      internalID: -7210091108146397985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 659
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80109ddbbe38d6d50800000000000000
+      internalID: 6732182066514428168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 653
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d9d00bccdec9fa0800000000000000
+      internalID: -5792493557322506911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 653
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeb3c048a3c93540800000000000000
+      internalID: 4988233189698027231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 632
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42c9e258792be610800000000000000
+      internalID: 1651459285125284426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 632
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deed857623d7420e0800000000000000
+      internalID: -2295572254616396051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 631
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd8822f656782e90800000000000000
+      internalID: -7050255100846502448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 626
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b3ba5749e89dbb0800000000000000
+      internalID: -4910737150390355113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 620
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c42aaca83451da00800000000000000
+      internalID: 779496812903539910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 620
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb926f1110917100800000000000000
+      internalID: 104022669621631991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 623
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d717035bc0a2e60800000000000000
+      internalID: 7938171265535278477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 523
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88b0e7f972b2bb60800000000000000
+      internalID: 7760461344832272525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_52
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 522
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b34f48ac5e7de700800000000000000
+      internalID: 571251664171779000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_53
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 523
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bea36566e6ef470800000000000000
+      internalID: 8430296938296568589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 525
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04589eb514c2422f0800000000000000
+      internalID: -998624558142880448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_55
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 524
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b5d1f6eff518720800000000000000
+      internalID: 2846661985865390932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_56
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 567
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd49cbf02858335b0800000000000000
+      internalID: -5389817535376091939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_57
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 523
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29822e590a3453410800000000000000
+      internalID: 1456144411512678546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_58
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 523
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379bd498048c55310800000000000000
+      internalID: 1393239839248071027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_59
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 564
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b067ea46ad009410800000000000000
+      internalID: 1481699285277302966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_60
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 539
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cefe7e89dba28220800000000000000
+      internalID: 2486738895148875459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_61
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 539
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2458e3f9555897260800000000000000
+      internalID: 7095849290689316162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_62
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 551
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7dbefe2e6f70770800000000000000
+      internalID: 8577095469898651600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_63
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 552
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de42f605ea645490800000000000000
+      internalID: -7758458726155923757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_64
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 539
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47adb7030421db50800000000000000
+      internalID: 6616108923017340751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_65
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 553
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adb0dc5c72f57c40800000000000000
+      internalID: 5509576335104720293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_66
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 553
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4c899a19308e4c0800000000000000
+      internalID: -4258149523528301370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_67
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 543
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1c2922a6a7f1cb0800000000000000
+      internalID: -4891056074035904004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_68
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 544
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce10c8d99daa5ff60800000000000000
+      internalID: 8067542159131935212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_69
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 522
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90528ecfe5fd401c0800000000000000
+      internalID: -4538256925419625207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_70
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 529
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f638d1e8370eed0800000000000000
+      internalID: -2386780748288659647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_71
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 530
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd78d2bad836d4f0800000000000000
+      internalID: -804392971484496464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_72
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 424
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06961b171dd685280800000000000000
+      internalID: -9054366304505337504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_73
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 465
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce66cc95bc392a460800000000000000
+      internalID: 7251520851614131948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_74
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 423
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86567b497bf0e56e0800000000000000
+      internalID: -1847021516026845848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_75
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 466
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78047b60d27ebf0a0800000000000000
+      internalID: -6846624627914489721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_76
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 423
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15939d8f445eca860800000000000000
+      internalID: 7542655560334260561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_77
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 422
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fcac82414c5e6a0800000000000000
+      internalID: -6420510102884004079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_78
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 423
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cdb69103e4659e0800000000000000
+      internalID: -1633031846383330247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_79
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 458
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26bc425db55cd510800000000000000
+      internalID: 1575228241290769967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_80
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 427
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847d34302bcf41ac0800000000000000
+      internalID: -3885202737024739512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_81
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 459
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6e6247d8b90c4c0800000000000000
+      internalID: -4269241414905829719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_82
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 422
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85038e3fe45b30f10800000000000000
+      internalID: 2234829190810054744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_83
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 459
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c26c9e07456f1720800000000000000
+      internalID: 2819083247619433160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_84
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 421
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221deb9d4a53783d0800000000000000
+      internalID: -3204533627706748638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_85
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 460
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374abed671efa86a0800000000000000
+      internalID: -6446060540045581197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_86
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 455
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0531e942d5e90b50800000000000000
+      internalID: 6560027023587226893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_87
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 456
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c051f3d0b4add40800000000000000
+      internalID: 5609878806108376138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_88
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 457
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557daab1eee87f6b0800000000000000
+      internalID: -5262580486241593515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_89
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 439
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738c8e0ed0efd0050800000000000000
+      internalID: 5768546033292855351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_90
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 440
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5c1316b46c4c140800000000000000
+      internalID: 4739130734956103133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_91
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 440
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22ec03d38a392e80800000000000000
+      internalID: -8202960908422684116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_92
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 431
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfff2999075b033b0800000000000000
+      internalID: -5534724446820827139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_93
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 431
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73d7ac8b53b68440800000000000000
+      internalID: 4937831247241532283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_94
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 431
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2627f0fabbd514c60800000000000000
+      internalID: 7800619090259702370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_95
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 431
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17ef1c0f719f2e40800000000000000
+      internalID: 5633881633714071325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_96
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 430
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb722f15be843090800000000000000
+      internalID: -8055656924896396304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_97
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 421
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc906d4ebfcaa0160800000000000000
+      internalID: 6992591569322117581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_98
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 422
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f731a1a0bdef770800000000000000
+      internalID: 8646589171031572375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_99
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 320
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2372f3226e072b230800000000000000
+      internalID: 3653106381470246706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_100
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 320
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df610256856fcba10800000000000000
+      internalID: 1926685600121886461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_101
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 323
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbe17a3a6b2f0f40800000000000000
+      internalID: 5696819788894038982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_102
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 323
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbfa650ed0a3aa00800000000000000
+      internalID: 766633237017197499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_103
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 330
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157be3544a58f9560800000000000000
+      internalID: 7322718459710584657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_104
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 330
+        width: 54
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250dd837d0c50d600800000000000000
+      internalID: 490993572226388050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_105
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 329
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42643c52c73b5f670800000000000000
+      internalID: 8571954811560478244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_106
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 324
+        width: 59
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bc45c567b96c8f0800000000000000
+      internalID: -520557774257206440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_107
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 365
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7782aaa482f606fb0800000000000000
+      internalID: -4656599795859052425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_108
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 345
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fe9f1b75ec3bd10800000000000000
+      internalID: 2140281123974541196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_109
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 339
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f569add615790a640800000000000000
+      internalID: 5089233954919847519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_110
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 339
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeee4600ff69bf10800000000000000
+      internalID: 2285981362555907823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_111
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 338
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6fe67bb838bc7c0800000000000000
+      internalID: -4049998803788433682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_112
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 338
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182a5c05e81b2e9a0800000000000000
+      internalID: -6205202111764520319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_113
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 331
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0b3d68842c102e0800000000000000
+      internalID: -2161232729405673238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_114
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 330
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0435e9acb52055a90800000000000000
+      internalID: -7325946625583590592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_115
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 330
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd84d853fb3b99070800000000000000
+      internalID: 8113713837503236317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_116
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 322
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eec18461303fbb70800000000000000
+      internalID: 8916898775914630882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_117
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 325
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43e52b25e6c0a850800000000000000
+      internalID: 6386322959185077071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_118
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 324
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9ae79c6b5669840800000000000000
+      internalID: 5230479852976384489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_119
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 229
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4e751c412da1420800000000000000
+      internalID: 2601622721344824575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_120
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 266
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ec73e154825d520800000000000000
+      internalID: 2726129426767531546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_121
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 223
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab6448e9872acc80800000000000000
+      internalID: -8301779489843287124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_122
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 268
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733f96e06900ba8c0800000000000000
+      internalID: -3987092400619523273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_123
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 257
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff8fb5b8785992e0800000000000000
+      internalID: -2118564874232557578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_124
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 230
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1fea83c392b2600800000000000000
+      internalID: 444494326851891626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_125
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 222
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8195b2486f0639080800000000000000
+      internalID: -9181888603382654696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_126
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 229
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dbedcf98e679050800000000000000
+      internalID: 5807231783449574809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_127
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 229
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca27b3bb248b09aa0800000000000000
+      internalID: -6156218093866880340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_128
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 229
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45fe88f389936c60800000000000000
+      internalID: 7810254970880456012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_129
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 226
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6a7e5a4a873ca0800000000000000
+      internalID: -6037204723449565550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_130
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 223
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617a66e6bbaf4a760800000000000000
+      internalID: 7468369765005174550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_131
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 223
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c395d9ea0f45170800000000000000
+      internalID: 8166416657084398731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_132
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 228
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ef215e92b97f380800000000000000
+      internalID: -8937504331254268358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_133
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 222
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b99f0f0854eee860800000000000000
+      internalID: 7561231891262577080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_134
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 227
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a9b80c8663ba760800000000000000
+      internalID: 7470124230458972696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_135
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 226
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e10ae4294028b10800000000000000
+      internalID: 1982151812427292188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_136
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 125
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8776a6aa4e53d4d40800000000000000
+      internalID: 5570167570355087224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_137
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 125
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18cc9998a74efe50800000000000000
+      internalID: 6844987273106999323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_138
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 125
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513e663055a483ac0800000000000000
+      internalID: -3875265750362561771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_139
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 124
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876df9e86cc476260800000000000000
+      internalID: 7090720553998210680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_140
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 127
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e05779d7ec98b40800000000000000
+      internalID: 5443108663461219900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_141
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 126
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92fff9c28891f020800000000000000
+      internalID: 2373846166103126685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_142
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 126
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c20a30f86ba4f90800000000000000
+      internalID: -6968556748045013930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_143
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 138
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8f1e2809e9d7be0800000000000000
+      internalID: -1477850759199328042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_144
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 125
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6384eb80d58820f0800000000000000
+      internalID: -1141515374791720086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_145
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 138
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e06e4dbc42d1960800000000000000
+      internalID: 7574250606175850119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_146
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 128
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b152a05d26a4473a0800000000000000
+      internalID: -6668623359887399653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_147
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04693c729d6193940800000000000000
+      internalID: 5276273560372090432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_148
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e27e9a66c6704bf0800000000000000
+      internalID: -342142977115786526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_149
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d87c743e81b74920800000000000000
+      internalID: 2974541303225546962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_150
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 127
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555c10a34127800c0800000000000000
+      internalID: -4609308787415595691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_151
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc4aa3e11ed5b790800000000000000
+      internalID: -7514856234782405411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_152
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 25
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0662871c3f607090800000000000000
+      internalID: -8038803030973192690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_153
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 59
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b8a47efb9677350800000000000000
+      internalID: 6014392100316679046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_154
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 25
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b07e7102093a34c0800000000000000
+      internalID: -4307067412848676681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_155
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 66
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbd3f6c197d90670800000000000000
+      internalID: 8505566392373992375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_156
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 59
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d225bc845b6a9060800000000000000
+      internalID: 6960994184936628952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_157
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 25
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df166b9e9b91729e0800000000000000
+      internalID: -1646318852499938819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_158
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 67
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b9162ec12ed6060800000000000000
+      internalID: 6948458413787552605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_159
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 60
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9981df20cdf2a410800000000000000
+      internalID: 1487029828863494554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_160
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 24
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6d81a608ae2ad0800000000000000
+      internalID: -2725055978078901670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_161
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 68
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2299861e292e13290800000000000000
+      internalID: -7912293949838419678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_162
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 68
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb14bf90559c4060800000000000000
+      internalID: 6939085299380394994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_163
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 26
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b242528cb0f1680800000000000000
+      internalID: -8782287794104685704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_164
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 60
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a72156b345968110800000000000000
+      internalID: 1262860863578122148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_165
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 69
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd4969e2c72b0060800000000000000
+      internalID: 6920668970478030329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_166
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77bb65b929ffe950800000000000000
+      internalID: 6480672346342143871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_167
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 39
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d249c41f184893a0800000000000000
+      internalID: -6658492750737358122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_168
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 39
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbb791e829e06950800000000000000
+      internalID: 6440403828932590532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_aoe_169
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 38
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11702d1be5a72ef40800000000000000
+      internalID: 5756297820861761297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fire_aoe_0: 284754565307572106
+      fire_aoe_1: 51695332519472896
+      fire_aoe_10: 5636876424398692135
+      fire_aoe_100: 1926685600121886461
+      fire_aoe_101: 5696819788894038982
+      fire_aoe_102: 766633237017197499
+      fire_aoe_103: 7322718459710584657
+      fire_aoe_104: 490993572226388050
+      fire_aoe_105: 8571954811560478244
+      fire_aoe_106: -520557774257206440
+      fire_aoe_107: -4656599795859052425
+      fire_aoe_108: 2140281123974541196
+      fire_aoe_109: 5089233954919847519
+      fire_aoe_11: -801313851772413757
+      fire_aoe_110: 2285981362555907823
+      fire_aoe_111: -4049998803788433682
+      fire_aoe_112: -6205202111764520319
+      fire_aoe_113: -2161232729405673238
+      fire_aoe_114: -7325946625583590592
+      fire_aoe_115: 8113713837503236317
+      fire_aoe_116: 8916898775914630882
+      fire_aoe_117: 6386322959185077071
+      fire_aoe_118: 5230479852976384489
+      fire_aoe_119: 2601622721344824575
+      fire_aoe_12: -3703512610224652833
+      fire_aoe_120: 2726129426767531546
+      fire_aoe_121: -8301779489843287124
+      fire_aoe_122: -3987092400619523273
+      fire_aoe_123: -2118564874232557578
+      fire_aoe_124: 444494326851891626
+      fire_aoe_125: -9181888603382654696
+      fire_aoe_126: 5807231783449574809
+      fire_aoe_127: -6156218093866880340
+      fire_aoe_128: 7810254970880456012
+      fire_aoe_129: -6037204723449565550
+      fire_aoe_13: -4543480843477658157
+      fire_aoe_130: 7468369765005174550
+      fire_aoe_131: 8166416657084398731
+      fire_aoe_132: -8937504331254268358
+      fire_aoe_133: 7561231891262577080
+      fire_aoe_134: 7470124230458972696
+      fire_aoe_135: 1982151812427292188
+      fire_aoe_136: 5570167570355087224
+      fire_aoe_137: 6844987273106999323
+      fire_aoe_138: -3875265750362561771
+      fire_aoe_139: 7090720553998210680
+      fire_aoe_14: -2336970843922270879
+      fire_aoe_140: 5443108663461219900
+      fire_aoe_141: 2373846166103126685
+      fire_aoe_142: -6968556748045013930
+      fire_aoe_143: -1477850759199328042
+      fire_aoe_144: -1141515374791720086
+      fire_aoe_145: 7574250606175850119
+      fire_aoe_146: -6668623359887399653
+      fire_aoe_147: 5276273560372090432
+      fire_aoe_148: -342142977115786526
+      fire_aoe_149: 2974541303225546962
+      fire_aoe_15: 8371654601278699340
+      fire_aoe_150: -4609308787415595691
+      fire_aoe_151: -7514856234782405411
+      fire_aoe_152: -8038803030973192690
+      fire_aoe_153: 6014392100316679046
+      fire_aoe_154: -4307067412848676681
+      fire_aoe_155: 8505566392373992375
+      fire_aoe_156: 6960994184936628952
+      fire_aoe_157: -1646318852499938819
+      fire_aoe_158: 6948458413787552605
+      fire_aoe_159: 1487029828863494554
+      fire_aoe_16: 36065051113136418
+      fire_aoe_160: -2725055978078901670
+      fire_aoe_161: -7912293949838419678
+      fire_aoe_162: 6939085299380394994
+      fire_aoe_163: -8782287794104685704
+      fire_aoe_164: 1262860863578122148
+      fire_aoe_165: 6920668970478030329
+      fire_aoe_166: 6480672346342143871
+      fire_aoe_167: -6658492750737358122
+      fire_aoe_168: 6440403828932590532
+      fire_aoe_169: 5756297820861761297
+      fire_aoe_17: 8748727329191707838
+      fire_aoe_18: -7587746653805369099
+      fire_aoe_19: 1033124605082090593
+      fire_aoe_2: 1208786954844241624
+      fire_aoe_20: 1208368077678281338
+      fire_aoe_21: -699782118673770457
+      fire_aoe_22: 8984232846728548295
+      fire_aoe_23: -7924111633422070256
+      fire_aoe_24: -7646860104991678053
+      fire_aoe_25: 2430512466867193608
+      fire_aoe_26: 4366944926500615134
+      fire_aoe_27: 6851488820189293821
+      fire_aoe_28: 4344859562591305662
+      fire_aoe_29: -4638895225559694529
+      fire_aoe_3: 2544807322607046384
+      fire_aoe_30: 5371822058469561087
+      fire_aoe_31: -4873286277810152057
+      fire_aoe_32: 8726852405961964897
+      fire_aoe_33: 7017670451510353868
+      fire_aoe_34: 2999439201717329087
+      fire_aoe_35: 9171640366772448107
+      fire_aoe_36: 7007304363597049311
+      fire_aoe_37: -7771993567385391221
+      fire_aoe_38: -419805876311293719
+      fire_aoe_39: -3142109725160397169
+      fire_aoe_4: 5306726242265315534
+      fire_aoe_40: -7210091108146397985
+      fire_aoe_41: 6732182066514428168
+      fire_aoe_42: -5792493557322506911
+      fire_aoe_43: 4988233189698027231
+      fire_aoe_44: 1651459285125284426
+      fire_aoe_45: -2295572254616396051
+      fire_aoe_46: -7050255100846502448
+      fire_aoe_47: -4910737150390355113
+      fire_aoe_48: 779496812903539910
+      fire_aoe_49: 104022669621631991
+      fire_aoe_5: 6581851336743270640
+      fire_aoe_50: 7938171265535278477
+      fire_aoe_51: 7760461344832272525
+      fire_aoe_52: 571251664171779000
+      fire_aoe_53: 8430296938296568589
+      fire_aoe_54: -998624558142880448
+      fire_aoe_55: 2846661985865390932
+      fire_aoe_56: -5389817535376091939
+      fire_aoe_57: 1456144411512678546
+      fire_aoe_58: 1393239839248071027
+      fire_aoe_59: 1481699285277302966
+      fire_aoe_6: 5634327655627686506
+      fire_aoe_60: 2486738895148875459
+      fire_aoe_61: 7095849290689316162
+      fire_aoe_62: 8577095469898651600
+      fire_aoe_63: -7758458726155923757
+      fire_aoe_64: 6616108923017340751
+      fire_aoe_65: 5509576335104720293
+      fire_aoe_66: -4258149523528301370
+      fire_aoe_67: -4891056074035904004
+      fire_aoe_68: 8067542159131935212
+      fire_aoe_69: -4538256925419625207
+      fire_aoe_7: -3251536953290095434
+      fire_aoe_70: -2386780748288659647
+      fire_aoe_71: -804392971484496464
+      fire_aoe_72: -9054366304505337504
+      fire_aoe_73: 7251520851614131948
+      fire_aoe_74: -1847021516026845848
+      fire_aoe_75: -6846624627914489721
+      fire_aoe_76: 7542655560334260561
+      fire_aoe_77: -6420510102884004079
+      fire_aoe_78: -1633031846383330247
+      fire_aoe_79: 1575228241290769967
+      fire_aoe_8: 1359940481332513964
+      fire_aoe_80: -3885202737024739512
+      fire_aoe_81: -4269241414905829719
+      fire_aoe_82: 2234829190810054744
+      fire_aoe_83: 2819083247619433160
+      fire_aoe_84: -3204533627706748638
+      fire_aoe_85: -6446060540045581197
+      fire_aoe_86: 6560027023587226893
+      fire_aoe_87: 5609878806108376138
+      fire_aoe_88: -5262580486241593515
+      fire_aoe_89: 5768546033292855351
+      fire_aoe_9: -7899098532152394670
+      fire_aoe_90: 4739130734956103133
+      fire_aoe_91: -8202960908422684116
+      fire_aoe_92: -5534724446820827139
+      fire_aoe_93: 4937831247241532283
+      fire_aoe_94: 7800619090259702370
+      fire_aoe_95: 5633881633714071325
+      fire_aoe_96: -8055656924896396304
+      fire_aoe_97: 6992591569322117581
+      fire_aoe_98: 8646589171031572375
+      fire_aoe_99: 3653106381470246706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

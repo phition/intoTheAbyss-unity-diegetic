@@ -1,0 +1,1757 @@
+fileFormatVersion: 2
+guid: 9768e7f5f8d583a488f1f13220543ede
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1215700241176680209
+    second: phantom_slash_0
+  - first:
+      213: 4359902750692756157
+    second: phantom_slash_1
+  - first:
+      213: 54627047714433298
+    second: phantom_slash_2
+  - first:
+      213: -7374451840553208585
+    second: phantom_slash_3
+  - first:
+      213: -6618358342503035522
+    second: phantom_slash_4
+  - first:
+      213: -6509381865448500362
+    second: phantom_slash_5
+  - first:
+      213: 1048001267313275137
+    second: phantom_slash_6
+  - first:
+      213: -1969461225906941296
+    second: phantom_slash_7
+  - first:
+      213: 2627108950294242538
+    second: phantom_slash_8
+  - first:
+      213: -4737002205437535900
+    second: phantom_slash_9
+  - first:
+      213: 3804621322296163930
+    second: phantom_slash_10
+  - first:
+      213: -1497206924603530130
+    second: phantom_slash_11
+  - first:
+      213: 4436290623071975973
+    second: phantom_slash_12
+  - first:
+      213: -6719277868210689895
+    second: phantom_slash_13
+  - first:
+      213: 6561625534695751655
+    second: phantom_slash_14
+  - first:
+      213: -3251493379918582870
+    second: phantom_slash_15
+  - first:
+      213: -5904890407330051487
+    second: phantom_slash_16
+  - first:
+      213: -3465090002105388578
+    second: phantom_slash_17
+  - first:
+      213: -4377324733537807266
+    second: phantom_slash_18
+  - first:
+      213: -7378714697474807196
+    second: phantom_slash_19
+  - first:
+      213: 8858574462800405629
+    second: phantom_slash_20
+  - first:
+      213: -796889699649740645
+    second: phantom_slash_21
+  - first:
+      213: 1400344417033176339
+    second: phantom_slash_22
+  - first:
+      213: 5007989207510197219
+    second: phantom_slash_23
+  - first:
+      213: 2815558430234808299
+    second: phantom_slash_24
+  - first:
+      213: 802188432477587888
+    second: phantom_slash_25
+  - first:
+      213: -9009329449881032811
+    second: phantom_slash_26
+  - first:
+      213: 2076853257512144298
+    second: phantom_slash_27
+  - first:
+      213: -4685791782263415001
+    second: phantom_slash_28
+  - first:
+      213: -336291104268631611
+    second: phantom_slash_29
+  - first:
+      213: 5315890907336498399
+    second: phantom_slash_30
+  - first:
+      213: -8923283032267821416
+    second: phantom_slash_31
+  - first:
+      213: -2237199542121921796
+    second: phantom_slash_32
+  - first:
+      213: -1253000399550989817
+    second: phantom_slash_33
+  - first:
+      213: -8815809002818093532
+    second: phantom_slash_34
+  - first:
+      213: 4519932049545342746
+    second: phantom_slash_35
+  - first:
+      213: 1758635782208444999
+    second: phantom_slash_36
+  - first:
+      213: -3363151906428874574
+    second: phantom_slash_37
+  - first:
+      213: 7849740478210261282
+    second: phantom_slash_38
+  - first:
+      213: -4454690179214132545
+    second: phantom_slash_39
+  - first:
+      213: 2675406209907144473
+    second: phantom_slash_40
+  - first:
+      213: -4875609369965660091
+    second: phantom_slash_41
+  - first:
+      213: 1401309370632828474
+    second: phantom_slash_42
+  - first:
+      213: -3688851020706816914
+    second: phantom_slash_43
+  - first:
+      213: -8161648641100829582
+    second: phantom_slash_44
+  - first:
+      213: 3903480065284759705
+    second: phantom_slash_45
+  - first:
+      213: -1029592166353856289
+    second: phantom_slash_46
+  - first:
+      213: -9019133402413594028
+    second: phantom_slash_47
+  - first:
+      213: -1951911751777349859
+    second: phantom_slash_48
+  - first:
+      213: -651115995655404832
+    second: phantom_slash_49
+  - first:
+      213: 2317415928100726504
+    second: phantom_slash_50
+  - first:
+      213: -1014053616717317352
+    second: phantom_slash_51
+  - first:
+      213: 3582157507398439014
+    second: phantom_slash_52
+  - first:
+      213: 2014913228543888768
+    second: phantom_slash_53
+  - first:
+      213: -2914905967638515358
+    second: phantom_slash_54
+  - first:
+      213: -8366406095949702380
+    second: phantom_slash_55
+  - first:
+      213: 5719667202240092128
+    second: phantom_slash_56
+  - first:
+      213: -3328608806510048491
+    second: phantom_slash_57
+  - first:
+      213: -8155380827353296319
+    second: phantom_slash_58
+  - first:
+      213: -6747031448481228790
+    second: phantom_slash_59
+  - first:
+      213: 5996856716484012038
+    second: phantom_slash_60
+  - first:
+      213: 3491317319361081143
+    second: phantom_slash_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: phantom_slash_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1057
+        width: 33
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8ae4b5217f02fe0800000000000000
+      internalID: -1215700241176680209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_1
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1030
+        width: 37
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba4a46b37c718c30800000000000000
+      internalID: 4359902750692756157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_2
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 978
+        width: 41
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219a52ea20312c000800000000000000
+      internalID: 54627047714433298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_3
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 970
+        width: 37
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4b99e5f1fa8a990800000000000000
+      internalID: -7374451840553208585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_4
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 967
+        width: 32
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d0dde272ed624a0800000000000000
+      internalID: -6618358342503035522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_5
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 840
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673929a7ea70aa5a0800000000000000
+      internalID: -6509381865448500362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_6
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 839
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101fd5e999f3b8e00800000000000000
+      internalID: 1048001267313275137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_7
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 837
+        width: 128
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09259ee13711ba4e0800000000000000
+      internalID: -1969461225906941296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_8
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 829
+        width: 101
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4a988dbad557420800000000000000
+      internalID: 2627108950294242538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_9
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 773
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46957a48799c24eb0800000000000000
+      internalID: -4737002205437535900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 633
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ef6545feabcc430800000000000000
+      internalID: 3804621322296163930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_11
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 631
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6460cf0c3ad83be0800000000000000
+      internalID: -1497206924603530130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_12
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 618
+        width: 131
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52af99431ded09d30800000000000000
+      internalID: 4436290623071975973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_13
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 614
+        width: 145
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998682e016450c2a0800000000000000
+      internalID: -6719277868210689895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_14
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 613
+        width: 87
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef3ca8a8a39f0b50800000000000000
+      internalID: 6561625534695751655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 459
+        width: 101
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab2b648fff50e2d0800000000000000
+      internalID: -3251493379918582870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_16
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 484
+        width: 92
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a0b71c57d9d0ea0800000000000000
+      internalID: -5904890407330051487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_17
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 497
+        width: 56
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed130cd700789efc0800000000000000
+      internalID: -3465090002105388578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_18
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 400
+        width: 79
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5492fec85e9043c0800000000000000
+      internalID: -4377324733537807266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_19
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 403
+        width: 73
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a6f06a31a899990800000000000000
+      internalID: -7378714697474807196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_20
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 228
+        width: 69
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74a0970a8affea70800000000000000
+      internalID: 8858574462800405629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_21
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 302
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90a53f4a01e0f4f0800000000000000
+      internalID: -796889699649740645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_22
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 288
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315c674f3d50f6310800000000000000
+      internalID: 1400344417033176339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_23
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 276
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3a2a896a3ff7540800000000000000
+      internalID: 5007989207510197219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_24
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 253
+        width: 92
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef808e897fd21720800000000000000
+      internalID: 2815558430234808299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_25
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 33
+        width: 106
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b901c01122f12b00800000000000000
+      internalID: 802188432477587888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 158
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597206b499e68f280800000000000000
+      internalID: -9009329449881032811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_27
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 131
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadcf98b80772dc10800000000000000
+      internalID: 2076853257512144298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_28
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 103
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f9ebe4339b8feb0800000000000000
+      internalID: -4685791782263415001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_29
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 150
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1c1fcb501455bf0800000000000000
+      internalID: -336291104268631611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_30
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 154
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc558c8d96d5c940800000000000000
+      internalID: 5315890907336498399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_31
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 136
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ee7671c512a2480800000000000000
+      internalID: -8923283032267821416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_32
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 102
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf20820aeded3f0e0800000000000000
+      internalID: -2237199542121921796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_33
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 136
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a375976c27c9ee0800000000000000
+      internalID: -1253000399550989817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_34
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 133
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e365b8b64f7a580800000000000000
+      internalID: -8815809002818093532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_35
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 139
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fad0e50460abe30800000000000000
+      internalID: 4519932049545342746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_36
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 103
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a53df1dede76810800000000000000
+      internalID: 1758635782208444999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_37
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 108
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b011abe82fa351d0800000000000000
+      internalID: -3363151906428874574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_38
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 117
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2214abe0061efec60800000000000000
+      internalID: 7849740478210261282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_39
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 111
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba358b42e2cd22c0800000000000000
+      internalID: -4454690179214132545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_40
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 115
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917b363e5c3f02520800000000000000
+      internalID: 2675406209907144473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_41
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 119
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54871af2c1b565cb0800000000000000
+      internalID: -4875609369965660091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_42
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 116
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36fef8b273727310800000000000000
+      internalID: 1401309370632828474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_43
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 113
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cde618a819eccc0800000000000000
+      internalID: -3688851020706816914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_44
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 88
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ca2ad9dcffbbe80800000000000000
+      internalID: -8161648641100829582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_45
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 100
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990ed171072fb2630800000000000000
+      internalID: 3903480065284759705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_46
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 40
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd814f4316726b1f0800000000000000
+      internalID: -1029592166353856289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_47
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 67
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a0747b4f995d280800000000000000
+      internalID: -9019133402413594028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_48
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 63
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f866a7a9a69e4e0800000000000000
+      internalID: -1951911751777349859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_49
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 70
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e28263a375c6f6f0800000000000000
+      internalID: -651115995655404832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_50
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 76
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6a647228d192020800000000000000
+      internalID: 2317415928100726504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_51
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 64
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b3d58bb9b5de1f0800000000000000
+      internalID: -1014053616717317352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_52
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 71
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6609bfd164166b130800000000000000
+      internalID: 3582157507398439014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_53
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 24
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d0898e7e866fb10800000000000000
+      internalID: 2014913228543888768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_54
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 35
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2617d3d577c2c87d0800000000000000
+      internalID: -2914905967638515358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_55
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 20
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b514c9bfd84eb80800000000000000
+      internalID: -8366406095949702380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_56
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 48
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e719fe2407506f40800000000000000
+      internalID: 5719667202240092128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_57
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 39
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b4bbb1de76ec1d0800000000000000
+      internalID: -3328608806510048491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_58
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 36
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1425399b85442de80800000000000000
+      internalID: -8155380827353296319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_59
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 47
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0813e815aabd52a0800000000000000
+      internalID: -6747031448481228790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_60
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 13
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608e1f2396d193350800000000000000
+      internalID: 5996856716484012038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: phantom_slash_61
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 20
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fafaaaa96a37030800000000000000
+      internalID: 3491317319361081143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      phantom_slash_0: -1215700241176680209
+      phantom_slash_1: 4359902750692756157
+      phantom_slash_10: 3804621322296163930
+      phantom_slash_11: -1497206924603530130
+      phantom_slash_12: 4436290623071975973
+      phantom_slash_13: -6719277868210689895
+      phantom_slash_14: 6561625534695751655
+      phantom_slash_15: -3251493379918582870
+      phantom_slash_16: -5904890407330051487
+      phantom_slash_17: -3465090002105388578
+      phantom_slash_18: -4377324733537807266
+      phantom_slash_19: -7378714697474807196
+      phantom_slash_2: 54627047714433298
+      phantom_slash_20: 8858574462800405629
+      phantom_slash_21: -796889699649740645
+      phantom_slash_22: 1400344417033176339
+      phantom_slash_23: 5007989207510197219
+      phantom_slash_24: 2815558430234808299
+      phantom_slash_25: 802188432477587888
+      phantom_slash_26: -9009329449881032811
+      phantom_slash_27: 2076853257512144298
+      phantom_slash_28: -4685791782263415001
+      phantom_slash_29: -336291104268631611
+      phantom_slash_3: -7374451840553208585
+      phantom_slash_30: 5315890907336498399
+      phantom_slash_31: -8923283032267821416
+      phantom_slash_32: -2237199542121921796
+      phantom_slash_33: -1253000399550989817
+      phantom_slash_34: -8815809002818093532
+      phantom_slash_35: 4519932049545342746
+      phantom_slash_36: 1758635782208444999
+      phantom_slash_37: -3363151906428874574
+      phantom_slash_38: 7849740478210261282
+      phantom_slash_39: -4454690179214132545
+      phantom_slash_4: -6618358342503035522
+      phantom_slash_40: 2675406209907144473
+      phantom_slash_41: -4875609369965660091
+      phantom_slash_42: 1401309370632828474
+      phantom_slash_43: -3688851020706816914
+      phantom_slash_44: -8161648641100829582
+      phantom_slash_45: 3903480065284759705
+      phantom_slash_46: -1029592166353856289
+      phantom_slash_47: -9019133402413594028
+      phantom_slash_48: -1951911751777349859
+      phantom_slash_49: -651115995655404832
+      phantom_slash_5: -6509381865448500362
+      phantom_slash_50: 2317415928100726504
+      phantom_slash_51: -1014053616717317352
+      phantom_slash_52: 3582157507398439014
+      phantom_slash_53: 2014913228543888768
+      phantom_slash_54: -2914905967638515358
+      phantom_slash_55: -8366406095949702380
+      phantom_slash_56: 5719667202240092128
+      phantom_slash_57: -3328608806510048491
+      phantom_slash_58: -8155380827353296319
+      phantom_slash_59: -6747031448481228790
+      phantom_slash_6: 1048001267313275137
+      phantom_slash_60: 5996856716484012038
+      phantom_slash_61: 3491317319361081143
+      phantom_slash_7: -1969461225906941296
+      phantom_slash_8: 2627108950294242538
+      phantom_slash_9: -4737002205437535900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1757 @@
+fileFormatVersion: 2
+guid: 21ec6802863e3574d9457fd3bbea6c69
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2631377201885905176
+    second: pierce_aoe_0
+  - first:
+      213: 4548096427160237064
+    second: pierce_aoe_1
+  - first:
+      213: 4218105328012129513
+    second: pierce_aoe_2
+  - first:
+      213: 3221747711061830701
+    second: pierce_aoe_3
+  - first:
+      213: -5136183296413239055
+    second: pierce_aoe_4
+  - first:
+      213: 1136925069806636212
+    second: pierce_aoe_5
+  - first:
+      213: 4050828837022491894
+    second: pierce_aoe_6
+  - first:
+      213: 5832597680340123708
+    second: pierce_aoe_7
+  - first:
+      213: -7632594655103984576
+    second: pierce_aoe_8
+  - first:
+      213: -7982244510063738193
+    second: pierce_aoe_9
+  - first:
+      213: 573596158145873485
+    second: pierce_aoe_10
+  - first:
+      213: -1030780846589763143
+    second: pierce_aoe_11
+  - first:
+      213: 3924035617741850765
+    second: pierce_aoe_12
+  - first:
+      213: -4856035682569877092
+    second: pierce_aoe_13
+  - first:
+      213: -3285071385657011912
+    second: pierce_aoe_14
+  - first:
+      213: 3541647526997021369
+    second: pierce_aoe_15
+  - first:
+      213: -6002686830961672125
+    second: pierce_aoe_16
+  - first:
+      213: -5980216269467119032
+    second: pierce_aoe_17
+  - first:
+      213: 3605941440493897630
+    second: pierce_aoe_18
+  - first:
+      213: 7060109291306534634
+    second: pierce_aoe_19
+  - first:
+      213: 4160531847584466469
+    second: pierce_aoe_20
+  - first:
+      213: -6993597180288514213
+    second: pierce_aoe_21
+  - first:
+      213: -65789564655771771
+    second: pierce_aoe_22
+  - first:
+      213: -3365442765222442708
+    second: pierce_aoe_23
+  - first:
+      213: 8065247411717856640
+    second: pierce_aoe_24
+  - first:
+      213: 1281690274704772625
+    second: pierce_aoe_25
+  - first:
+      213: -7063297818628125314
+    second: pierce_aoe_26
+  - first:
+      213: -8492849347841369847
+    second: pierce_aoe_27
+  - first:
+      213: -4556091467238915003
+    second: pierce_aoe_28
+  - first:
+      213: -7293612385337816968
+    second: pierce_aoe_29
+  - first:
+      213: 4843579740217076759
+    second: pierce_aoe_30
+  - first:
+      213: -2640759185419387704
+    second: pierce_aoe_31
+  - first:
+      213: 6898234005599864401
+    second: pierce_aoe_32
+  - first:
+      213: -2631215066397346453
+    second: pierce_aoe_33
+  - first:
+      213: -6226675421836866743
+    second: pierce_aoe_34
+  - first:
+      213: 6939114363634512611
+    second: pierce_aoe_35
+  - first:
+      213: 7426468829280288624
+    second: pierce_aoe_36
+  - first:
+      213: 677629041147818320
+    second: pierce_aoe_37
+  - first:
+      213: 5893039777860779556
+    second: pierce_aoe_38
+  - first:
+      213: 189409611418561255
+    second: pierce_aoe_39
+  - first:
+      213: 4294769624697203776
+    second: pierce_aoe_40
+  - first:
+      213: -1442563693949037689
+    second: pierce_aoe_41
+  - first:
+      213: 1309473476444458398
+    second: pierce_aoe_42
+  - first:
+      213: 2732943856286312460
+    second: pierce_aoe_43
+  - first:
+      213: -5462905842391061597
+    second: pierce_aoe_44
+  - first:
+      213: -8072612596453889244
+    second: pierce_aoe_45
+  - first:
+      213: 6335963685489446090
+    second: pierce_aoe_46
+  - first:
+      213: 4026597423415884155
+    second: pierce_aoe_47
+  - first:
+      213: 529690612395452722
+    second: pierce_aoe_48
+  - first:
+      213: 7876583266423703290
+    second: pierce_aoe_49
+  - first:
+      213: 1637056092862836680
+    second: pierce_aoe_50
+  - first:
+      213: 4843462191593821224
+    second: pierce_aoe_51
+  - first:
+      213: -364780988867926964
+    second: pierce_aoe_52
+  - first:
+      213: -8084661866128959282
+    second: pierce_aoe_53
+  - first:
+      213: -3605337842040569674
+    second: pierce_aoe_54
+  - first:
+      213: -1671114080440478295
+    second: pierce_aoe_55
+  - first:
+      213: 1133844461548171718
+    second: pierce_aoe_56
+  - first:
+      213: 7329763834738772133
+    second: pierce_aoe_57
+  - first:
+      213: -132413383913199785
+    second: pierce_aoe_58
+  - first:
+      213: -8998011971880225992
+    second: pierce_aoe_59
+  - first:
+      213: -4413343149309327893
+    second: pierce_aoe_60
+  - first:
+      213: -7530981609441428444
+    second: pierce_aoe_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pierce_aoe_0
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 113
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811887c9f97848420800000000000000
+      internalID: 2631377201885905176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_1
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 107
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804fb198a951e1f30800000000000000
+      internalID: 4548096427160237064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_2
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 111
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e478558278b98a30800000000000000
+      internalID: 4218105328012129513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_3
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 117
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ca4c14972f5bc20800000000000000
+      internalID: 3221747711061830701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_4
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 111
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f87efb218c98b8b0800000000000000
+      internalID: -5136183296413239055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_5
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 107
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc8f0ac35b27cf00800000000000000
+      internalID: 1136925069806636212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_6
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 88
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f462a47d5f673830800000000000000
+      internalID: 4050828837022491894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_7
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 108
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30c07610bc81f050800000000000000
+      internalID: 5832597680340123708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_8
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 84
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c5bf3b993931690800000000000000
+      internalID: -7632594655103984576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_9
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 88
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2c65be8ee593190800000000000000
+      internalID: -7982244510063738193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_10
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 105
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4640d2baa2d5f700800000000000000
+      internalID: 573596158145873485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_11
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 86
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1adb5084ee1b1f0800000000000000
+      internalID: -1030780846589763143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_12
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 18
+        width: 116
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88cb799a99f47630800000000000000
+      internalID: 3924035617741850765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_13
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 12
+        width: 124
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c990dcb6645eb9cb0800000000000000
+      internalID: -4856035682569877092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_14
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 16
+        width: 106
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8311d14daf41962d0800000000000000
+      internalID: -3285071385657011912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_15
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 97
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b25c4e49a5762130800000000000000
+      internalID: 3541647526997021369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_16
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 104
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3404d9e712c22bca0800000000000000
+      internalID: -6002686830961672125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_17
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 104
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842966accf0020da0800000000000000
+      internalID: -5980216269467119032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_18
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 97
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97cf7192a0ea0230800000000000000
+      internalID: 3605941440493897630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_19
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 14
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6c2cf8efb8af160800000000000000
+      internalID: 7060109291306534634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_20
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 30
+        width: 51
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526c8f30cad2db930800000000000000
+      internalID: 4160531847584466469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_21
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 30
+        width: 51
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57cabe0b60c1fe90800000000000000
+      internalID: -6993597180288514213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_22
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 53
+        width: 68
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fd3c05db4461ff0800000000000000
+      internalID: -65789564655771771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_23
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 40
+        width: 72
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29020bc2ab8b41d0800000000000000
+      internalID: -3365442765222442708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_24
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 68
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dd4191ac38def60800000000000000
+      internalID: 8065247411717856640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_25
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 68
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ec9df938a79c110800000000000000
+      internalID: 1281690274704772625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_26
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d01e19e002afd90800000000000000
+      internalID: -7063297818628125314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_27
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909d103e386532a80800000000000000
+      internalID: -8492849347841369847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_28
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 72
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544490323f285c0c0800000000000000
+      internalID: -4556091467238915003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_29
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 54
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878cc82cd22e7ca90800000000000000
+      internalID: -7293612385337816968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_30
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 70
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ceae08c1ad73340800000000000000
+      internalID: 4843579740217076759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_31
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 70
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc3abf13832a5bd0800000000000000
+      internalID: -2640759185419387704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_32
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 54
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156cc4997437bbf50800000000000000
+      internalID: 6898234005599864401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_33
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 72
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65fabf76db0c7bd0800000000000000
+      internalID: -2631215066397346453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_34
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 60
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b02c5b1b76699a0800000000000000
+      internalID: -6226675421836866743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_35
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 59
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2fe3cafbfac4060800000000000000
+      internalID: 6939114363634512611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_36
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 49
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f33c89d0e101760800000000000000
+      internalID: 7426468829280288624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_37
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 49
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051ba1fc50c676900800000000000000
+      internalID: 677629041147818320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_38
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 48
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e73ae847848c150800000000000000
+      internalID: 5893039777860779556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_39
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 48
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eae5adb90be0a200800000000000000
+      internalID: 189409611418561255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_40
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 48
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ce63018361a9b30800000000000000
+      internalID: 4294769624697203776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_41
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 37
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783da40a6fbfafbe0800000000000000
+      internalID: -1442563693949037689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_42
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 37
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d844e503f2c2210800000000000000
+      internalID: 1309473476444458398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_43
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 48
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08280125fd5de520800000000000000
+      internalID: 2732943856286312460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_44
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 12
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abefde741cdf24b0800000000000000
+      internalID: -5462905842391061597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_45
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 13
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ba5033d9158ff80800000000000000
+      internalID: -8072612596453889244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_46
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 13
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc8f5f076ddde750800000000000000
+      internalID: 6335963685489446090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_47
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 12
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79f434d50951e730800000000000000
+      internalID: 4026597423415884155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_48
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 8
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239a0b83ec6d95700800000000000000
+      internalID: 529690612395452722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_49
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 4
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af688f6bfbe3f4d60800000000000000
+      internalID: 7876583266423703290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_50
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 7
+        width: 53
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf6a7cc7ddf7b610800000000000000
+      internalID: 1637056092862836680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_51
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 23
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8241cf4933f673340800000000000000
+      internalID: 4843462191593821224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_52
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 8
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4426b19f9900faf0800000000000000
+      internalID: -364780988867926964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_53
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 23
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec89c3cfdd28dcf80800000000000000
+      internalID: -8084661866128959282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_54
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 6
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b006e5a55447fdc0800000000000000
+      internalID: -3605337842040569674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_55
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 8
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5113809920fc8e0800000000000000
+      internalID: -1671114080440478295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_56
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 11
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c17f19c7893cbf00800000000000000
+      internalID: 1133844461548171718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_57
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 4
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a80c197f5d88b560800000000000000
+      internalID: 7329763834738772133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_58
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 11
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757a8589ab2992ef0800000000000000
+      internalID: -132413383913199785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_59
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 8
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833fd5bf8c3a02380800000000000000
+      internalID: -8998011971880225992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_60
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 11
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be58381e9c7a0c2c0800000000000000
+      internalID: -4413343149309327893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pierce_aoe_61
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 11
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c7e3780249c7790800000000000000
+      internalID: -7530981609441428444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pierce_aoe_0: 2631377201885905176
+      pierce_aoe_1: 4548096427160237064
+      pierce_aoe_10: 573596158145873485
+      pierce_aoe_11: -1030780846589763143
+      pierce_aoe_12: 3924035617741850765
+      pierce_aoe_13: -4856035682569877092
+      pierce_aoe_14: -3285071385657011912
+      pierce_aoe_15: 3541647526997021369
+      pierce_aoe_16: -6002686830961672125
+      pierce_aoe_17: -5980216269467119032
+      pierce_aoe_18: 3605941440493897630
+      pierce_aoe_19: 7060109291306534634
+      pierce_aoe_2: 4218105328012129513
+      pierce_aoe_20: 4160531847584466469
+      pierce_aoe_21: -6993597180288514213
+      pierce_aoe_22: -65789564655771771
+      pierce_aoe_23: -3365442765222442708
+      pierce_aoe_24: 8065247411717856640
+      pierce_aoe_25: 1281690274704772625
+      pierce_aoe_26: -7063297818628125314
+      pierce_aoe_27: -8492849347841369847
+      pierce_aoe_28: -4556091467238915003
+      pierce_aoe_29: -7293612385337816968
+      pierce_aoe_3: 3221747711061830701
+      pierce_aoe_30: 4843579740217076759
+      pierce_aoe_31: -2640759185419387704
+      pierce_aoe_32: 6898234005599864401
+      pierce_aoe_33: -2631215066397346453
+      pierce_aoe_34: -6226675421836866743
+      pierce_aoe_35: 6939114363634512611
+      pierce_aoe_36: 7426468829280288624
+      pierce_aoe_37: 677629041147818320
+      pierce_aoe_38: 5893039777860779556
+      pierce_aoe_39: 189409611418561255
+      pierce_aoe_4: -5136183296413239055
+      pierce_aoe_40: 4294769624697203776
+      pierce_aoe_41: -1442563693949037689
+      pierce_aoe_42: 1309473476444458398
+      pierce_aoe_43: 2732943856286312460
+      pierce_aoe_44: -5462905842391061597
+      pierce_aoe_45: -8072612596453889244
+      pierce_aoe_46: 6335963685489446090
+      pierce_aoe_47: 4026597423415884155
+      pierce_aoe_48: 529690612395452722
+      pierce_aoe_49: 7876583266423703290
+      pierce_aoe_5: 1136925069806636212
+      pierce_aoe_50: 1637056092862836680
+      pierce_aoe_51: 4843462191593821224
+      pierce_aoe_52: -364780988867926964
+      pierce_aoe_53: -8084661866128959282
+      pierce_aoe_54: -3605337842040569674
+      pierce_aoe_55: -1671114080440478295
+      pierce_aoe_56: 1133844461548171718
+      pierce_aoe_57: 7329763834738772133
+      pierce_aoe_58: -132413383913199785
+      pierce_aoe_59: -8998011971880225992
+      pierce_aoe_6: 4050828837022491894
+      pierce_aoe_60: -4413343149309327893
+      pierce_aoe_61: -7530981609441428444
+      pierce_aoe_7: 5832597680340123708
+      pierce_aoe_8: -7632594655103984576
+      pierce_aoe_9: -7982244510063738193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1601 @@
+fileFormatVersion: 2
+guid: 66c25f8728cd895429165c06b46fbdda
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7957927309818351344
+    second: status_freeze_0
+  - first:
+      213: 1272245820133800692
+    second: status_freeze_1
+  - first:
+      213: 417844980455018014
+    second: status_freeze_2
+  - first:
+      213: 3150923790343743963
+    second: status_freeze_3
+  - first:
+      213: 1244894963668584972
+    second: status_freeze_4
+  - first:
+      213: 7039584310022622658
+    second: status_freeze_5
+  - first:
+      213: 7067663190385474131
+    second: status_freeze_6
+  - first:
+      213: 8459491690984476282
+    second: status_freeze_7
+  - first:
+      213: 1677364652812330293
+    second: status_freeze_8
+  - first:
+      213: 1754800512699566741
+    second: status_freeze_9
+  - first:
+      213: -1510705297329361412
+    second: status_freeze_10
+  - first:
+      213: -5682401621169615912
+    second: status_freeze_11
+  - first:
+      213: 4800185083883474454
+    second: status_freeze_12
+  - first:
+      213: 9046541036488793800
+    second: status_freeze_13
+  - first:
+      213: -3303206017944296660
+    second: status_freeze_14
+  - first:
+      213: 4912627032146465512
+    second: status_freeze_15
+  - first:
+      213: -2741514696276827399
+    second: status_freeze_16
+  - first:
+      213: -3818185649142059103
+    second: status_freeze_17
+  - first:
+      213: -7332745227103867145
+    second: status_freeze_18
+  - first:
+      213: -3311868498130821412
+    second: status_freeze_19
+  - first:
+      213: 6239626899198674489
+    second: status_freeze_20
+  - first:
+      213: -675675083350373589
+    second: status_freeze_21
+  - first:
+      213: 880918641413219326
+    second: status_freeze_22
+  - first:
+      213: 6687320072043768579
+    second: status_freeze_23
+  - first:
+      213: -1707735641692269913
+    second: status_freeze_24
+  - first:
+      213: -8963062669036851654
+    second: status_freeze_25
+  - first:
+      213: 1944444085597191545
+    second: status_freeze_26
+  - first:
+      213: -6819606292257913689
+    second: status_freeze_27
+  - first:
+      213: 9051448752240104995
+    second: status_freeze_28
+  - first:
+      213: 7709280885170146720
+    second: status_freeze_29
+  - first:
+      213: 7660253674342623417
+    second: status_freeze_30
+  - first:
+      213: 8637690223829387581
+    second: status_freeze_31
+  - first:
+      213: 5201923536856912823
+    second: status_freeze_32
+  - first:
+      213: 8041989242352459093
+    second: status_freeze_33
+  - first:
+      213: 8868764949917838535
+    second: status_freeze_34
+  - first:
+      213: -5310037732575631542
+    second: status_freeze_35
+  - first:
+      213: 3715360570707968872
+    second: status_freeze_36
+  - first:
+      213: 3585146088880080807
+    second: status_freeze_37
+  - first:
+      213: -6994187716315728916
+    second: status_freeze_38
+  - first:
+      213: -7237278114435686815
+    second: status_freeze_39
+  - first:
+      213: -3599014433111471528
+    second: status_freeze_40
+  - first:
+      213: 2230138840531383103
+    second: status_freeze_41
+  - first:
+      213: 6887334965649172137
+    second: status_freeze_42
+  - first:
+      213: 5912187968395531567
+    second: status_freeze_43
+  - first:
+      213: 4926160649781347393
+    second: status_freeze_44
+  - first:
+      213: -1328833805010290749
+    second: status_freeze_45
+  - first:
+      213: 5902321207588141799
+    second: status_freeze_46
+  - first:
+      213: 993332478265470878
+    second: status_freeze_47
+  - first:
+      213: -2017192201150955773
+    second: status_freeze_48
+  - first:
+      213: -4449522836151319013
+    second: status_freeze_49
+  - first:
+      213: 7147655146409271431
+    second: status_freeze_50
+  - first:
+      213: -6838380372662681870
+    second: status_freeze_51
+  - first:
+      213: 3064454531227638856
+    second: status_freeze_52
+  - first:
+      213: 7038284776542655767
+    second: status_freeze_53
+  - first:
+      213: 9069067844481361273
+    second: status_freeze_54
+  - first:
+      213: -6853139179340366450
+    second: status_freeze_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_freeze_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 34
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011b5ed4643cf8190800000000000000
+      internalID: -7957927309818351344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_1
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 32
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fafc0035dce7a110800000000000000
+      internalID: 1272245820133800692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_2
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 34
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e833fbbcb7cc500800000000000000
+      internalID: 417844980455018014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_3
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 19
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd924c53e745abb20800000000000000
+      internalID: 3150923790343743963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_4
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 18
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a832caf51c64110800000000000000
+      internalID: 1244894963668584972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_5
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 18
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdcf45f1a0a1b160800000000000000
+      internalID: 7039584310022622658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_6
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 14
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ab70fb932651260800000000000000
+      internalID: 7067663190385474131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_7
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 13
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e8f756fd6266570800000000000000
+      internalID: 8459491690984476282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_8
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 12
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535eca1c342374710800000000000000
+      internalID: 1677364652812330293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_9
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 12
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a812bd4cd4a5810800000000000000
+      internalID: 1754800512699566741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_10
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 13
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfde1604985e80be0800000000000000
+      internalID: -1510705297329361412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_11
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 44
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbc41b05dd0421b0800000000000000
+      internalID: -5682401621169615912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_12
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 50
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ec00db6eead9240800000000000000
+      internalID: 4800185083883474454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_13
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 44
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce98ed5425cb8d70800000000000000
+      internalID: 9046541036488793800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_14
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 12
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c236f78b0a7a822d0800000000000000
+      internalID: -3303206017944296660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_15
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 47
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2521de1482d2440800000000000000
+      internalID: 4912627032146465512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_16
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 10
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f228eda8ee24f9d0800000000000000
+      internalID: -2741514696276827399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_17
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 9
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afa468b164130bc0800000000000000
+      internalID: -3818185649142059103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_18
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 14
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe6806011bdc3a90800000000000000
+      internalID: -7332745227103867145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_19
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 13
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde1b12e521e902d0800000000000000
+      internalID: -3311868498130821412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_20
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 23
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93685b91b9b979650800000000000000
+      internalID: 6239626899198674489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_21
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 12
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b815177158f96f0800000000000000
+      internalID: -675675083350373589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_22
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 38
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3647946d6a93c00800000000000000
+      internalID: 880918641413219326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_23
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 37
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b2281bc222ecc50800000000000000
+      internalID: 6687320072043768579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_24
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 37
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a298aa5b77ec48e0800000000000000
+      internalID: -1707735641692269913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_25
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 38
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e6e78adfdcc9380800000000000000
+      internalID: -8963062669036851654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_26
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 10
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d31aff79d0cfa10800000000000000
+      internalID: 1944444085597191545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_27
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 9
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c2f18534eb51a0800000000000000
+      internalID: -6819606292257913689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_28
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 9
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3269cebfea43d9d70800000000000000
+      internalID: 9051448752240104995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_29
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 9
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad864a9e1edcfa60800000000000000
+      internalID: 7709280885170146720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_30
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 8
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8a29c8120be4a60800000000000000
+      internalID: 7660253674342623417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_31
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 8
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39073f7e7d3fd770800000000000000
+      internalID: 8637690223829387581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_32
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 9
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3991355e1f03840800000000000000
+      internalID: 5201923536856912823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_33
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d5eed8b92ea9f60800000000000000
+      internalID: 8041989242352459093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_34
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cca944bbbe241b70800000000000000
+      internalID: 8868764949917838535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_35
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 15
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47a8e5e0d4fe46b0800000000000000
+      internalID: -5310037732575631542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_36
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 40
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8638a8511cc9f8330800000000000000
+      internalID: 3715360570707968872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_37
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 16
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a704977f5ff0c130800000000000000
+      internalID: 3585146088880080807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_38
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 15
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3b99c2457afee90800000000000000
+      internalID: -6994187716315728916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_39
+      rect:
+        serializedVersion: 2
+        x: 2396
+        y: 13
+        width: 138
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e1a5056e5009b90800000000000000
+      internalID: -7237278114435686815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_40
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 25
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a03e4017bbd0ec0800000000000000
+      internalID: -3599014433111471528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_41
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 24
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33bcada57b03fe10800000000000000
+      internalID: 2230138840531383103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_42
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 21
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a665ac19aab49f50800000000000000
+      internalID: 6887334965649172137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_43
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 19
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25dd8512af4c0250800000000000000
+      internalID: 5912187968395531567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_44
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 21
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14489b4d20d3d5440800000000000000
+      internalID: 4926160649781347393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_45
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 22
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7b4ded1b80f8de0800000000000000
+      internalID: -1328833805010290749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_46
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 24
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eabb80ddd149e150800000000000000
+      internalID: 5902321207588141799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_47
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 21
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f2fd640a609cd00800000000000000
+      internalID: 993332478265470878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_48
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 25
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f75be616e7104e0800000000000000
+      internalID: -2017192201150955773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_49
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 18
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16463b1e8e1042c0800000000000000
+      internalID: -4449522836151319013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_50
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 16
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780a7ba5c72913360800000000000000
+      internalID: 7147655146409271431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_51
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 18
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2feff6848413911a0800000000000000
+      internalID: -6838380372662681870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_52
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 21
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cd824f821278a20800000000000000
+      internalID: 3064454531227638856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_53
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 22
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7155dddb6b20da160800000000000000
+      internalID: 7038284776542655767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_54
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 14
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975aa32972dcbdd70800000000000000
+      internalID: 9069067844481361273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_freeze_55
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 12
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dfa13d932c4e0a0800000000000000
+      internalID: -6853139179340366450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_freeze_0: -7957927309818351344
+      status_freeze_1: 1272245820133800692
+      status_freeze_10: -1510705297329361412
+      status_freeze_11: -5682401621169615912
+      status_freeze_12: 4800185083883474454
+      status_freeze_13: 9046541036488793800
+      status_freeze_14: -3303206017944296660
+      status_freeze_15: 4912627032146465512
+      status_freeze_16: -2741514696276827399
+      status_freeze_17: -3818185649142059103
+      status_freeze_18: -7332745227103867145
+      status_freeze_19: -3311868498130821412
+      status_freeze_2: 417844980455018014
+      status_freeze_20: 6239626899198674489
+      status_freeze_21: -675675083350373589
+      status_freeze_22: 880918641413219326
+      status_freeze_23: 6687320072043768579
+      status_freeze_24: -1707735641692269913
+      status_freeze_25: -8963062669036851654
+      status_freeze_26: 1944444085597191545
+      status_freeze_27: -6819606292257913689
+      status_freeze_28: 9051448752240104995
+      status_freeze_29: 7709280885170146720
+      status_freeze_3: 3150923790343743963
+      status_freeze_30: 7660253674342623417
+      status_freeze_31: 8637690223829387581
+      status_freeze_32: 5201923536856912823
+      status_freeze_33: 8041989242352459093
+      status_freeze_34: 8868764949917838535
+      status_freeze_35: -5310037732575631542
+      status_freeze_36: 3715360570707968872
+      status_freeze_37: 3585146088880080807
+      status_freeze_38: -6994187716315728916
+      status_freeze_39: -7237278114435686815
+      status_freeze_4: 1244894963668584972
+      status_freeze_40: -3599014433111471528
+      status_freeze_41: 2230138840531383103
+      status_freeze_42: 6887334965649172137
+      status_freeze_43: 5912187968395531567
+      status_freeze_44: 4926160649781347393
+      status_freeze_45: -1328833805010290749
+      status_freeze_46: 5902321207588141799
+      status_freeze_47: 993332478265470878
+      status_freeze_48: -2017192201150955773
+      status_freeze_49: -4449522836151319013
+      status_freeze_5: 7039584310022622658
+      status_freeze_50: 7147655146409271431
+      status_freeze_51: -6838380372662681870
+      status_freeze_52: 3064454531227638856
+      status_freeze_53: 7038284776542655767
+      status_freeze_54: 9069067844481361273
+      status_freeze_55: -6853139179340366450
+      status_freeze_6: 7067663190385474131
+      status_freeze_7: 8459491690984476282
+      status_freeze_8: 1677364652812330293
+      status_freeze_9: 1754800512699566741
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

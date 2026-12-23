@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: b237a6d169a8f7c4895ec4a60e7fa19f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1427852503327395519
+    second: boss_abyss_vortex_0
+  - first:
+      213: -6538197340052901960
+    second: boss_abyss_vortex_1
+  - first:
+      213: 4949446778580733836
+    second: boss_abyss_vortex_2
+  - first:
+      213: 684747337567096333
+    second: boss_abyss_vortex_3
+  - first:
+      213: 7794478391049419157
+    second: boss_abyss_vortex_4
+  - first:
+      213: 4996814061377197120
+    second: boss_abyss_vortex_5
+  - first:
+      213: 833000569569033596
+    second: boss_abyss_vortex_6
+  - first:
+      213: 6281990943724344941
+    second: boss_abyss_vortex_7
+  - first:
+      213: -4751692945773790207
+    second: boss_abyss_vortex_8
+  - first:
+      213: 2939852206306668682
+    second: boss_abyss_vortex_9
+  - first:
+      213: 547325181098211928
+    second: boss_abyss_vortex_10
+  - first:
+      213: 4652077598257252066
+    second: boss_abyss_vortex_11
+  - first:
+      213: -5173547577188275318
+    second: boss_abyss_vortex_12
+  - first:
+      213: -7623189222039052403
+    second: boss_abyss_vortex_13
+  - first:
+      213: -2953055147886474193
+    second: boss_abyss_vortex_14
+  - first:
+      213: -5612384631891800397
+    second: boss_abyss_vortex_15
+  - first:
+      213: 3951683943576029648
+    second: boss_abyss_vortex_16
+  - first:
+      213: -1120651201905777360
+    second: boss_abyss_vortex_17
+  - first:
+      213: 8142935273752384907
+    second: boss_abyss_vortex_18
+  - first:
+      213: -3963493680218783673
+    second: boss_abyss_vortex_19
+  - first:
+      213: 2489612232674382931
+    second: boss_abyss_vortex_20
+  - first:
+      213: -2515541634218136356
+    second: boss_abyss_vortex_21
+  - first:
+      213: 9074272007992821876
+    second: boss_abyss_vortex_22
+  - first:
+      213: 7930272384547843551
+    second: boss_abyss_vortex_23
+  - first:
+      213: 861569101046592549
+    second: boss_abyss_vortex_24
+  - first:
+      213: -5141587243168223992
+    second: boss_abyss_vortex_25
+  - first:
+      213: 7612272326936206522
+    second: boss_abyss_vortex_26
+  - first:
+      213: 3923587211408684776
+    second: boss_abyss_vortex_27
+  - first:
+      213: -4825512800866043993
+    second: boss_abyss_vortex_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_abyss_vortex_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 805
+        width: 193
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141b48b96bf3f2ce0800000000000000
+      internalID: -1427852503327395519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 853
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf2ebaf828a345a0800000000000000
+      internalID: -6538197340052901960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_2
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 850
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f81003f97ffa440800000000000000
+      internalID: 4949446778580733836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_3
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 846
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ec4985316b08900800000000000000
+      internalID: 684747337567096333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_4
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 841
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59975fbbccc8b2c60800000000000000
+      internalID: 7794478391049419157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 629
+        width: 90
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04490112aef385540800000000000000
+      internalID: 4996814061377197120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_6
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 634
+        width: 94
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d3cd6ca996f8b00800000000000000
+      internalID: 833000569569033596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_7
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 706
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6619eada7d1e2750800000000000000
+      internalID: 6281990943724344941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_8
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 636
+        width: 133
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c7c6df0789e0eb0800000000000000
+      internalID: -4751692945773790207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_9
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 635
+        width: 171
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80be0171047cc820800000000000000
+      internalID: 2939852206306668682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_10
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 634
+        width: 189
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a3cf33a5d789700800000000000000
+      internalID: 547325181098211928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_11
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 629
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e60da78def7f8040800000000000000
+      internalID: 4652077598257252066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 409
+        width: 189
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b2c11a3edd338b0800000000000000
+      internalID: -5173547577188275318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_13
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 409
+        width: 189
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f96ccbacdf43690800000000000000
+      internalID: -7623189222039052403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_14
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 410
+        width: 189
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c861c2df3a407d0800000000000000
+      internalID: -2953055147886474193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_15
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 410
+        width: 189
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be4a39b9edcc12b0800000000000000
+      internalID: -5612384631891800397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_16
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 410
+        width: 189
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9c6791c9337d630800000000000000
+      internalID: 3951683943576029648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_17
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 218
+        width: 189
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035aa495ba5a270f0800000000000000
+      internalID: -1120651201905777360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_18
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 218
+        width: 189
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8552050d74810170800000000000000
+      internalID: 8142935273752384907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_19
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 219
+        width: 189
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740cd015f77def8c0800000000000000
+      internalID: -3963493680218783673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_20
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 220
+        width: 189
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35416059221ec8220800000000000000
+      internalID: 2489612232674382931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_21
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 223
+        width: 189
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdce8ba2630071dd0800000000000000
+      internalID: -2515541634218136356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 32
+        width: 189
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478ceaf405a4eed70800000000000000
+      internalID: 9074272007992821876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_23
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 38
+        width: 189
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd6015a7bcfd0e60800000000000000
+      internalID: 7930272384547843551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_24
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 49
+        width: 189
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524b5595888e4fb00800000000000000
+      internalID: 861569101046592549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_25
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 133
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d2745c4a965a8b0800000000000000
+      internalID: -5141587243168223992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_26
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 52
+        width: 189
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc919c895934a960800000000000000
+      internalID: 7612272326936206522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_27
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 58
+        width: 189
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6b74dd7c1637630800000000000000
+      internalID: 3923587211408684776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_abyss_vortex_28
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7774d9ca5580db0800000000000000
+      internalID: -4825512800866043993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_abyss_vortex_0: -1427852503327395519
+      boss_abyss_vortex_1: -6538197340052901960
+      boss_abyss_vortex_10: 547325181098211928
+      boss_abyss_vortex_11: 4652077598257252066
+      boss_abyss_vortex_12: -5173547577188275318
+      boss_abyss_vortex_13: -7623189222039052403
+      boss_abyss_vortex_14: -2953055147886474193
+      boss_abyss_vortex_15: -5612384631891800397
+      boss_abyss_vortex_16: 3951683943576029648
+      boss_abyss_vortex_17: -1120651201905777360
+      boss_abyss_vortex_18: 8142935273752384907
+      boss_abyss_vortex_19: -3963493680218783673
+      boss_abyss_vortex_2: 4949446778580733836
+      boss_abyss_vortex_20: 2489612232674382931
+      boss_abyss_vortex_21: -2515541634218136356
+      boss_abyss_vortex_22: 9074272007992821876
+      boss_abyss_vortex_23: 7930272384547843551
+      boss_abyss_vortex_24: 861569101046592549
+      boss_abyss_vortex_25: -5141587243168223992
+      boss_abyss_vortex_26: 7612272326936206522
+      boss_abyss_vortex_27: 3923587211408684776
+      boss_abyss_vortex_28: -4825512800866043993
+      boss_abyss_vortex_3: 684747337567096333
+      boss_abyss_vortex_4: 7794478391049419157
+      boss_abyss_vortex_5: 4996814061377197120
+      boss_abyss_vortex_6: 833000569569033596
+      boss_abyss_vortex_7: 6281990943724344941
+      boss_abyss_vortex_8: -4751692945773790207
+      boss_abyss_vortex_9: 2939852206306668682
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

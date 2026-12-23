@@ -1,0 +1,2069 @@
+fileFormatVersion: 2
+guid: 0496d191d1b7d2d4ab71be1738f5027e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8108158202392737736
+    second: status_regen_0
+  - first:
+      213: 8611635220705142168
+    second: status_regen_1
+  - first:
+      213: -8891543956891794136
+    second: status_regen_2
+  - first:
+      213: -360940022875342607
+    second: status_regen_3
+  - first:
+      213: 8574992048564406824
+    second: status_regen_4
+  - first:
+      213: -5228273159937876122
+    second: status_regen_5
+  - first:
+      213: 2752970457757296711
+    second: status_regen_6
+  - first:
+      213: -6688039512465873475
+    second: status_regen_7
+  - first:
+      213: -6874901340732796432
+    second: status_regen_8
+  - first:
+      213: -7123241272017681387
+    second: status_regen_9
+  - first:
+      213: 1328349170056585083
+    second: status_regen_10
+  - first:
+      213: -7961577581689622456
+    second: status_regen_11
+  - first:
+      213: 1033540296873929593
+    second: status_regen_12
+  - first:
+      213: -5453451234890487608
+    second: status_regen_13
+  - first:
+      213: 4604450250606046681
+    second: status_regen_14
+  - first:
+      213: -7715672125054034831
+    second: status_regen_15
+  - first:
+      213: -8679074328397108361
+    second: status_regen_16
+  - first:
+      213: 8621227354295246892
+    second: status_regen_17
+  - first:
+      213: -3603194635204714443
+    second: status_regen_18
+  - first:
+      213: -597838392569979508
+    second: status_regen_19
+  - first:
+      213: -6288922693091536868
+    second: status_regen_20
+  - first:
+      213: -4365150308150620620
+    second: status_regen_21
+  - first:
+      213: -4472552802822100164
+    second: status_regen_22
+  - first:
+      213: 6816417903983742838
+    second: status_regen_23
+  - first:
+      213: 2164457750513986976
+    second: status_regen_24
+  - first:
+      213: 3621979848018780587
+    second: status_regen_25
+  - first:
+      213: 5996250624436548995
+    second: status_regen_26
+  - first:
+      213: 1367998493403754816
+    second: status_regen_27
+  - first:
+      213: -1353286505456096137
+    second: status_regen_28
+  - first:
+      213: -49271367422953678
+    second: status_regen_29
+  - first:
+      213: -2041996346483893697
+    second: status_regen_30
+  - first:
+      213: -2252500656991661691
+    second: status_regen_31
+  - first:
+      213: 860579930613871741
+    second: status_regen_32
+  - first:
+      213: 6318607511676791591
+    second: status_regen_33
+  - first:
+      213: -5656700975212365264
+    second: status_regen_34
+  - first:
+      213: -2527254973569881482
+    second: status_regen_35
+  - first:
+      213: -570263331678729232
+    second: status_regen_36
+  - first:
+      213: -9141221127972837644
+    second: status_regen_37
+  - first:
+      213: -3684362601260447275
+    second: status_regen_38
+  - first:
+      213: -7833517295856182810
+    second: status_regen_39
+  - first:
+      213: -880529132356931303
+    second: status_regen_40
+  - first:
+      213: -8665027927362341057
+    second: status_regen_41
+  - first:
+      213: -5451009738261543945
+    second: status_regen_42
+  - first:
+      213: 1591689373423613235
+    second: status_regen_43
+  - first:
+      213: -3916234307462656910
+    second: status_regen_44
+  - first:
+      213: 3977313190220225828
+    second: status_regen_45
+  - first:
+      213: -2036047781549354396
+    second: status_regen_46
+  - first:
+      213: -1254632968695839078
+    second: status_regen_47
+  - first:
+      213: 6111848888219131500
+    second: status_regen_48
+  - first:
+      213: 7982730236560988918
+    second: status_regen_49
+  - first:
+      213: 1559868428669664177
+    second: status_regen_50
+  - first:
+      213: -6192109659724289060
+    second: status_regen_51
+  - first:
+      213: -6529309419739621397
+    second: status_regen_52
+  - first:
+      213: -8537103273291106857
+    second: status_regen_53
+  - first:
+      213: 3766592251943206761
+    second: status_regen_54
+  - first:
+      213: 8698576674476980594
+    second: status_regen_55
+  - first:
+      213: 8114891606399012094
+    second: status_regen_56
+  - first:
+      213: -4045832222734986706
+    second: status_regen_57
+  - first:
+      213: 7664969500786019180
+    second: status_regen_58
+  - first:
+      213: 4447486541516901338
+    second: status_regen_59
+  - first:
+      213: 6970081699932303449
+    second: status_regen_60
+  - first:
+      213: -2988181338105877536
+    second: status_regen_61
+  - first:
+      213: -5631333336973436732
+    second: status_regen_62
+  - first:
+      213: 4835558052356233909
+    second: status_regen_63
+  - first:
+      213: -2451056707354823860
+    second: status_regen_64
+  - first:
+      213: -7990137271815831358
+    second: status_regen_65
+  - first:
+      213: -5082913803240893445
+    second: status_regen_66
+  - first:
+      213: -2843529498682923327
+    second: status_regen_67
+  - first:
+      213: 2017792726875384738
+    second: status_regen_68
+  - first:
+      213: -5951886704100787508
+    second: status_regen_69
+  - first:
+      213: -4908124646661275676
+    second: status_regen_70
+  - first:
+      213: -7553648379452924742
+    second: status_regen_71
+  - first:
+      213: -2654963735399647776
+    second: status_regen_72
+  - first:
+      213: 7455903840973377874
+    second: status_regen_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: status_regen_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 476
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83806b3e2190a7f80800000000000000
+      internalID: -8108158202392737736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 466
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8956f595b9ca28770800000000000000
+      internalID: 8611635220705142168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 474
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82581b071e3ea9480800000000000000
+      internalID: -8891543956891794136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 466
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f83b4726feadfaf0800000000000000
+      internalID: -360940022875342607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_4
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 467
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a0b7ef5dd700770800000000000000
+      internalID: 8574992048564406824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_5
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 467
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f9139f2417177b0800000000000000
+      internalID: -5228273159937876122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_6
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 466
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748a4c3ab04843620800000000000000
+      internalID: 2752970457757296711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_7
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 465
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5e1b78f7f4f23a0800000000000000
+      internalID: -6688039512465873475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_8
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 465
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1d3c7c7a17790a0800000000000000
+      internalID: -6874901340732796432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_9
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 409
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5140cfbbdc9252d90800000000000000
+      internalID: -7123241272017681387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 423
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f58e2488e3f6210800000000000000
+      internalID: 1328349170056585083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_11
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 416
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8403da72f5bc28190800000000000000
+      internalID: -7961577581689622456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_12
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 412
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97be8309c6fd75e00800000000000000
+      internalID: 1033540296873929593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_13
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 424
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8ef68def27154b0800000000000000
+      internalID: -5453451234890487608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 410
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dde4558b1b46ef30800000000000000
+      internalID: 4604450250606046681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_15
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 413
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c55c6e41d6ce490800000000000000
+      internalID: -7715672125054034831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 425
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77badacc1ebbd8780800000000000000
+      internalID: -8679074328397108361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_17
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 416
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2026acf990c4a770800000000000000
+      internalID: 8621227354295246892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_18
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 414
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530a700e191eefdc0800000000000000
+      internalID: -3603194635204714443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_19
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 418
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d96c1462d04b7f0800000000000000
+      internalID: -597838392569979508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_20
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 410
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10d26a712249b8a0800000000000000
+      internalID: -6288922693091536868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_21
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 419
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ece7b1ceedb63c0800000000000000
+      internalID: -4365150308150620620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_22
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 413
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b6c942cec4ee1c0800000000000000
+      internalID: -4472552802822100164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_23
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 420
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f409ff7f7c89e50800000000000000
+      internalID: 6816417903983742838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_24
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 402
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad2ab63bd2b90e10800000000000000
+      internalID: 2164457750513986976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_25
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 421
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba168c05b7bd34230800000000000000
+      internalID: 3621979848018780587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 415
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38531c56c26f63350800000000000000
+      internalID: 5996250624436548995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_27
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 402
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041b99cb16b1cf210800000000000000
+      internalID: 1367998493403754816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_28
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 422
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ca5f2e719283de0800000000000000
+      internalID: -1353286505456096137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_29
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 399
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237382fc3f3f05ff0800000000000000
+      internalID: -49271367422953678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_30
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 399
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a9e2f442f59a3e0800000000000000
+      internalID: -2041996346483893697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_31
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 405
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5819da336928db0e0800000000000000
+      internalID: -2252500656991661691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_32
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 404
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74f11923e461fb00800000000000000
+      internalID: 860579930613871741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_33
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 400
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b2c90fd0430b750800000000000000
+      internalID: 6318607511676791591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_34
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 406
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a7cdbfe6c5f71b0800000000000000
+      internalID: -5656700975212365264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_35
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 404
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a2783ddf26decd0800000000000000
+      internalID: -2527254973569881482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_36
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 401
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbcbde65840618f0800000000000000
+      internalID: -570263331678729232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_37
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 404
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f622edf0dbd32180800000000000000
+      internalID: -9141221127972837644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_38
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 401
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d903281cb38edcc0800000000000000
+      internalID: -3684362601260447275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_39
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 405
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e91d9ee581c94390800000000000000
+      internalID: -7833517295856182810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_40
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 401
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9117b7b5b6bb7c3f0800000000000000
+      internalID: -880529132356931303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_41
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 353
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f377ab46203afb780800000000000000
+      internalID: -8665027927362341057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_42
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 345
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3c9b3168f1a54b0800000000000000
+      internalID: -5451009738261543945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_43
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 355
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335bdaf4d01d61610800000000000000
+      internalID: 1591689373423613235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_44
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 359
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c8d7e75adb6a9c0800000000000000
+      internalID: -3916234307462656910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_45
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 357
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d5d871641423730800000000000000
+      internalID: 3977313190220225828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_46
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 360
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462570384518eb3e0800000000000000
+      internalID: -2036047781549354396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_47
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 358
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96046956f5a69ee0800000000000000
+      internalID: -1254632968695839078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_48
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 361
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6eda2f8e26a1d450800000000000000
+      internalID: 6111848888219131500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_49
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 350
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fadcf71bda58ce60800000000000000
+      internalID: 7982730236560988918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_50
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 300
+        width: 32
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbb3334214c5a510800000000000000
+      internalID: 1559868428669664177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_51
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 363
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb6ed95215311aa0800000000000000
+      internalID: -6192109659724289060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_52
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 362
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7decf2dab3365a0800000000000000
+      internalID: -6529309419739621397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_53
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 361
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5b8a0fdcd168980800000000000000
+      internalID: -8537103273291106857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_54
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 363
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f30d662bf954430800000000000000
+      internalID: 3766592251943206761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 355
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279f2bdf56d87b870800000000000000
+      internalID: 8698576674476980594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_56
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 365
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc4636ebe2ed9070800000000000000
+      internalID: 8114891606399012094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_57
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 364
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e225d0777015ad7c0800000000000000
+      internalID: -4045832222734986706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_58
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 304
+        width: 24
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bcd8476217f5a60800000000000000
+      internalID: 7664969500786019180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_59
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 367
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb027a1275a8bd30800000000000000
+      internalID: 4447486541516901338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_60
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 369
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9507ae38064bab060800000000000000
+      internalID: 6970081699932303449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_61
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 346
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb6fb1b7e8d786d0800000000000000
+      internalID: -2988181338105877536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_62
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 295
+        width: 31
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c812e58a2c79d1b0800000000000000
+      internalID: -5631333336973436732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_63
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 359
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba1971cd6a5b1340800000000000000
+      internalID: 4835558052356233909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_64
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 302
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43f6c139e81cfdd0800000000000000
+      internalID: -2451056707354823860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_65
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 356
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c00fce1c745d1190800000000000000
+      internalID: -7990137271815831358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_66
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 302
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf395ed83dcd579b0800000000000000
+      internalID: -5082913803240893445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_67
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 357
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6e8a29cf0c988d0800000000000000
+      internalID: -2843529498682923327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_68
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 243
+        width: 28
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab26cb5bc3a00c10800000000000000
+      internalID: 2017792726875384738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_69
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 307
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccab3bab396a66da0800000000000000
+      internalID: -5951886704100787508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_70
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 245
+        width: 23
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef3a6263a6d2ebb0800000000000000
+      internalID: -4908124646661275676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_71
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 306
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcd080e1dc0c2790800000000000000
+      internalID: -7553648379452924742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_72
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 305
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5b5fb9c8ca72bd0800000000000000
+      internalID: -2654963735399647776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: status_regen_73
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 297
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25150b05a01b87760800000000000000
+      internalID: 7455903840973377874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      status_regen_0: -8108158202392737736
+      status_regen_1: 8611635220705142168
+      status_regen_10: 1328349170056585083
+      status_regen_11: -7961577581689622456
+      status_regen_12: 1033540296873929593
+      status_regen_13: -5453451234890487608
+      status_regen_14: 4604450250606046681
+      status_regen_15: -7715672125054034831
+      status_regen_16: -8679074328397108361
+      status_regen_17: 8621227354295246892
+      status_regen_18: -3603194635204714443
+      status_regen_19: -597838392569979508
+      status_regen_2: -8891543956891794136
+      status_regen_20: -6288922693091536868
+      status_regen_21: -4365150308150620620
+      status_regen_22: -4472552802822100164
+      status_regen_23: 6816417903983742838
+      status_regen_24: 2164457750513986976
+      status_regen_25: 3621979848018780587
+      status_regen_26: 5996250624436548995
+      status_regen_27: 1367998493403754816
+      status_regen_28: -1353286505456096137
+      status_regen_29: -49271367422953678
+      status_regen_3: -360940022875342607
+      status_regen_30: -2041996346483893697
+      status_regen_31: -2252500656991661691
+      status_regen_32: 860579930613871741
+      status_regen_33: 6318607511676791591
+      status_regen_34: -5656700975212365264
+      status_regen_35: -2527254973569881482
+      status_regen_36: -570263331678729232
+      status_regen_37: -9141221127972837644
+      status_regen_38: -3684362601260447275
+      status_regen_39: -7833517295856182810
+      status_regen_4: 8574992048564406824
+      status_regen_40: -880529132356931303
+      status_regen_41: -8665027927362341057
+      status_regen_42: -5451009738261543945
+      status_regen_43: 1591689373423613235
+      status_regen_44: -3916234307462656910
+      status_regen_45: 3977313190220225828
+      status_regen_46: -2036047781549354396
+      status_regen_47: -1254632968695839078
+      status_regen_48: 6111848888219131500
+      status_regen_49: 7982730236560988918
+      status_regen_5: -5228273159937876122
+      status_regen_50: 1559868428669664177
+      status_regen_51: -6192109659724289060
+      status_regen_52: -6529309419739621397
+      status_regen_53: -8537103273291106857
+      status_regen_54: 3766592251943206761
+      status_regen_55: 8698576674476980594
+      status_regen_56: 8114891606399012094
+      status_regen_57: -4045832222734986706
+      status_regen_58: 7664969500786019180
+      status_regen_59: 4447486541516901338
+      status_regen_6: 2752970457757296711
+      status_regen_60: 6970081699932303449
+      status_regen_61: -2988181338105877536
+      status_regen_62: -5631333336973436732
+      status_regen_63: 4835558052356233909
+      status_regen_64: -2451056707354823860
+      status_regen_65: -7990137271815831358
+      status_regen_66: -5082913803240893445
+      status_regen_67: -2843529498682923327
+      status_regen_68: 2017792726875384738
+      status_regen_69: -5951886704100787508
+      status_regen_7: -6688039512465873475
+      status_regen_70: -4908124646661275676
+      status_regen_71: -7553648379452924742
+      status_regen_72: -2654963735399647776
+      status_regen_73: 7455903840973377874
+      status_regen_8: -6874901340732796432
+      status_regen_9: -7123241272017681387
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
